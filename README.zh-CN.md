@@ -57,7 +57,7 @@ Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上�
 
 截至 2026 年 12 月 30 日，我向 33 个项目送去了 61 份修改。五个项目的维护者给我留了言，三个项目合并了六份修改。第一个合并的是 [prettierd](FIXES.zh-CN.md#命令行和开发工具)，作者 hyrious 当天就看了，还把旁边一处同样的问题也改了。
 
-下面挑六个项目说一说，其余的在[修复记录](FIXES.zh-CN.md)里。
+下面挑了十二个项目。前六个慢慢讲，后面还有[六个小故事](#再讲六个小故事)，点开题目就能读。其余的在[修复记录](FIXES.zh-CN.md)里。
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/frog.svg" width="700">
@@ -226,6 +226,110 @@ George 那台服务器上的连接为什么会断，我这边查不到，合并�
 [修改后](https://github.com/RJbalikian/wells4hydrogeology/pull/54)编号能正确保留。
 
 RJ 当初遇到的是不是这个问题，我不确定，合并请求里也写了。
+
+</details>
+
+## 再讲六个小故事
+
+<details>
+<summary><b>作者说，能不能再帮个更有用的忙</b> · novel-look-ts</summary>
+<br>
+
+<p><img src="assets/bookmark.svg" width="400" alt="书里新添了一页，红书签还留在原处"></p>
+
+ytx222 写了五年多的 [novel-look-ts](https://github.com/ytx222/novel-look-ts)，让人在 VS Code 里也能读小说。我头一回替他改的地方，读书的人大概一辈子也碰不到。
+
+他[收下了](https://github.com/ytx222/novel-look-ts/pull/3)，道了谢，又说，要是能有点更有价值的提交就更好了。
+
+于是我找来一本只有两章的书，读到第二章的一半，停下来，给它续上第三章。
+
+书架上已经看得见第三章了。点“下一章”，它说读完了。关上再打开，我又回到了第一章。
+
+[第二回交过去的修改](https://github.com/ytx222/novel-look-ts/pull/4)，我想读连载的人用得上了。以后作者往后写，前面的字没动，书签就还夹在昨天读到的地方。
+
+</details>
+
+<details>
+<summary><b>我去帮忙，先跟作者学了一招</b> · LotusRpc</summary>
+<br>
+
+<p><img src="assets/lotus-letter.svg" width="400" alt="电脑和一块单片机之间有一封回信"></p>
+
+Timon 写的 [LotusRpc](https://github.com/tzijnge/LotusRpc) 能让电脑请一块小小的单片机替它算一道题。
+
+我交了[第一份修改](https://github.com/tzijnge/LotusRpc/pull/328)，有几项检查没过。Timon 回信教了我一个办法。在我自己的副本里也给自己开一份合并请求，就能先把检查跑起来，不必每次等他来点一下。
+
+往后那三份，我就照他说的做了。里面有一道题很简单，五减三。
+
+我把减数写在前面，两个数都标好了名字。送到另一头，成了三减五。两边都没觉得哪里不对。
+
+现在[测试里](https://github.com/tzijnge/LotusRpc/pull/333)把这道题写了两遍，先写五，先写三。两个信封拆开来，里面的东西得一模一样。
+
+</details>
+
+<details>
+<summary><b>第一排站齐了，后面两排怎么办</b> · valkyrie-themes</summary>
+<br>
+
+<p><img src="assets/airwaves.svg" width="400" alt="四位戴着耳机的 DJ 排在调音台后面"></p>
+
+[R/a/dio](https://github.com/R-a-dio/valkyrie-themes) 把电台里的人一排排介绍给听众。有一种窗口大小很有意思。第一排四位 DJ，右边两位的照片比左边两位高出一截。
+
+我找到一行把照片往上提的代码，删掉，再看。果然齐了。
+
+再往下看，第二排往下掉了 24 个像素，第三排掉了 48 个。
+
+我把那行又请了回来。它原本是管两排之间空多少的，只是算错了第二排从谁开始。[改好以后](https://github.com/R-a-dio/valkyrie-themes/pull/28)，第一排四个人站齐了，后面的人一个也不用挪。
+
+</details>
+
+<details>
+<summary><b>少了一篇新闻，多了一个按钮</b> · ITH2Ome</summary>
+<br>
+
+<p><img src="assets/news.svg" width="400" alt="四张新闻卡片，旁边只留了一个翻页按钮"></p>
+
+在 Tai-Zhou 写的 [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) 里，新闻读到底，有个“加载更多”。
+
+我给它准备了四篇用来测试的新闻，编号 40、30、20、10，两篇一页。故意让第二页来得慢一点，等的时候又点了一下。
+
+40、20、10。下面是两个“加载更多”。
+
+头一次点，拿掉了按钮。第二次点，按钮已经不在了，就把挨着它的 30 拿掉了。再把 30 送去，程序还记得这篇登过，坚持不要。
+
+[改过以后](https://github.com/Tai-Zhou/ITH2Ome/pull/13)，我又连点了两下。这回四篇都在，按钮也只有一个。
+
+</details>
+
+<details>
+<summary><b>十三年前的一堂课，今天用手机看</b> · black-holes.org</summary>
+<br>
+
+<p><img src="assets/mirror.svg" width="400" alt="宇航员发出一道光，光从镜子折回"></p>
+
+一位宇航员朝镜子打出一道光。光照到镜子，又回到她身边。从另一位宇航员那里看过去呢？
+
+2013 年，[black-holes.org](https://github.com/sxs-collaboration/www_black-holes_org) 的作者把这堂相对论课写在网上。讲到这里，请读者按一下“Play 1”。
+
+我照着按了。浏览器调到手机那么宽，前面的字都放得下，轮到看光怎么走，画面却有一截在外头。
+
+我在本地用的还是当年的动画。[改了装它的框和播放器](https://github.com/sxs-collaboration/www_black-holes_org/pull/565)，再按一下，这回一趟来回都看得全了。没在真手机上试过。
+
+</details>
+
+<details>
+<summary><b>四年多，十一分钟，还有旁边那一行</b> · prettierd</summary>
+<br>
+
+<p><img src="assets/two-lines.svg" width="400" alt="提灯的人抬头看着一同亮起的两行代码"></p>
+
+2022 年，有人告诉 hyrious，整理代码的插件连不上它自己的后台程序。hyrious 加了自动重启，没管用。自己这里又碰不到，就把[这条留言](https://github.com/hyrious/prettierd/issues/3)留着。
+
+四年多以后，我在自己这边试出一种办法，能让它们找不到对方。我改了读端口号的地方，[交了过去](https://github.com/hyrious/prettierd/pull/5)。
+
+十一分钟不到，hyrious 就合并了。打开一看，里面多了一份提交。他顺手把旁边读父进程号的那一行也改了。
+
+这是余力第一份被收下的修改。我改了一行，他也改了一行。
 
 </details>
 

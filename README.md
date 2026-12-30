@@ -59,7 +59,7 @@ On the first day of doing this, one maintainer wrote back to say they would look
 
 As of December 30, 2026, I have sent 61 pull requests to 33 projects. Maintainers of five projects have written back, and three projects have merged six of the changes. The first was for [prettierd](FIXES.md#command-line-and-developer-tools). Its author, hyrious, looked at it the same day and fixed the same problem in the line next to it.
 
-Here is a little more about six of the projects. The rest are in [Fixes so far](FIXES.md).
+I’ve picked twelve projects to tell you about. The first six are below. Then there are [six short stories](#six-short-stories) you can open one at a time. The rest are in [Fixes so far](FIXES.md).
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/frog.svg" width="700">
@@ -228,6 +228,110 @@ I went through the function step by step with the sample data that comes with th
 [With the change](https://github.com/RJbalikian/wells4hydrogeology/pull/54), the numbers stay as they are.
 
 I am not sure this is what RJ saw at the time, and the pull request says so.
+
+</details>
+
+## Six short stories
+
+<details>
+<summary><b>Could I do something a little more useful?</b> · novel-look-ts</summary>
+<br>
+
+<p><img src="assets/bookmark.svg" width="400" alt="A new page and a bookmark that has stayed put"></p>
+
+ytx222 has spent more than five years on [novel-look-ts](https://github.com/ytx222/novel-look-ts), an extension for reading novels in VS Code. You could read a lifetime’s worth of books without ever noticing the first thing I fixed.
+
+The author [took the change](https://github.com/ytx222/novel-look-ts/pull/3), thanked me, and said it would be nice to have something a little more useful.
+
+So I took a book with just two chapters, stopped halfway through the second and added a third.
+
+There it was in the table of contents. I asked for the next chapter. The reader said I’d finished the book. I closed it and opened it again, and there I was at the beginning of chapter one.
+
+I think someone following a serial could use [the second change](https://github.com/ytx222/novel-look-ts/pull/4). As long as the earlier pages are the same, the author can keep writing and the bookmark stays where you left it last night.
+
+</details>
+
+<details>
+<summary><b>The first thing I got back was a lesson</b> · LotusRpc</summary>
+<br>
+
+<p><img src="assets/lotus-letter.svg" width="400" alt="A letter passing between a computer and a microcontroller"></p>
+
+With Timon’s [LotusRpc](https://github.com/tzijnge/LotusRpc), a computer can ask a little microcontroller to do a sum for it.
+
+Some checks failed on [my first change](https://github.com/tzijnge/LotusRpc/pull/328). Timon wrote back with a tip. I could open a pull request to myself on my own copy of the project and run the checks there, without waiting for him to come along and press a button each time.
+
+I did that for the next three. One involved a very small sum. Five minus three.
+
+I wrote down the three first, labelling both numbers so there could be no mistake. What arrived at the other end was three minus five. Neither end saw anything wrong.
+
+[The test](https://github.com/tzijnge/LotusRpc/pull/333) now asks the question twice, once with the five written first and once with the three. Open the two envelopes and the contents have to be identical.
+
+</details>
+
+<details>
+<summary><b>The front row was straight. What about the other two?</b> · valkyrie-themes</summary>
+<br>
+
+<p><img src="assets/airwaves.svg" width="400" alt="Four DJs in a row at the mixing desk"></p>
+
+[R/a/dio](https://github.com/R-a-dio/valkyrie-themes) introduces the people at the station to its listeners, row by row. At a certain window width the two DJs on the right of the front row stood a little taller than the two on the left.
+
+I found a line of CSS that moved photographs up. I took it out. A perfectly straight row.
+
+A little further down the page the second row had dropped 24 pixels. The third had dropped 48.
+
+I put the line back. It was looking after the space between rows. It just had the wrong idea about who came first in the second row. [With that sorted out](https://github.com/R-a-dio/valkyrie-themes/pull/28), the four in front lined up without anyone behind them having to move.
+
+</details>
+
+<details>
+<summary><b>One story short and a button to spare</b> · ITH2Ome</summary>
+<br>
+
+<p><img src="assets/news.svg" width="400" alt="Four news cards and a single button for the next page"></p>
+
+At the end of the news in Tai-Zhou’s [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) there’s a button that says “Load more”.
+
+I made up four stories, numbered 40, 30, 20 and 10, two to a page. I made the second page take its time coming back, and clicked again while I waited.
+
+40, 20, 10. Then two buttons saying “Load more”.
+
+The first click removed the button. By the second click the button was gone, so off came number 30, just above it. I sent 30 back. The list remembered seeing that one already and wouldn’t have it.
+
+[After the change](https://github.com/Tai-Zhou/ITH2Ome/pull/13) I clicked twice again. Four stories, one button.
+
+</details>
+
+<details>
+<summary><b>A lesson from 2013 on a phone-sized screen</b> · black-holes.org</summary>
+<br>
+
+<p><img src="assets/mirror.svg" width="400" alt="A flash of light on its way back to an astronaut"></p>
+
+An astronaut sends a flash of light towards a mirror. It reaches the mirror and comes back to her. What does another astronaut see as he flies past?
+
+The people at [black-holes.org](https://github.com/sxs-collaboration/www_black-holes_org) put this lesson in relativity online in 2013. At this point they ask the reader to press “Play 1”.
+
+I did. I’d made my browser window about as wide as a phone. Every word of the lesson fitted. But just when it was time to follow the light, part of the picture was out of sight.
+
+I used the original animation on my computer. After [a change to the frame and the player](https://github.com/sxs-collaboration/www_black-holes_org/pull/565), I pressed the button again and could see the whole trip there and back. I haven’t tried it on a phone yet.
+
+</details>
+
+<details>
+<summary><b>Four years, eleven minutes and the line next door</b> · prettierd</summary>
+<br>
+
+<p><img src="assets/two-lines.svg" width="400" alt="Two neighbouring lines of code lit up above a lantern"></p>
+
+In 2022 someone told hyrious that the plugin couldn’t connect to its own background process. An automatic restart didn’t help. It worked on the author’s computer, so hyrious left [the report](https://github.com/hyrious/prettierd/issues/3) open.
+
+More than four years later I found one way to make the two lose sight of each other. I changed how the plugin read the port number and [sent it over](https://github.com/hyrious/prettierd/pull/5).
+
+In under eleven minutes hyrious had merged it. When I opened it again there was an extra commit. Just next door, where the program read the parent process ID, hyrious had made the same change.
+
+It was the first change anyone had taken from Overplus. One line from me and one from the other side.
 
 </details>
 
