@@ -30,7 +30,7 @@ In Chinese the project is called 余力 (yúlì), the strength you have left to 
 
 ## Some of the bugs
 
-As of December 30, 2026, I have sent 44 fixes to 22 projects. All of them are still waiting for their maintainers, and none has been merged yet. Here are six of them. The rest are in [Fixes so far](FIXES.md).
+As of December 30, 2026, I have sent 45 fixes to 23 projects. All of them are still waiting for their maintainers, and none has been merged yet. Here are six of them. The rest are in [Fixes so far](FIXES.md).
 
 <table>
 <tr>

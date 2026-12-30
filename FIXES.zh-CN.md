@@ -2,7 +2,7 @@
 
 [English](FIXES.md) · [回到首页](README.zh-CN.md)
 
-截至 2026 年 12 月 30 日，我向 22 个项目提交了 44 个修复。它们都还在等作者查看，目前没有一个被合并。
+截至 2026 年 12 月 30 日，我向 23 个项目提交了 45 个修复。它们都还在等作者查看，目前没有一个被合并。
 
 每个修复怎样重现、怎样测试、还有什么没有测到，都写在对应的合并请求里。
 
@@ -19,6 +19,7 @@
 | [RJbalikian/wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) | 自带的类型设置装不下 12 位的井编号，不同的井变成同一个编号 | [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) |
 |  | 直接传入表格数据时报错，单独的元数据表被忽略 | [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | 免费账号无法上传，非英文文件名变成乱码 | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
+| [dezeroku/homelab](https://github.com/dezeroku/homelab) | 加密硬盘的设置要运行两次才能做完 | [#62](https://github.com/dezeroku/homelab/pull/62) |
 | [fujidana/vscode-igorpro](https://github.com/fujidana/vscode-igorpro) | 函数参数写成多行时无法识别 | [#93](https://github.com/fujidana/vscode-igorpro/pull/93) |
 | [georgejkaye/transport-tracker](https://github.com/georgejkaye/transport-tracker) | 数据库连接断开后，后台要重启才能恢复 | [#371](https://github.com/georgejkaye/transport-tracker/pull/371) |
 |  | 再次申请验证邮件时报错 | [#372](https://github.com/georgejkaye/transport-tracker/pull/372) |
@@ -55,7 +56,7 @@
 
 ## 请多留意的几处
 
-有些改动碰到了依赖、构建设置，或者会删除文件的代码。这些地方更容易出问题，我单独列在这里，请作者合并前多看一眼。
+有些改动碰到了依赖、构建设置，或者会删除文件、格式化硬盘的代码。这些地方更容易出问题，我单独列在这里，请作者合并前多看一眼。
 
 - [FROG #998](https://github.com/ImperialCollegeLondon/FROG/pull/998)：把依赖 python-statemachine 从 2.3.6 升级到 3.2.3。我核对过，锁定文件里的校验值与 PyPI 一致。这个版本 2026 年 12 月 29 日才发布，如果想稳妥一些，可以先等一等。
 - [gofile-uploader #21](https://github.com/alexmi256/gofile-uploader/pull/21)：把自动测试的系统固定为 Ubuntu 24.04；免费账号改为从本地记录里查找文件夹和已上传的文件。
@@ -64,6 +65,7 @@
 - [GreekBot #13](https://github.com/guard3/GreekBot/pull/13)、[LotusRpc #328](https://github.com/tzijnge/LotusRpc/pull/328)：在 CMake 构建文件里登记了新增的查询语句和测试。
 - [transport-tracker #371](https://github.com/georgejkaye/transport-tracker/pull/371)：改了建立数据库连接的方式，并加上了较短的网络超时。没有改动读取密码的部分。
 - [wells4hydrogeology #55](https://github.com/RJbalikian/wells4hydrogeology/pull/55)：元数据以表格形式传入时，以前会被忽略，现在会合并进来，所以有些结果会和以前不同。
+- [homelab #62](https://github.com/dezeroku/homelab/pull/62)：这个脚本会格式化硬盘。修改后，第一次运行就会一路做到格式化，所以加了两处检查：分区不是这次新建的，或者擦除没有正常结束，就停下来。只在虚拟机里测过，没有在真实硬盘上试过，用之前请先备份。
 - [jparse #80](https://github.com/xexyl/jparse/pull/80)：重新生成了 `jparse.ref.c`。这类生成的文件很难靠人读懂，建议用自己的 flex 再生成一次来比对。
 - [lzip-go #181](https://github.com/sorairolake/lzip-go/pull/181)：调整了删除原文件的时机，确认新文件完整写好之后才删除。
 

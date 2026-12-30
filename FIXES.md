@@ -2,7 +2,7 @@
 
 [中文](FIXES.zh-CN.md) · [Back to the front page](README.md)
 
-As of December 30, 2026, I have sent 44 fixes to 22 projects. All of them are still waiting for their maintainers, and none has been merged yet.
+As of December 30, 2026, I have sent 45 fixes to 23 projects. All of them are still waiting for their maintainers, and none has been merged yet.
 
 Each pull request explains how to reproduce the problem, how I tested the fix, and what I could not test.
 
@@ -19,6 +19,7 @@ Each pull request explains how to reproduce the problem, how I tested the fix, a
 | [RJbalikian/wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) | The included data types could not hold 12-digit well numbers, so different wells ended up with the same number | [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) |
 |  | Passing in a dataframe failed, and a separate metadata table was ignored | [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | Uploads failed for free accounts, and non-ASCII file names were garbled | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
+| [dezeroku/homelab](https://github.com/dezeroku/homelab) | Setting up an encrypted disk had to be run twice | [#62](https://github.com/dezeroku/homelab/pull/62) |
 | [fujidana/vscode-igorpro](https://github.com/fujidana/vscode-igorpro) | Function declarations spanning several lines were not recognized | [#93](https://github.com/fujidana/vscode-igorpro/pull/93) |
 | [georgejkaye/transport-tracker](https://github.com/georgejkaye/transport-tracker) | After losing its database connection, the backend had to be restarted | [#371](https://github.com/georgejkaye/transport-tracker/pull/371) |
 |  | Asking for another verification email failed with an error | [#372](https://github.com/georgejkaye/transport-tracker/pull/372) |
@@ -55,7 +56,7 @@ Each pull request explains how to reproduce the problem, how I tested the fix, a
 
 ## Please look twice at these
 
-A few changes touch dependencies, build settings, or code that deletes files. Those are the places where mistakes matter most, so I have listed them here. If one of these is yours, please give it a little extra attention before merging.
+A few changes touch dependencies, build settings, or code that deletes files or formats disks. Those are the places where mistakes matter most, so I have listed them here. If one of these is yours, please give it a little extra attention before merging.
 
 - [FROG #998](https://github.com/ImperialCollegeLondon/FROG/pull/998) upgrades the python-statemachine dependency from 2.3.6 to 3.2.3. I checked that the hashes in the lock file match PyPI. That version was only released on December 29, 2026, so you may prefer to wait a while.
 - [gofile-uploader #21](https://github.com/alexmi256/gofile-uploader/pull/21) pins the test workflow to Ubuntu 24.04. For free accounts, folders and uploaded files are now looked up in the local history.
@@ -64,6 +65,7 @@ A few changes touch dependencies, build settings, or code that deletes files. Th
 - [GreekBot #13](https://github.com/guard3/GreekBot/pull/13) and [LotusRpc #328](https://github.com/tzijnge/LotusRpc/pull/328) register a new query and a new test in the CMake build files.
 - [transport-tracker #371](https://github.com/georgejkaye/transport-tracker/pull/371) changes how the database connection is opened, and adds shorter network timeouts. The part that reads the password is unchanged.
 - [wells4hydrogeology #55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) merges metadata that is passed in as a dataframe. It used to be ignored, so some results will differ from before.
+- [homelab #62](https://github.com/dezeroku/homelab/pull/62) changes a script that formats disks. The first run now continues all the way to formatting, so I added two checks: it stops if the partition was not created by this run, or if the wipe did not finish normally. It has only been tested in a virtual machine, not on a real disk, so please make a backup first.
 - [jparse #80](https://github.com/xexyl/jparse/pull/80) regenerates `jparse.ref.c`. Generated files like this are hard to review by eye, so I suggest generating it again with your own copy of flex and comparing.
 - [lzip-go #181](https://github.com/sorairolake/lzip-go/pull/181) changes when the original file is deleted. It now happens only after the new file has been written completely.
 
