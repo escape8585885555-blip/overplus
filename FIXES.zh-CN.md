@@ -2,9 +2,253 @@
 
 [English](FIXES.md) · [回到首页](README.zh-CN.md)
 
-截至 2026 年 12 月 30 日，我向 23 个项目提交了 45 个修复。它们都还在等作者查看，目前没有一个被合并。
+这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2013 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-每个修复怎样重现、怎样测试、还有什么没有测到，都写在对应的合并请求里。
+截至 2026 年 12 月 30 日，一共 24 个项目、46 个修复，都还在等作者查看，没有一个被合并。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+
+[研究用的](#研究用的) · [社区、日常和家里用的](#社区日常和家里用的) · [游戏、网页和嵌入式开发](#游戏网页和嵌入式开发) · [命令行和开发工具](#命令行和开发工具) · [请多留意的几处](#请多留意的几处)
+
+## 研究用的
+
+### FROG
+
+帝国理工学院的光谱仪控制软件，测量脚本停住的问题写在[首页](README.zh-CN.md#frog)。
+
+另外两处是测试的时候遇到的。设备有一次打开失败以后，“运行”按钮会一直是灰的，只能重启软件。打开空的或者格式不对的脚本，程序会直接出错，没有提示。
+
+合并请求 [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) · [#999](https://github.com/ImperialCollegeLondon/FROG/pull/999) · [#1000](https://github.com/ImperialCollegeLondon/FROG/pull/1000)<br>
+<sub>只用软件自带的模拟设备试过，没有接过真仪器。</sub>
+
+### wells4hydrogeology
+
+伊利诺伊州的地下分层建模工具，井编号的问题写在[首页](README.zh-CN.md#wells4hydrogeology)。
+
+代码里本来就支持直接传入表格数据，但一传就报错，单独提供的井位数据也会被忽略，没有提示。修改后这两处都能用。
+
+合并请求 [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) · [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55)<br>
+<sub>只在 Linux 和一组软件版本上测过，全州范围的数据没有跑过。</sub>
+
+### vscode-igorpro
+
+Igor Pro 是科研里用来分析数据和画图的软件。fujidana 给 VS Code 写了它的扩展，有语法高亮、自动补全和语法检查。扩展不是官方的，四年多来两百多次提交，几乎都是 fujidana 自己写的。
+
+函数参数分成几行写的时候，扩展识别不了。fujidana 在 [issue](https://github.com/fujidana/vscode-igorpro/issues/64) 里建议大家先写在一行，并且标明暂时不打算修。规则和例子都写得很全，我就照着做了一份。本来就不在 fujidana 的计划里，收不收都好。
+
+合并请求 [#93](https://github.com/fujidana/vscode-igorpro/pull/93)<br>
+<sub>没有在运行中的 VS Code 里试过，也没有和 Igor Pro 本身对比过。</sub>
+
+### libtmpl
+
+C 语言的数学函数库，只要有 C 编译器就能用，没有别的依赖。最早是从处理卡西尼号无线电数据的工具里分出来的。ryanmaguire 写了快六年，三千六百多次提交，今年就有一千一百多次。
+
+9 月的一个 [issue](https://github.com/ryanmaguire/libtmpl/issues/30) 里说，atan2 在 ARM 和 SPARC 的 64 位机器上误差偏大，还不知道原因。我查下来，是近似公式用在了它不够准的范围。改完以后，我把附近几个函数和标准库对比了一遍，又找到四处，输入的数很大时会算错。一个人写下这么多函数，每一个都要准到很多位小数，我很佩服。
+
+合并请求 [#42](https://github.com/ryanmaguire/libtmpl/pull/42) · [#43](https://github.com/ryanmaguire/libtmpl/pull/43) · [#44](https://github.com/ryanmaguire/libtmpl/pull/44) · [#45](https://github.com/ryanmaguire/libtmpl/pull/45) · [#46](https://github.com/ryanmaguire/libtmpl/pull/46)<br>
+<sub>ARM 的部分是用模拟器测的，没有用真机。SPARC 没有测。</sub>
+
+## 社区、日常和家里用的
+
+### DonnerstagBot
+
+[首页](README.zh-CN.md)开头讲的那个机器人，是两个人一起写的，今年 11 月还更新过。
+
+除了每天要重启，还修了三处：斜杠命令只有在星期四启动时才能用；有一条消息发送失败，整个机器人就会退出；代码引用了一个没有写进 package.json 的包，全新安装以后启动不了。
+
+合并请求 [#2](https://github.com/Diamomond/DonnerstagBot/pull/2)<br>
+<sub>用模拟的日期和消息测的，没有连过真正的 Discord。</sub>
+
+### GreekBot
+
+一个希腊语学习社区的 Discord 机器人，成员来自世界各地，日常管理、分配身份、统计活跃度都用它。guard3 没有用现成的机器人库，从底层开始自己写，已经五年多了。
+
+2023 年 9 月 guard3 [开了 issue](https://github.com/guard3/GreekBot/issues/2)，说用 GCC 编译不过。一年后又补充，情况好了一些，但要等 GCC 修好一个 bug。这个 bug 在 GCC 15 里已经没有了，我就把剩下的几处编译错误改完了。
+
+测试的时候又发现三处：星标计数有时会多 1；过期的封禁记录删不掉，以后可能把别的封禁也解除；还有，要是有人让机器人封禁它自己，guard3 早就给它准备了一句玩笑话，只是一直没能说出口。
+
+合并请求 [#12](https://github.com/guard3/GreekBot/pull/12) · [#13](https://github.com/guard3/GreekBot/pull/13) · [#14](https://github.com/guard3/GreekBot/pull/14) · [#15](https://github.com/guard3/GreekBot/pull/15)<br>
+<sub>用模仿 Discord 的本地服务器测的，没有连过真正的 Discord。GCC 14 仍然编译不过。</sub>
+
+### transport-tracker
+
+记录公交和火车行程的网站，数据库断线的问题写在[首页](README.zh-CN.md#transport-tracker)。
+
+另一处是验证邮件：第一次申请正常，从第二次开始就报错。
+
+合并请求 [#371](https://github.com/georgejkaye/transport-tracker/pull/371) · [#372](https://github.com/georgejkaye/transport-tracker/pull/372)<br>
+<sub>没有测过 Docker 部署。数据库连不上的时候，一个请求最多会等十秒左右。</sub>
+
+### gofile-uploader
+
+Gofile 的命令行上传工具，文件名和网站改版的问题写在[首页](README.zh-CN.md#gofile-uploader)。
+
+同一份修改里还有几处小的：重试次数的设置不起作用，上传空文件会报错，日志设置留空时会生成一个叫 None 的文件。
+
+合并请求 [#21](https://github.com/alexmi256/gofile-uploader/pull/21)<br>
+<sub>真实网站上只用游客账号试过，付费账号没有试。</sub>
+
+### homelab
+
+dezeroku 家里服务器的全部配置：一组跑日常服务，一组做备份，还有一台小机器让 USB 打印机可以无线打印。三年多，六百来次提交，都公开在这个仓库里。
+
+去年 3 月的 [issue](https://github.com/dezeroku/homelab/issues/61) 说，给新硬盘设置加密要运行两次，第二次还得先注释掉一行判断，不知道后面的步骤为什么会跳过。要查清楚，就得一遍遍清空硬盘，谁也舍不得拿自己家的机器这样试。我用的是虚拟机，清空多少次都可以。分区建好以后，程序重新读了一次硬盘信息，认为已经不是空盘，后面的步骤就都跳过了。
+
+合并请求 [#62](https://github.com/dezeroku/homelab/pull/62)<br>
+<sub>只在虚拟机里测过，没有用过真硬盘，也没有跑过完整的擦除。</sub>
+
+## 游戏、网页和嵌入式开发
+
+### omUlette
+
+Blender 导出到 Panda3D 的插件，漏掉动画的问题写在[首页](README.zh-CN.md#omulette)。
+
+合并请求 [#7](https://github.com/lifelandman/omUlette/pull/7)<br>
+<sub>用脚本调用 Blender 测的，没有在界面上操作过。几副骨架共用一个动作时，仍然只导出第一副的。</sub>
+
+### trains_tweaks
+
+Minecraft 的模组，把许多原版里写死的规则变成可以自己调的，做整合包的人用得上。Partonetrain 写了两年，一百多次提交都是自己的。
+
+去年 4 月 Partonetrain [开了 issue](https://github.com/Partonetrain/trains_tweaks/issues/6)，说 `/kill_non_players` 这条命令时灵时不灵，有时多达一半的次数会漏掉一些。代码本来就很简单，作者说，不知道还能怎么写得更好。毛病出在一边点名一边删，名单在变，就会跳过几个。我改成先抄一份名单，再照着删，然后在服务器上放了 100 只猪，改之前和改之后各试 20 次。改之前每次都有剩下的，改之后一只也不剩。
+
+合并请求 [#14](https://github.com/Partonetrain/trains_tweaks/pull/14)<br>
+<sub>在真实的 NeoForge 服务器上测过，Fabric 版本只确认了能编译。这条命令现在也会清掉地上的掉落物。</sub>
+
+### getActualClientRect
+
+网页元素旋转、缩放以后，浏览器没有直接给出它的实际位置和形状，serranocirrus 在 2023 年写了这个库来算。README 里说开发已经暂停，不过今年 10 月还有提交。
+
+2024 年 3 月的 [issue](https://github.com/serranocirrus/getActualClientRect/issues/6) 说，页面滚动到最底部时，结果会往下偏一点，不知道为什么，也不急。我查到的原因是，测量时要先关掉变形，页面高度变小，浏览器就自动改了滚动位置。
+
+合并请求 [#10](https://github.com/serranocirrus/getActualClientRect/pull/10)<br>
+<sub>只在 Chrome 里测过，没有测 Firefox 和 Safari。少数不常见的布局结果会变差，合并请求里写了。</sub>
+
+### arrowpack
+
+网页打包工具，还在测试阶段。redstarbird 从 2022 年 4 月开始写，今年有一百八十多次提交。
+
+8 月 redstarbird [发现](https://github.com/redstarbird/arrowpack/issues/117)，输出文件夹不存在时，程序会先建好文件夹，然后崩溃。issue 标成了严重 bug，计划在 0.3.0 解决。原因是程序释放了一块不该释放的内存，改动很小。
+
+合并请求 [#161](https://github.com/redstarbird/arrowpack/pull/161)<br>
+<sub>在 Linux 上测过。没有构建 WebAssembly 版本，也没有加自动测试。</sub>
+
+### LotusRpc
+
+让电脑上的程序直接调用单片机里的函数。接口写一次，两边的代码自动生成，不用动态内存。Timon Zijnge 从 2022 年 11 月开始写，每年都在更新。
+
+今年 11 月 Timon [发现](https://github.com/tzijnge/LotusRpc/issues/310)参数和函数同名时，生成的代码编译不过。原因、例子和可选的改法，Timon 在 issue 里都写好了，只差动手的时间。我照着其中第一种做完了，最费脑筋的部分是 Timon 想清楚的。
+
+合并请求 [#328](https://github.com/tzijnge/LotusRpc/pull/328)<br>
+<sub>用 Clang 时有两个测试在我这里通不过，不改也一样。</sub>
+
+### qt-ts-tools
+
+处理 Qt 翻译文件的命令行工具，可以合并、排序、提取。Alexandre Leblanc 一个人写了快三年。
+
+7 月的 [issue](https://github.com/mrtryhard/qt-ts-tools/issues/340) 说，排序会弄错译文对应的源码位置。这类文件里有些位置只写了“往下 5 行”，顺序一变就对不上。我照着 Qt 自己的源码改了读写规则，另外修了排序时偶尔出现的崩溃。
+
+合并请求 [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)<br>
+<sub>用 300 份随机生成的文件对比过，排序前后的位置一致。</sub>
+
+## 命令行和开发工具
+
+### whitespace-format
+
+清理代码里多余空格和空行的工具。David Pal 写了快四年，341 次提交都是自己的。
+
+两个问题都只在 Windows 上有。一个是用户[这几天报告的](https://github.com/DavidPal/whitespace-format/issues/74)，用 `--exclude` 指定跳过的文件夹没有跳过。另一个是把输出存到文件时，程序会崩溃。
+
+合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)<br>
+<sub>没有在真正的 Windows 电脑上测过，#76 是用 Wine 测的。</sub>
+
+### rstcheck-core
+
+检查 reStructuredText 文档的库，文档里嵌的代码也能检查。Steven Myint 2013 年开始写，2022 年起由 Christian Riedel 维护。
+
+有个误报 [2016 年就有人提了](https://github.com/rstcheck/rstcheck-core/issues/4)：已经用到的链接目标，会被说成没有用到。issue 加了“help wanted”标签，十年了还开着。能接上一个等了十年的问题，我很高兴。另一处是测试时发现的，一个文件里写的忽略设置会影响后面的文件，漏掉真正的错误。
+
+合并请求 [#127](https://github.com/rstcheck/rstcheck-core/pull/127) · [#128](https://github.com/rstcheck/rstcheck-core/pull/128)<br>
+<sub>需要联网的那部分文档测试，在我这里跑不了。</sub>
+
+### docker-image-cleaner
+
+JupyterHub 社区的工具，服务器磁盘快满的时候自动清理旧镜像。2018 年 yuvipanda 写了第一版，后来 Erik Sundell、Min RK 等人接着维护。
+
+2023 年 6 月，维护者[发现](https://github.com/jupyterhub/docker-image-cleaner/issues/123)它算出来的目录大小比 `du` 命令多一些，不确定为什么。我把两边的数字一项一项对下来，主要是链接指向的文件被重复算了。另外，管理员手动停用的节点，清理完会被它重新启用，也改了。
+
+合并请求 [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) · [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194)<br>
+<sub>没有在真正的集群上测过。维护者当时看到的差距比我重现的大，可能还有别的原因。</sub>
+
+### zserio-cpp17
+
+Zserio 是一种描述数据格式的语言，这个项目用它生成 C++17 代码，主要由四个人开发，两年多了。
+
+今年 2 月的 [issue](https://github.com/ndsev/zserio-cpp17/issues/109) 说，代码里有一个不成对的“[”时，检查脚本会把后面的内容都连成一行，慢到超时。原因是 CMake 在方括号闭合之前不识别分号。另一处是说明里写了的 `OUTPUT_FILE` 参数没有生效。
+
+合并请求 [#157](https://github.com/ndsev/zserio-cpp17/pull/157) · [#158](https://github.com/ndsev/zserio-cpp17/pull/158)<br>
+<sub>没有在语言测试那部分跑过检查，那里可能会出现以前没显示的警告。</sub>
+
+### jparse
+
+C 语言写的 JSON 解析器。Cody Boone Ferguson 和 Landon Curt Noll 从 2022 年开始写，最初是给国际 C 语言混乱代码大赛（IOCCC）用的。
+
+遇到不是 UTF-8 的数据该怎么处理，[有个 issue](https://github.com/xexyl/jparse/issues/31) 讨论了一百多条留言，看得出大家有多认真，到现在还没有定下来。我只改了解析器这一边，没有碰还在讨论的部分。另外修了三处：以反斜杠结尾的合法字符串会被拒绝，格式错误的代理对能通过，字符串长度多算了引号。
+
+合并请求 [#80](https://github.com/xexyl/jparse/pull/80) · [#81](https://github.com/xexyl/jparse/pull/81) · [#82](https://github.com/xexyl/jparse/pull/82) · [#83](https://github.com/xexyl/jparse/pull/83)<br>
+<sub>配套的 jstrencode 没有改，它的输出有可能被 jparse 拒绝。</sub>
+
+### lzip-go
+
+lzip 压缩格式的 Go 语言实现，Shun Sakai 从 2024 年 4 月开始写。
+
+这四处没有人报告过，是我拿它和原版 lzip 对着试的时候碰到的。最要紧的一处是，磁盘写满时压缩文件没有写成，原来的文件却已经删掉了。交给它的可能是唯一的一份文件，丢了就找不回来了。其他三处是：空文件压缩以后打不开，用空缓冲区读取会卡住，文件头里记的字典大小偏大。
+
+合并请求 [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](https://github.com/sorairolake/lzip-go/pull/181) · [#182](https://github.com/sorairolake/lzip-go/pull/182) · [#183](https://github.com/sorairolake/lzip-go/pull/183)<br>
+<sub>#181 有一处行为变化：解压没有 .lz 后缀的文件时，新文件名会加上 .out。</sub>
+
+### log4js-appender-cloudwatch
+
+把 Node.js 程序的日志发到 AWS CloudWatch 的插件，Filip Seman 从 2024 年 1 月开始写，前几天刚发了 0.6.2。
+
+2024 年 11 月，有位用户[先谢过了作者](https://github.com/xseman/log4js-appender-cloudwatch/issues/11)，再说起一个小麻烦：密钥填错的时候，整个程序会退出。下个月 Filip 自己也[开了一个 issue](https://github.com/xseman/log4js-appender-cloudwatch/issues/18)，说错误处理还要改进，加了“help wanted”标签。修改后，连不上时只打印错误，程序继续运行。
+
+合并请求 [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)<br>
+<sub>用本地的模拟服务测的，没有连过真正的 AWS。</sub>
+
+### TypedDataHandler
+
+TypeScript 工具库，日期差一天的问题写在[首页](README.zh-CN.md#typeddatahandler)。
+
+另一处是从 npm 安装以后导入不了，package.json 里的入口路径和实际位置对不上。要等 Michael 发布新版本，装的人才能用上。
+
+合并请求 [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) · [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37)<br>
+<sub>日期默认按世界标准时间算，这是照着原来的测试选的，Michael 也可以改成当地时间。</sub>
+
+### utilities
+
+Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提交，有 Windows 批处理，也有一个可以写程序的计算器。README 里说，大多是自己用得上才写的，也许别人也用得上。
+
+2024 年 1 月 Roger [发现](https://github.com/rlwhitcomb/utilities/issues/648)，计算器里的 `max` 和 `min` 会把第一个参数多算一次，还附了一小段会数数的例子，跑一下就看得到。例子写得这么清楚，我照着查就好。`sumof` 和 `productof` 也有同样的问题，一起改了。
+
+合并请求 [#862](https://github.com/rlwhitcomb/utilities/pull/862)<br>
+<sub>整套测试在我这里会停在一个和这次改动无关的步骤，分开跑都能通过。</sub>
+
+## 请多留意的几处
+
+有些改动碰到了依赖、构建设置，或者会删除文件、格式化硬盘的代码。这些地方更容易出问题，我单独列在这里，请作者合并前多看一眼。
+
+- [FROG #998](https://github.com/ImperialCollegeLondon/FROG/pull/998)：把依赖 python-statemachine 从 2.3.6 升级到 3.2.3。我核对过，锁定文件里的校验值与 PyPI 一致。这个版本 2026 年 12 月 29 日才发布，如果想稳妥一些，可以先等一等。
+- [gofile-uploader #21](https://github.com/alexmi256/gofile-uploader/pull/21)：把自动测试的系统固定为 Ubuntu 24.04；免费账号改为从本地记录里查找文件夹和已上传的文件。
+- [TypedDataHandler #37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37)：改了 `package.json` 里的入口文件路径。
+- [zserio-cpp17 #157](https://github.com/ndsev/zserio-cpp17/pull/157)、[zserio-cpp17 #158](https://github.com/ndsev/zserio-cpp17/pull/158)：改了用 CMake 写的代码检查脚本。
+- [GreekBot #13](https://github.com/guard3/GreekBot/pull/13)、[LotusRpc #328](https://github.com/tzijnge/LotusRpc/pull/328)：在 CMake 构建文件里登记了新增的查询语句和测试。
+- [transport-tracker #371](https://github.com/georgejkaye/transport-tracker/pull/371)：改了建立数据库连接的方式，并加上了较短的网络超时。没有改动读取密码的部分。
+- [wells4hydrogeology #55](https://github.com/RJbalikian/wells4hydrogeology/pull/55)：元数据以表格形式传入时，以前会被忽略，现在会合并进来，所以有些结果会和以前不同。
+- [homelab #62](https://github.com/dezeroku/homelab/pull/62)：这个脚本会格式化硬盘。修改后，第一次运行就会一路做到格式化，所以加了两处检查：分区不是这次新建的，或者擦除没有正常结束，就停下来。只在虚拟机里测过，没有在真实硬盘上试过，用之前请先备份。
+- [jparse #80](https://github.com/xexyl/jparse/pull/80)：重新生成了 `jparse.ref.c`。这类生成的文件很难靠人读懂，建议用自己的 flex 再生成一次来比对。
+- [lzip-go #181](https://github.com/sorairolake/lzip-go/pull/181)：调整了删除原文件的时机，确认新文件完整写好之后才删除。
+
+<details>
+<summary><b>按条目列出的清单</b></summary>
 
 | 项目 | 修了什么 | 合并请求 |
 | --- | --- | --- |
@@ -16,6 +260,7 @@
 |  | 打开空的或格式不对的脚本时程序出错，没有给出提示 | [#1000](https://github.com/ImperialCollegeLondon/FROG/pull/1000) |
 | [MichaelGoodeaux/TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) | `formatDate` 在部分时区会差一天 | [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) |
 |  | 从 npm 安装后无法导入 | [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37) |
+| [Partonetrain/trains_tweaks](https://github.com/Partonetrain/trains_tweaks) | `/kill_non_players` 会漏掉一些生物，偶尔还会让服务器卡死 | [#14](https://github.com/Partonetrain/trains_tweaks/pull/14) |
 | [RJbalikian/wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) | 自带的类型设置装不下 12 位的井编号，不同的井变成同一个编号 | [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) |
 |  | 直接传入表格数据时报错，单独的元数据表被忽略 | [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | 免费账号无法上传，非英文文件名变成乱码 | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
@@ -54,19 +299,6 @@
 |  | 字符串长度多算了引号 | [#83](https://github.com/xexyl/jparse/pull/83) |
 | [xseman/log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | 启动时检查失败会让整个程序退出 | [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29) |
 
-## 请多留意的几处
-
-有些改动碰到了依赖、构建设置，或者会删除文件、格式化硬盘的代码。这些地方更容易出问题，我单独列在这里，请作者合并前多看一眼。
-
-- [FROG #998](https://github.com/ImperialCollegeLondon/FROG/pull/998)：把依赖 python-statemachine 从 2.3.6 升级到 3.2.3。我核对过，锁定文件里的校验值与 PyPI 一致。这个版本 2026 年 12 月 29 日才发布，如果想稳妥一些，可以先等一等。
-- [gofile-uploader #21](https://github.com/alexmi256/gofile-uploader/pull/21)：把自动测试的系统固定为 Ubuntu 24.04；免费账号改为从本地记录里查找文件夹和已上传的文件。
-- [TypedDataHandler #37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37)：改了 `package.json` 里的入口文件路径。
-- [zserio-cpp17 #157](https://github.com/ndsev/zserio-cpp17/pull/157)、[zserio-cpp17 #158](https://github.com/ndsev/zserio-cpp17/pull/158)：改了用 CMake 写的代码检查脚本。
-- [GreekBot #13](https://github.com/guard3/GreekBot/pull/13)、[LotusRpc #328](https://github.com/tzijnge/LotusRpc/pull/328)：在 CMake 构建文件里登记了新增的查询语句和测试。
-- [transport-tracker #371](https://github.com/georgejkaye/transport-tracker/pull/371)：改了建立数据库连接的方式，并加上了较短的网络超时。没有改动读取密码的部分。
-- [wells4hydrogeology #55](https://github.com/RJbalikian/wells4hydrogeology/pull/55)：元数据以表格形式传入时，以前会被忽略，现在会合并进来，所以有些结果会和以前不同。
-- [homelab #62](https://github.com/dezeroku/homelab/pull/62)：这个脚本会格式化硬盘。修改后，第一次运行就会一路做到格式化，所以加了两处检查：分区不是这次新建的，或者擦除没有正常结束，就停下来。只在虚拟机里测过，没有在真实硬盘上试过，用之前请先备份。
-- [jparse #80](https://github.com/xexyl/jparse/pull/80)：重新生成了 `jparse.ref.c`。这类生成的文件很难靠人读懂，建议用自己的 flex 再生成一次来比对。
-- [lzip-go #181](https://github.com/sorairolake/lzip-go/pull/181)：调整了删除原文件的时机，确认新文件完整写好之后才删除。
+</details>
 
 怎样做的检查，见[安全检查](docs/safety.zh-CN.md)。

@@ -2,9 +2,253 @@
 
 [中文](FIXES.zh-CN.md) · [Back to the front page](README.md)
 
-As of December 30, 2026, I have sent 45 fixes to 23 projects. All of them are still waiting for their maintainers, and none has been merged yet.
+This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2013. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-Each pull request explains how to reproduce the problem, how I tested the fix, and what I could not test.
+As of December 30, 2026, there are 46 fixes in 24 projects. All of them are still waiting for their maintainers, and none has been merged, so “with the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+
+[For research](#for-research) · [For communities, everyday life and home](#for-communities-everyday-life-and-home) · [For games, web pages and small devices](#for-games-web-pages-and-small-devices) · [Command line and developer tools](#command-line-and-developer-tools) · [Please look twice at these](#please-look-twice-at-these)
+
+## For research
+
+### FROG
+
+The spectrometer software from Imperial College London. The story of the measurement scripts that stopped is on the [front page](README.md#frog).
+
+I met two more problems while testing. If a device failed to open once, the “Run” button stayed grey until the program was restarted. Opening an empty script, or one in the wrong format, caused an error without any explanation.
+
+Pull requests [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) · [#999](https://github.com/ImperialCollegeLondon/FROG/pull/999) · [#1000](https://github.com/ImperialCollegeLondon/FROG/pull/1000)<br>
+<sub>Tested only with the simulated devices that come with the software, not with a real instrument.</sub>
+
+### wells4hydrogeology
+
+The Illinois tool for modelling layers underground. The story of the well numbers is on the [front page](README.md#wells4hydrogeology).
+
+The code was already meant to accept tables directly, but doing so gave an error, and well locations supplied separately were ignored without a message. Both work with the change.
+
+Pull requests [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) · [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55)<br>
+<sub>Tested only on Linux with one set of package versions. The statewide data has not been run.</sub>
+
+### vscode-igorpro
+
+Igor Pro is software that scientists use to analyse data and draw graphs. fujidana wrote this extension for VS Code, with highlighting, completion and syntax checks. It is not an official product. In more than four years it has had over 200 commits, nearly all of them fujidana's own.
+
+The extension didn't recognise functions whose parameters are spread over several lines. In [the issue](https://github.com/fujidana/vscode-igorpro/issues/64), fujidana suggests writing them on one line, and notes that a fix isn't planned for now. The rules and examples there are so complete that I gave it a try. As it was never part of fujidana's plans, either answer is fine.
+
+Pull request [#93](https://github.com/fujidana/vscode-igorpro/pull/93)<br>
+<sub>Not tried in a running VS Code, and not compared with Igor Pro itself.</sub>
+
+### libtmpl
+
+A library of mathematical functions in C that needs nothing but a C compiler. It grew out of tools for processing radio data from the Cassini spacecraft. ryanmaguire has worked on it for almost six years, with more than 3,600 commits, over 1,100 of them this year.
+
+[An issue](https://github.com/ryanmaguire/libtmpl/issues/30) from September says that atan2 is less accurate than expected on 64-bit ARM and SPARC machines, for reasons unknown. It turned out that an approximation was being used outside the range where it is accurate enough. Afterwards I compared some nearby functions with the standard library and found four more places that go wrong for very large inputs. One person has written all of these functions, and each has to be right to many decimal places. I admire that.
+
+Pull requests [#42](https://github.com/ryanmaguire/libtmpl/pull/42) · [#43](https://github.com/ryanmaguire/libtmpl/pull/43) · [#44](https://github.com/ryanmaguire/libtmpl/pull/44) · [#45](https://github.com/ryanmaguire/libtmpl/pull/45) · [#46](https://github.com/ryanmaguire/libtmpl/pull/46)<br>
+<sub>The ARM part was tested in an emulator, not on real hardware. SPARC has not been tested.</sub>
+
+## For communities, everyday life and home
+
+### DonnerstagBot
+
+The bot from the top of the [front page](README.md). Two people wrote it, and it was last updated this November.
+
+Besides the daily restart, I fixed three things. Slash commands only worked if the bot had been started on a Thursday. One message that couldn't be sent was enough to stop the whole bot. And the code used a package that was missing from package.json, so a fresh install wouldn't start.
+
+Pull request [#2](https://github.com/Diamomond/DonnerstagBot/pull/2)<br>
+<sub>Tested with simulated dates and messages, never connected to the real Discord.</sub>
+
+### GreekBot
+
+The Discord bot of a community of people from all over the world who are learning Greek. It helps with moderation, roles and activity levels. guard3 has been writing it from scratch for more than five years, without a ready-made bot library.
+
+In September 2023 guard3 [noted](https://github.com/guard3/GreekBot/issues/2) that it didn't compile with GCC. A year later things had improved, but the rest had to wait for a bug in GCC itself. In GCC 15 that bug is gone, so I fixed the few errors that were left.
+
+While testing I found three more. The star count was sometimes one too high. Expired bans were never removed from the records, which could later undo a different ban. And if anyone asked the bot to ban itself, guard3 had a joke ready for it, but the bot never got to say it.
+
+Pull requests [#12](https://github.com/guard3/GreekBot/pull/12) · [#13](https://github.com/guard3/GreekBot/pull/13) · [#14](https://github.com/guard3/GreekBot/pull/14) · [#15](https://github.com/guard3/GreekBot/pull/15)<br>
+<sub>Tested against a local server that imitates Discord, never connected to the real one. GCC 14 still can't compile it.</sub>
+
+### transport-tracker
+
+The website for keeping track of buses and trains. The story of the lost database connection is on the [front page](README.md#transport-tracker).
+
+The other fix is about verification emails. The first request worked, and every request after that gave an error.
+
+Pull requests [#371](https://github.com/georgejkaye/transport-tracker/pull/371) · [#372](https://github.com/georgejkaye/transport-tracker/pull/372)<br>
+<sub>The Docker setup has not been tested. While the database is unreachable, a request can wait for about ten seconds.</sub>
+
+### gofile-uploader
+
+The command line tool for Gofile. The story of the file names and the change to the site is on the [front page](README.md#gofile-uploader).
+
+The same pull request fixes a few smaller things: the retry setting had no effect, empty files caused an error, and leaving the log setting empty created a file called None.
+
+Pull request [#21](https://github.com/alexmi256/gofile-uploader/pull/21)<br>
+<sub>On the real site it was only tried with guest accounts, not with a paid one.</sub>
+
+### homelab
+
+Everything behind dezeroku's servers at home: one group for everyday services, one for backups, and a small machine that lets a USB printer print over the network. After more than three years and about 600 commits, all of it is public in this repository.
+
+[An issue](https://github.com/dezeroku/homelab/issues/61) from March last year says that setting up encryption on a new disk had to be run twice, with a condition commented out the second time, and that it was unclear why the later steps were skipped. Finding out means wiping a disk over and over, which nobody wants to do to a machine at home. I used a virtual machine, where it doesn't matter how often. Once the partition had been created, the program read the disk again, decided that it was no longer empty, and skipped everything after that.
+
+Pull request [#62](https://github.com/dezeroku/homelab/pull/62)<br>
+<sub>Tested only in a virtual machine, not with a real disk. The full wipe has not been run.</sub>
+
+## For games, web pages and small devices
+
+### omUlette
+
+The add-on that exports from Blender to Panda3D. The story of the missing animations is on the [front page](README.md#omulette).
+
+Pull request [#7](https://github.com/lifelandman/omUlette/pull/7)<br>
+<sub>Tested by running Blender from scripts, not through its interface. If several armatures share one action, it is still exported only for the first.</sub>
+
+### trains_tweaks
+
+A Minecraft mod that makes many hard-coded rules of the game adjustable, which is useful for people who build modpacks. Partonetrain has worked on it for two years, and all of its 100 or so commits are their own.
+
+In April last year Partonetrain [opened an issue](https://github.com/Partonetrain/trains_tweaks/issues/6): the `/kill_non_players` command was unreliable, and up to half the time it left something behind. The code was already simple, and Partonetrain didn't know how to do it any better. The command was going down a list and removing from it at the same time, so some entries were skipped. The change makes a copy of the list first. I put 100 pigs on a server and ran the command 20 times with each version. The old one left some behind every time, and the new one left none.
+
+Pull request [#14](https://github.com/Partonetrain/trains_tweaks/pull/14)<br>
+<sub>Tested on a real NeoForge server. The Fabric version compiles but was not run. The command now also removes items lying on the ground.</sub>
+
+### getActualClientRect
+
+Once an element on a web page has been rotated or scaled, the browser has no direct way to tell you where it really is and what shape it has. serranocirrus wrote this small library in 2023 to work that out. The README says that development is paused, though there were still commits this October.
+
+[An issue](https://github.com/serranocirrus/getActualClientRect/issues/6) from March 2024 says that the result is a little too low when the page is scrolled all the way down, with no idea why and no hurry. To measure, the library switches transforms off for a moment. That makes the page shorter, and the browser moves the scroll position by itself.
+
+Pull request [#10](https://github.com/serranocirrus/getActualClientRect/pull/10)<br>
+<sub>Tested only in Chrome, not in Firefox or Safari. A few unusual layouts give a worse result than before, as the pull request explains.</sub>
+
+### arrowpack
+
+A bundler for websites, still in beta. redstarbird started it in April 2022 and has made more than 180 commits this year.
+
+In August redstarbird [found](https://github.com/redstarbird/arrowpack/issues/117) that if the output folder doesn't exist, the program creates it and then crashes. The issue is marked as a major bug, to be fixed in 0.3.0. The program was freeing a piece of memory that it shouldn't free, and the change is very small.
+
+Pull request [#161](https://github.com/redstarbird/arrowpack/pull/161)<br>
+<sub>Tested on Linux. The WebAssembly version was not built, and there is no automated test.</sub>
+
+### LotusRpc
+
+It lets a program on a computer call functions on a microcontroller. You describe the interface once, and the code for both sides is generated, without dynamic memory. Timon Zijnge started it in November 2022 and has updated it every year since.
+
+This November Timon [found](https://github.com/tzijnge/LotusRpc/issues/310) that the generated code doesn't compile when a parameter has the same name as its function. The cause, an example and the possible solutions were all in the issue, and only the time to do it was missing. I followed the first of them. The hard part was worked out by Timon.
+
+Pull request [#328](https://github.com/tzijnge/LotusRpc/pull/328)<br>
+<sub>With Clang, two tests fail on my side, with or without this change.</sub>
+
+### qt-ts-tools
+
+A command line tool for Qt translation files that can merge, sort and extract them. Alexandre Leblanc has been writing it alone for almost three years.
+
+[An issue](https://github.com/mrtryhard/qt-ts-tools/issues/340) from July says that sorting mixes up where in the source code a translation belongs. Some of these places are only given as “5 lines further down”, which no longer fits once the order changes. I followed Qt's own source code to get the rules right, and also fixed a crash that sometimes happened while sorting.
+
+Pull request [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)<br>
+<sub>Compared on 300 randomly generated files, where all places are the same before and after sorting.</sub>
+
+## Command line and developer tools
+
+### whitespace-format
+
+It cleans up extra spaces and empty lines in code. David Pal has worked on it for almost four years, and all 341 commits are David's own.
+
+Both problems only happen on Windows. One was [reported by a user](https://github.com/DavidPal/whitespace-format/issues/74) in the last few days: a folder that `--exclude` should skip was not skipped. The other is a crash when the output is saved to a file.
+
+Pull requests [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)<br>
+<sub>Not tested on a real Windows computer. #76 was tested with Wine.</sub>
+
+### rstcheck-core
+
+A library that checks reStructuredText documents, including the code inside them. Steven Myint started it in 2013, and Christian Riedel has maintained it since 2022.
+
+One false alarm was [reported back in 2016](https://github.com/rstcheck/rstcheck-core/issues/4): link targets that are in use are said to be unused. The issue is labelled “help wanted” and is still open after ten years. I am glad I could pick up something that has waited that long. I found the other problem while testing. Ignore settings written in one file also affected the files after it, so real errors were missed.
+
+Pull requests [#127](https://github.com/rstcheck/rstcheck-core/pull/127) · [#128](https://github.com/rstcheck/rstcheck-core/pull/128)<br>
+<sub>The documentation tests that need internet access can't run on my side.</sub>
+
+### docker-image-cleaner
+
+A tool from the JupyterHub community that removes old images when a server's disk is nearly full. yuvipanda wrote the first version in 2018, and Erik Sundell, Min RK and others have looked after it since.
+
+In June 2023 a maintainer [noticed](https://github.com/jupyterhub/docker-image-cleaner/issues/123) that the folder sizes it calculates are a bit larger than those from `du`, and wasn't sure why. I compared the two item by item. Most of the difference came from counting files again for every link to them. There was one more thing: nodes that an administrator had taken out of use were put back into use after cleaning.
+
+Pull requests [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) · [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194)<br>
+<sub>Not tested on a real cluster. The difference the maintainer saw was larger than the one I could reproduce, so there may be other causes as well.</sub>
+
+### zserio-cpp17
+
+Zserio is a language for describing data formats, and this project generates C++17 code from it. Four people have done most of the work, over more than two years.
+
+[An issue](https://github.com/ndsev/zserio-cpp17/issues/109) from February says that when the code contains a “[” without a partner, the checking script joins everything after it into one line and becomes so slow that it times out. The reason is that CMake doesn't recognise semicolons until the bracket is closed. The other fix is for the `OUTPUT_FILE` argument, which was documented but had no effect.
+
+Pull requests [#157](https://github.com/ndsev/zserio-cpp17/pull/157) · [#158](https://github.com/ndsev/zserio-cpp17/pull/158)<br>
+<sub>The check was not run on the language tests. Warnings that were hidden before may show up there.</sub>
+
+### jparse
+
+A JSON parser in C. Cody Boone Ferguson and Landon Curt Noll began writing it in 2022, originally for the International Obfuscated C Code Contest (IOCCC).
+
+What to do with data that isn't valid UTF-8 is discussed in [an issue](https://github.com/xexyl/jparse/issues/31) with more than a hundred comments. You can see how seriously they take it, and it is not settled yet. I only changed the parser and left alone what is still being discussed. I also fixed three other things: valid strings ending in a backslash were rejected, malformed surrogate pairs were accepted, and the length of a string included its quotes.
+
+Pull requests [#80](https://github.com/xexyl/jparse/pull/80) · [#81](https://github.com/xexyl/jparse/pull/81) · [#82](https://github.com/xexyl/jparse/pull/82) · [#83](https://github.com/xexyl/jparse/pull/83)<br>
+<sub>The companion tool jstrencode was not changed, and jparse may reject some of its output.</sub>
+
+### lzip-go
+
+The lzip compression format written in Go. Shun Sakai started it in April 2024.
+
+Nobody had reported these four problems. I came across them while comparing it with the original lzip. The most important one happens when the disk is full: the compressed file isn't written, but the original has already been deleted. It may be the only copy someone has. The other three are that compressing an empty file gives a broken one, that reading with an empty buffer hangs, and that the dictionary size in the file header is too large.
+
+Pull requests [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](https://github.com/sorairolake/lzip-go/pull/181) · [#182](https://github.com/sorairolake/lzip-go/pull/182) · [#183](https://github.com/sorairolake/lzip-go/pull/183)<br>
+<sub>#181 changes one behaviour: when decompressing a file without the .lz extension, .out is added to the new name.</sub>
+
+### log4js-appender-cloudwatch
+
+A plugin that sends the logs of Node.js programs to AWS CloudWatch. Filip Seman started it in January 2024 and released 0.6.2 a few days ago.
+
+In November 2024 a user [first thanked the author](https://github.com/xseman/log4js-appender-cloudwatch/issues/11) and then mentioned a small problem: with a wrong key, the whole application exits. The month after, Filip [opened an issue](https://github.com/xseman/log4js-appender-cloudwatch/issues/18) saying that error handling should be better, and labelled it “help wanted”. With the change, a failed connection only prints an error and the application keeps running.
+
+Pull request [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)<br>
+<sub>Tested with a local imitation of the service, never connected to the real AWS.</sub>
+
+### TypedDataHandler
+
+The TypeScript library. The story of the missing day is on the [front page](README.md#typeddatahandler).
+
+The other fix is for importing it after installing from npm, which failed because the path in package.json didn't match where the file is. People will be able to use it once Michael publishes a new version.
+
+Pull requests [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) · [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37)<br>
+<sub>Dates are read as UTC by default, following the original tests. Michael may prefer local time.</sub>
+
+### utilities
+
+Tools that Roger Whitcomb wrote for personal use, collected over ten years and more than 2,100 commits. There are Windows batch files, and there is a calculator you can write programs in. The README says that most were made because Roger needed them, and that others may find them useful too.
+
+In January 2024 Roger [found](https://github.com/rlwhitcomb/utilities/issues/648) that `max` and `min` in the calculator evaluate their first argument once too often, and added a short example that counts, so you can see it by running it. With an example that clear, I only had to follow it. `sumof` and `productof` had the same problem and are fixed too.
+
+Pull request [#862](https://github.com/rlwhitcomb/utilities/pull/862)<br>
+<sub>On my side the full test run stops at a step unrelated to this change. Run separately, the tests pass.</sub>
+
+## Please look twice at these
+
+A few changes touch dependencies, build settings, or code that deletes files or formats disks. Those are the places where mistakes matter most, so I have listed them here. If one of these is yours, please give it a little extra attention before merging.
+
+- [FROG #998](https://github.com/ImperialCollegeLondon/FROG/pull/998) upgrades the python-statemachine dependency from 2.3.6 to 3.2.3. I checked that the hashes in the lock file match PyPI. That version was only released on December 29, 2026, so you may prefer to wait a while.
+- [gofile-uploader #21](https://github.com/alexmi256/gofile-uploader/pull/21) pins the test workflow to Ubuntu 24.04. For free accounts, folders and uploaded files are now looked up in the local history.
+- [TypedDataHandler #37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37) changes the entry point paths in `package.json`.
+- [zserio-cpp17 #157](https://github.com/ndsev/zserio-cpp17/pull/157) and [zserio-cpp17 #158](https://github.com/ndsev/zserio-cpp17/pull/158) change CMake scripts used for code checks.
+- [GreekBot #13](https://github.com/guard3/GreekBot/pull/13) and [LotusRpc #328](https://github.com/tzijnge/LotusRpc/pull/328) register a new query and a new test in the CMake build files.
+- [transport-tracker #371](https://github.com/georgejkaye/transport-tracker/pull/371) changes how the database connection is opened, and adds shorter network timeouts. The part that reads the password is unchanged.
+- [wells4hydrogeology #55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) merges metadata that is passed in as a dataframe. It used to be ignored, so some results will differ from before.
+- [homelab #62](https://github.com/dezeroku/homelab/pull/62) changes a script that formats disks. The first run now continues all the way to formatting, so I added two checks: it stops if the partition was not created by this run, or if the wipe did not finish normally. It has only been tested in a virtual machine, not on a real disk, so please make a backup first.
+- [jparse #80](https://github.com/xexyl/jparse/pull/80) regenerates `jparse.ref.c`. Generated files like this are hard to review by eye, so I suggest generating it again with your own copy of flex and comparing.
+- [lzip-go #181](https://github.com/sorairolake/lzip-go/pull/181) changes when the original file is deleted. It now happens only after the new file has been written completely.
+
+<details>
+<summary><b>The same fixes as a list</b></summary>
 
 | Project | What was fixed | Pull request |
 | --- | --- | --- |
@@ -16,6 +260,7 @@ Each pull request explains how to reproduce the problem, how I tested the fix, a
 |  | Empty or malformed scripts raised an uncaught error instead of showing a message | [#1000](https://github.com/ImperialCollegeLondon/FROG/pull/1000) |
 | [MichaelGoodeaux/TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) | `formatDate` was one day off in some time zones | [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) |
 |  | The package on npm could not be imported | [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37) |
+| [Partonetrain/trains_tweaks](https://github.com/Partonetrain/trains_tweaks) | `/kill_non_players` missed some entities, and could occasionally freeze the server | [#14](https://github.com/Partonetrain/trains_tweaks/pull/14) |
 | [RJbalikian/wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) | The included data types could not hold 12-digit well numbers, so different wells ended up with the same number | [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) |
 |  | Passing in a dataframe failed, and a separate metadata table was ignored | [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | Uploads failed for free accounts, and non-ASCII file names were garbled | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
@@ -54,19 +299,6 @@ Each pull request explains how to reproduce the problem, how I tested the fix, a
 |  | The stored string length included the quotes | [#83](https://github.com/xexyl/jparse/pull/83) |
 | [xseman/log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | A failed check at startup terminated the whole application | [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29) |
 
-## Please look twice at these
-
-A few changes touch dependencies, build settings, or code that deletes files or formats disks. Those are the places where mistakes matter most, so I have listed them here. If one of these is yours, please give it a little extra attention before merging.
-
-- [FROG #998](https://github.com/ImperialCollegeLondon/FROG/pull/998) upgrades the python-statemachine dependency from 2.3.6 to 3.2.3. I checked that the hashes in the lock file match PyPI. That version was only released on December 29, 2026, so you may prefer to wait a while.
-- [gofile-uploader #21](https://github.com/alexmi256/gofile-uploader/pull/21) pins the test workflow to Ubuntu 24.04. For free accounts, folders and uploaded files are now looked up in the local history.
-- [TypedDataHandler #37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37) changes the entry point paths in `package.json`.
-- [zserio-cpp17 #157](https://github.com/ndsev/zserio-cpp17/pull/157) and [zserio-cpp17 #158](https://github.com/ndsev/zserio-cpp17/pull/158) change CMake scripts used for code checks.
-- [GreekBot #13](https://github.com/guard3/GreekBot/pull/13) and [LotusRpc #328](https://github.com/tzijnge/LotusRpc/pull/328) register a new query and a new test in the CMake build files.
-- [transport-tracker #371](https://github.com/georgejkaye/transport-tracker/pull/371) changes how the database connection is opened, and adds shorter network timeouts. The part that reads the password is unchanged.
-- [wells4hydrogeology #55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) merges metadata that is passed in as a dataframe. It used to be ignored, so some results will differ from before.
-- [homelab #62](https://github.com/dezeroku/homelab/pull/62) changes a script that formats disks. The first run now continues all the way to formatting, so I added two checks: it stops if the partition was not created by this run, or if the wipe did not finish normally. It has only been tested in a virtual machine, not on a real disk, so please make a backup first.
-- [jparse #80](https://github.com/xexyl/jparse/pull/80) regenerates `jparse.ref.c`. Generated files like this are hard to review by eye, so I suggest generating it again with your own copy of flex and comparing.
-- [lzip-go #181](https://github.com/sorairolake/lzip-go/pull/181) changes when the original file is deleted. It now happens only after the new file has been written completely.
+</details>
 
 How I check each fix is described in [Safety checks](docs/safety.md).

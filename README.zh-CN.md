@@ -26,64 +26,73 @@
 
 > **余力还没有正式开始，也没有在招募志愿者。** 目前只有我一个人，有空才做，所以会比较慢，请多包涵。
 
+## 写给作者们
+
+Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上的考虑，我能理解。可我始终觉得，这些模型能有今天，开源是绕不过去的一段路。那么多人把自己写的代码放到网上，谁都可以看，谁都可以用，一放就是很多年。
+
+我绝对算不上一个好的工程师。靠着这些模型，我现在一个人能维护四五个企业级项目，从前我想都不敢想。夜里看着屏幕上一行行代码跑出来，我常常想起那些素不相识的人。这里面也许就有谁多年前写下的一小段，那时候他大概也是一个人坐在电脑前，改到很晚。
+
+我翻过很多这样的项目。只有几颗星，很少有人留言，作者还是一年一年地守着。像开头那样的求助，我见过好几次，写下来很久，也没有人回答。看到这样的话，我心里会难受一下。
+
+我受了你们很多好处，一直没有机会当面说声谢谢。现在手上有一点余力，想回来看看你们。那些卡了很久的地方，我们一起试试。
+
+做这件事的第一天，有位作者回信说，这周晚些时候会看看我们的修复。就这么一句话，我开心了一整天。
+
 ## 修过的一些问题
 
-截至 2026 年 12 月 30 日，我向 23 个项目提交了 45 个修复，都还在等作者查看，还没有一个被合并。下面是其中六个，其余的都在[修复记录](FIXES.zh-CN.md)里。
+截至 2026 年 12 月 30 日，我向 24 个项目提交了 46 个修复，都还在等作者查看，还没有一个被合并。下面挑六个项目说一说，其余的在[修复记录](FIXES.zh-CN.md)里。
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/frog.svg" alt="雪地上的一台光谱仪" width="100%">
-<p><b><a href="https://github.com/ImperialCollegeLondon/FROG">FROG</a></b><br>
-伦敦帝国理工学院用它控制光谱仪，测量冰雪这类地表怎样向太空散热。</p>
-<p>升级一个依赖以后，测量脚本总是停在“移动中”。原来，新版本里“移动完成”的通知刚登记好，就被当成垃圾清理掉了。</p>
-<p><a href="https://github.com/ImperialCollegeLondon/FROG/pull/998">看这份修改</a></p>
-</td>
-<td width="50%" valign="top">
-<img src="assets/transport.svg" alt="傍晚的电车" width="100%">
-<p><b><a href="https://github.com/georgejkaye/transport-tracker">transport-tracker</a></b><br>
-一个用来记录自己坐过哪些公共交通的网站。</p>
-<p>后台偶尔会整个停住，重启才能恢复。数据库的连接断了以后，程序还一直拿着旧的那条。修改后，每次用之前先看一眼，断了就重新连上。</p>
-<p><a href="https://github.com/georgejkaye/transport-tracker/pull/371">看这份修改</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/dates.svg" alt="同一时刻，一边是 23 日的夜里，一边是 24 日的白天" width="100%">
-<p><b><a href="https://github.com/MichaelGoodeaux/TypedDataHandler">TypedDataHandler</a></b><br>
-处理日期、数字和邮箱地址的 TypeScript 小工具。</p>
-<p>7 月 24 日，格式化之后成了 7 月 23 日。原因在时区：伦敦的零点，在美洲还是前一天的晚上。换一台时区不同的电脑，这个问题可能就不出现，所以很难查。</p>
-<p><a href="https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36">看这份修改</a></p>
-</td>
-<td width="50%" valign="top">
-<img src="assets/eggs.svg" alt="一个鸡蛋在走路，画成一格一格的动画" width="100%">
-<p><b><a href="https://github.com/lifelandman/omUlette">omUlette</a></b><br>
-把 Blender 里的模型和动画导出给 Panda3D 游戏引擎，文件格式就叫 egg。</p>
-<p>有些动画明明勾选了，导出的文件里却没有。修改后，没有放进 NLA 轨道的动画也会一起导出。</p>
-<p><a href="https://github.com/lifelandman/omUlette/pull/7">看这份修改</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/files.svg" alt="写着中文字的文件正飞向云端" width="100%">
-<p><b><a href="https://github.com/alexmi256/gofile-uploader">gofile-uploader</a></b><br>
-把文件上传到 Gofile 的命令行工具。</p>
-<p>文件名里有“美”这样的字，传上去就变成一串符号；网站改版以后，免费账号也不能上传了。这份修改把两件事一起处理了。</p>
-<p><a href="https://github.com/alexmi256/gofile-uploader/pull/21">看这份修改</a></p>
-</td>
-<td width="50%" valign="top">
-<img src="assets/wells.svg" alt="一排水井，通到地下的含水层" width="100%">
-<p><b><a href="https://github.com/RJbalikian/wells4hydrogeology">wells4hydrogeology</a></b><br>
-伊利诺伊州的地质调查局和水资源调查局用它整理水井资料，推算地下的分层。</p>
-<p>样例数据里有 3782 口井，转换以后只剩下 2 个不同的编号。编号有 12 位，存放它的数字类型装不下，程序也没有报错。</p>
-<p><a href="https://github.com/RJbalikian/wells4hydrogeology/pull/54">看这份修改</a></p>
-</td>
-</tr>
-</table>
+### FROG
+
+<img align="right" width="42%" src="assets/frog.svg" alt="雪地上的一台光谱仪">[FROG](https://github.com/ImperialCollegeLondon/FROG) 是伦敦帝国理工学院一个课题组用来控制光谱仪的软件。他们主要测冰和雪在远红外波段放出多少热量，数据给气候研究用。代码从 2022 年 10 月写到现在，一千七百多次提交，大部分是 Alex Dewar 写的。
+
+2024 年 12 月，他们升级了一个依赖库，之后测量脚本一运行就停在“移动中”。Alex [开了 issue](https://github.com/ImperialCollegeLondon/FROG/issues/739)，写了怎么重现，也写了一个能绕过去的办法。可是 Alex 没有就这样绕过去，担心别的地方也藏着同样的问题，就先把版本固定住，想等有时间再把根源找出来。两年了，版本现在还固定着。
+
+我很喜欢这份认真，手上又正好有空，就接着往下查。程序登记“移动完成”这个通知时，新版本给的是一个临时对象，刚登记好就被清理掉了，通知也就一直收不到。Alex 担心的别处，我也一处一处看过，没有同样的问题。[这份修改](https://github.com/ImperialCollegeLondon/FROG/pull/998)在软件自带的模拟设备上跑通了，还没有接过真正的仪器。<br clear="all">
+
+### transport-tracker
+
+<img align="right" width="42%" src="assets/transport.svg" alt="傍晚的电车">[transport-tracker](https://github.com/georgejkaye/transport-tracker) 是一个网站，用来记录坐过哪些公交和火车。George Kaye 从 2020 年 7 月写起，六年多，一千六百多次提交都是自己一个人写的，今年写得最勤，有八百多次。
+
+这个月 George [开了一个 issue](https://github.com/georgejkaye/transport-tracker/issues/310)：后台偶尔会卡住，好像是数据库连接断了，不知道是什么引起的，但想把它修好。
+
+偶尔才发生的毛病，守着它的时候往往不来。我在自己这边搭了一套，一次次把数据库连接断开，看它会怎么样。程序只在启动时连一次数据库，断了以后还拿着旧的那条，只有重启才会好。[修改后](https://github.com/georgejkaye/transport-tracker/pull/371)，每次用之前会先检查，断了就重新连上。George 那台服务器上的连接为什么会断，我这边查不到，合并请求里也写了。<br clear="all">
+
+### TypedDataHandler
+
+<img align="right" width="42%" src="assets/dates.svg" alt="同一时刻，一边是 23 日的夜里，一边是 24 日的白天">[TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) 是 Michael Goodeaux 写的 TypeScript 工具库，处理日期、数字、邮箱地址这些常见数据。仓库是 2023 年 7 月 24 日建的，今年 10 月刚发了 1.0.5。
+
+建好仓库才两天，Michael 就[遇上一件怪事](https://github.com/MichaelGoodeaux/TypedDataHandler/issues/9)：日期格式化出来总是差一天。查了一个小时左右没查到原因，只好先把这个功能注释掉，给 issue 加了“help wanted”标签。三年多过去，标签还在，这个功能也还停在那里。
+
+原因在时区。代码里的 7 月 24 日指的是世界标准时间的零点，美洲这时还是 23 日傍晚，格式化出来就成了 23 日。电脑时区如果设成标准时间，测试又能通过，所以不好发现。[修改后](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36)我在丹佛、上海等五个时区测过，结果都对，Michael 当初写的两个测试也原样放了回来。那两个测试里用的日期，就是建仓库的那一天。改动不大，希望这个停了三年的功能能重新用起来。<br clear="all">
+
+### omUlette
+
+<img align="right" width="42%" src="assets/eggs.svg" alt="一个鸡蛋在走路，画成一格一格的动画">[omUlette](https://github.com/lifelandman/omUlette) 是一个 Blender 插件，把模型和动画导出成 Panda3D 游戏引擎用的 egg 格式。lifelandman 从 2023 年 4 月开始写，所有提交都是自己写的，Blender 升到 5.0 以后也跟着做了适配。
+
+今年 8 月[有用户来问](https://github.com/lifelandman/omUlette/issues/6)：动画在列表里看得到，也勾选了，导出的文件里却没有，导成别的格式又是正常的。
+
+花了很多工夫做好的角色，到了游戏里却不会动，换了谁都会着急。要弄清楚哪种情况会漏，得把 Blender 里的几种设置挨个试一遍，这个插件只有一位作者，我就想分担一点。没有放进 NLA 轨道的动画会被跳过，[修改后](https://github.com/lifelandman/omUlette/pull/7)会一起导出。路上还遇到几处导出崩溃，也一起修了。我是用脚本调用 Blender 测的，没有在界面上操作过。<br clear="all">
+
+### gofile-uploader
+
+<img align="right" width="42%" src="assets/files.svg" alt="写着中文字的文件正飞向云端">[gofile-uploader](https://github.com/alexmi256/gofile-uploader) 是往 Gofile 网站传文件的命令行工具，Alex Mihailescu 从 2023 年 9 月开始写。
+
+去年 9 月 Alex 发现，文件名里有“美”这类字的时候，传上去会变成一串符号。[issue](https://github.com/alexmi256/gofile-uploader/issues/17) 里记了试过的办法：用浏览器上传正常，把请求复制出来重发也正常，换了几种编码都没用，最后说没有别的思路了。今年 3 月前后网站改版，整个工具都用不了，Alex 在 README 开头写明了，说已经开始查。
+
+这份记录帮了我很大的忙。前面的路 Alex 都走过了，我接着往下，去查发送请求的那个库，发现它默认会给英文以外的字符转码。[修改后](https://github.com/alexmi256/gofile-uploader/pull/21)，中文和日文的文件名能原样传上去，网站改版的问题也一起处理了，免费账号可以重新上传。我用游客账号在真实网站上试过，付费账号没有试。<br clear="all">
+
+### wells4hydrogeology
+
+<img align="right" width="42%" src="assets/wells.svg" alt="一排水井，通到地下的含水层">[wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) 是伊利诺伊州地质调查局和水资源调查局一起做的，用打井时留下的记录建立地下的分层模型。代码主要是 RJ Balikian 写的，2023 年 1 月开始，这个月还在更新。
+
+去年 2 月 RJ [开了一个 issue](https://github.com/RJbalikian/wells4hydrogeology/issues/37)，只有两句话：有个函数好像不如以前稳定，不确定为什么，可能和 Linux 有关。
+
+说不清哪里不对的问题，别人很难接手，也就容易一直放着。我想先替 RJ 找找看，用项目自带的样例数据一步步试这个函数，发现 3782 口井的编号处理完只剩下 2 个。编号有 12 位，存它的类型最多放得下 10 位，超出以后数字就错了，而且不报错。[修改后](https://github.com/RJbalikian/wells4hydrogeology/pull/54)编号能正确保留。RJ 当初遇到的是不是这个问题，我不确定，合并请求里也写了。<br clear="all">
 
 ## 提交之前，我会做这些检查
 
-把陌生人写的代码放进自己的项目，有顾虑是很自然的。现在，每个修复都要走完下面这几步，才会提交给你。
+收到陌生人写的代码，谨慎一点是应该的。现在每个修复都要走完下面这几步，才会提交给你。
 
 <p align="center">
   <picture>
@@ -92,9 +101,9 @@
   </picture>
 </p>
 
-也有我做不到的地方。第二遍检查同样由 AI 来做，目前没有另一个人复核；最早的 35 个修复是提交之后才补查的；测试也不可能覆盖所有情况。所以合并之前，还是请你自己看一遍。
+有几点要说明。第二遍检查也是 AI 做的，目前没有别的人复核。最早的 35 个修复是提交以后才补查的。测试也不可能覆盖所有情况，所以合并之前请你自己再看一遍。
 
-每一步具体查什么、还有哪些没做到、发现问题怎么告诉我，都写在[安全检查](docs/safety.zh-CN.md)里，方便你核对。
+每一步查什么、哪些还没做到、发现问题怎么告诉我，写在[安全检查](docs/safety.zh-CN.md)里。
 
 ## 如果你收到了我的提交
 

@@ -2,7 +2,7 @@
 
 [中文](safety.zh-CN.md) · [Back to the front page](../README.md)
 
-If you received a pull request from me, this page is for you. I would like to be clear about how each fix is checked, and just as clear about what I am not able to do.
+This page is for maintainers who received a pull request from me. It explains how each fix is checked, and what is still missing.
 
 ## Before I start
 
@@ -29,11 +29,11 @@ Once a fix is written, all of the changes are read again from the beginning in a
 
 If anything can't be explained, I don't send it.
 
-## What you should know
+## What is still missing
 
 **The second check is also done by AI.** It is separate from writing the fix, but it uses the same model and may miss the same things. No second person reviews the fixes at the moment.
 
-**The first 35 fixes were sent before this second check existed.** On December 30, 2026, I went back over all 45 fixes sent by then and checked them in the same way. I found no malicious code. The places that deserve extra attention are listed in [Fixes so far](../FIXES.md#please-look-twice-at-these).
+**The first 35 fixes were sent before this second check existed.** On December 30, 2026, I went back over all 46 fixes sent by then and checked them in the same way. I found no malicious code. The places that deserve extra attention are listed in [Fixes so far](../FIXES.md#please-look-twice-at-these).
 
 **Testing is limited.** I can usually test on only one or two systems, and many fixes have not been tried with real devices, accounts or services. I do my best to say in each pull request what was not tested.
 
