@@ -16,7 +16,11 @@
 
 <br>
 
-<img align="right" width="380" src="assets/robot.svg" alt="星期四到了，小机器人在日历前高兴地举起双手">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/robot.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/robot.svg" width="270">
+  <img align="right" width="380" src="assets/robot.svg" alt="星期四到了，小机器人在日历前高兴地举起双手">
+</picture>
 
 有个聊天机器人叫 DonnerstagBot。Donnerstag 是德语里的“星期四”。到了星期四，它会在群里发图庆祝；其他日子有人提起，它就劝人家再等等。
 
@@ -50,7 +54,11 @@ Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上�
 
 截至 2026 年 12 月 30 日，我向 24 个项目提交了 46 个修复，都还在等作者查看，还没有一个被合并。下面挑六个项目说一说，其余的在[修复记录](FIXES.zh-CN.md)里。
 
-<img align="right" width="380" src="assets/frog.svg" alt="雪地上的一台光谱仪">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/frog.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/frog.svg" width="270">
+  <img align="right" width="380" src="assets/frog.svg" alt="雪地上的一台光谱仪">
+</picture>
 
 ### FROG
 
@@ -76,7 +84,11 @@ Alex 在 [issue](https://github.com/ImperialCollegeLondon/FROG/issues/739) 里�
 
 <br>
 
-<img align="left" width="380" src="assets/transport.svg" alt="傍晚的电车">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/transport.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/transport.svg" width="270">
+  <img align="left" width="380" src="assets/transport.svg" alt="傍晚的电车">
+</picture>
 
 ### transport-tracker
 
@@ -100,7 +112,11 @@ George 那台服务器上的连接为什么会断，我这边查不到，合并�
 
 <br>
 
-<img align="right" width="380" src="assets/dates.svg" alt="同一时刻，一边是 23 日的夜里，一边是 24 日的白天">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/dates.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/dates.svg" width="270">
+  <img align="right" width="380" src="assets/dates.svg" alt="同一时刻，一边是 23 日的夜里，一边是 24 日的白天">
+</picture>
 
 ### TypedDataHandler
 
@@ -124,7 +140,11 @@ George 那台服务器上的连接为什么会断，我这边查不到，合并�
 
 <br>
 
-<img align="left" width="380" src="assets/eggs.svg" alt="一个鸡蛋在走路，画成一格一格的动画">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/eggs.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/eggs.svg" width="270">
+  <img align="left" width="380" src="assets/eggs.svg" alt="一个鸡蛋在走路，画成一格一格的动画">
+</picture>
 
 ### omUlette
 
@@ -148,7 +168,11 @@ George 那台服务器上的连接为什么会断，我这边查不到，合并�
 
 <br>
 
-<img align="right" width="380" src="assets/files.svg" alt="写着中文字的文件正飞向云端">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/files.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/files.svg" width="270">
+  <img align="right" width="380" src="assets/files.svg" alt="写着中文字的文件正飞向云端">
+</picture>
 
 ### gofile-uploader
 
@@ -174,7 +198,11 @@ George 那台服务器上的连接为什么会断，我这边查不到，合并�
 
 <br>
 
-<img align="left" width="380" src="assets/wells.svg" alt="一排水井，通到地下的含水层">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/wells.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/wells.svg" width="270">
+  <img align="left" width="380" src="assets/wells.svg" alt="一排水井，通到地下的含水层">
+</picture>
 
 ### wells4hydrogeology
 
@@ -213,7 +241,11 @@ RJ 当初遇到的是不是这个问题，我不确定，合并请求里也写�
 
 ## 如果你收到了我的提交
 
-<img align="right" width="380" src="assets/mail.svg" alt="家门口的信箱里放着一封信">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/mail.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/mail.svg" width="270">
+  <img align="right" width="380" src="assets/mail.svg" alt="家门口的信箱里放着一封信">
+</picture>
 
 谢谢你愿意花时间看。
 
@@ -223,7 +255,11 @@ RJ 当初遇到的是不是这个问题，我不确定，合并请求里也写�
 
 ## 如果你的项目需要帮助
 
-<img align="left" width="380" src="assets/plane.svg" alt="亮着灯的窗口飞出一架纸飞机，提灯的人正朝它走来">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/plane.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/plane.svg" width="270">
+  <img align="left" width="380" src="assets/plane.svg" alt="亮着灯的窗口飞出一架纸飞机，提灯的人正朝它走来">
+</picture>
 
 如果有个问题困扰了你很久，欢迎[给我留言](https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml)。告诉我项目地址、遇到了什么问题、怎样能重现，中文或英文都可以。
 

@@ -16,7 +16,11 @@
 
 <br>
 
-<img align="right" width="380" src="assets/robot.svg" alt="It is Thursday, and a small robot throws up its arms in front of a calendar">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/robot.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/robot.svg" width="270">
+  <img align="right" width="380" src="assets/robot.svg" alt="It is Thursday, and a small robot throws up its arms in front of a calendar">
+</picture>
 
 There is a chat bot called DonnerstagBot. Donnerstag is German for Thursday. When Thursday comes, it posts a picture to celebrate. If someone brings it up on any other day, it tells them to wait a little longer.
 
@@ -52,7 +56,11 @@ On the first day of doing this, one maintainer wrote back to say they would look
 
 As of December 30, 2026, I have sent 46 fixes to 24 projects. All of them are still waiting for their maintainers, and none has been merged yet. Here is a little more about six of the projects. The rest are in [Fixes so far](FIXES.md).
 
-<img align="right" width="380" src="assets/frog.svg" alt="A spectrometer standing on the snow">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/frog.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/frog.svg" width="270">
+  <img align="right" width="380" src="assets/frog.svg" alt="A spectrometer standing on the snow">
+</picture>
 
 ### FROG
 
@@ -78,7 +86,11 @@ When the program signs up to be told that a move has finished, the new version h
 
 <br>
 
-<img align="left" width="380" src="assets/transport.svg" alt="A tram in the evening">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/transport.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/transport.svg" width="270">
+  <img align="left" width="380" src="assets/transport.svg" alt="A tram in the evening">
+</picture>
 
 ### transport-tracker
 
@@ -102,7 +114,11 @@ What closes the connection on George's server I can't tell from here, and the pu
 
 <br>
 
-<img align="right" width="380" src="assets/dates.svg" alt="The same moment: the night of the 23rd on one side, the day of the 24th on the other">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/dates.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/dates.svg" width="270">
+  <img align="right" width="380" src="assets/dates.svg" alt="The same moment: the night of the 23rd on one side, the day of the 24th on the other">
+</picture>
 
 ### TypedDataHandler
 
@@ -126,7 +142,11 @@ It is a small change. Michael's two original tests are back just as they were, a
 
 <br>
 
-<img align="left" width="380" src="assets/eggs.svg" alt="An egg going for a walk, drawn frame by frame">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/eggs.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/eggs.svg" width="270">
+  <img align="left" width="380" src="assets/eggs.svg" alt="An egg going for a walk, drawn frame by frame">
+</picture>
 
 ### omUlette
 
@@ -150,7 +170,11 @@ I tested by running Blender from scripts and have not used the add-on through it
 
 <br>
 
-<img align="right" width="380" src="assets/files.svg" alt="Files with Chinese characters on them, flying up to a cloud">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/files.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/files.svg" width="270">
+  <img align="right" width="380" src="assets/files.svg" alt="Files with Chinese characters on them, flying up to a cloud">
+</picture>
 
 ### gofile-uploader
 
@@ -176,7 +200,11 @@ I tried it on the real site with guest accounts, but not with a paid one.
 
 <br>
 
-<img align="left" width="380" src="assets/wells.svg" alt="A row of wells reaching down to the groundwater">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/wells.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/wells.svg" width="270">
+  <img align="left" width="380" src="assets/wells.svg" alt="A row of wells reaching down to the groundwater">
+</picture>
 
 ### wells4hydrogeology
 
@@ -215,7 +243,11 @@ A few things to know. The second check is also done by AI, and no other person r
 
 ## If you received a pull request from me
 
-<img align="right" width="380" src="assets/mail.svg" alt="A letter in the mailbox outside a house">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/mail.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/mail.svg" width="270">
+  <img align="right" width="380" src="assets/mail.svg" alt="A letter in the mailbox outside a house">
+</picture>
 
 Thank you for taking the time to look at it.
 
@@ -225,7 +257,11 @@ These fixes were written with Claude Opus 5.6. If your project does not accept c
 
 ## If your project needs help
 
-<img align="left" width="380" src="assets/plane.svg" alt="A paper plane leaves a lit window, and someone with a lantern is coming towards it">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/plane.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/plane.svg" width="270">
+  <img align="left" width="380" src="assets/plane.svg" alt="A paper plane leaves a lit window, and someone with a lantern is coming towards it">
+</picture>
 
 If a problem has been troubling you for a long time, you are welcome to [leave me a message](https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml). Please tell me where the project is, what goes wrong, and how to reproduce it. English and Chinese are both fine.
 
