@@ -1,0 +1,35 @@
+name: Ask for help · 请求帮助
+description: Tell me about a problem in your project. 告诉我你的项目遇到了什么问题。
+labels: ["需要帮助 help wanted"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for writing. I work on this alone in my spare time, so a reply may take a while.
+        Everything here is public. Please leave out passwords, keys and undisclosed security problems.
+
+        谢谢你来留言。目前只有我一个人，有空才能看，回复可能会慢一些。
+        这里的内容都是公开的，请不要写密码、密钥或还没有公开的安全漏洞。
+  - type: input
+    id: project
+    attributes:
+      label: Project link · 项目地址
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What goes wrong? · 遇到了什么问题？
+      description: A link to an existing issue is fine too. 已经有相关的 issue，贴上链接也可以。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can I reproduce it? · 怎样能重现？
+      description: If you are not sure, just tell me what you know. 不确定也没关系，写下你知道的就好。
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else I should know? · 还有什么想告诉我的吗？
+      description: For example, whether you maintain the project, or whether it accepts code written with AI. 比如你是不是作者，项目是否接受用 AI 写的代码。
