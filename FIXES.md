@@ -2,7 +2,7 @@
 
 [中文](FIXES.zh-CN.md) · [Back to the front page](README.md)
 
-As of December 30, 2026, I have sent 39 fixes to 19 projects. All of them are still waiting for their maintainers, and none has been merged yet.
+As of December 30, 2026, I have sent 44 fixes to 22 projects. All of them are still waiting for their maintainers, and none has been merged yet.
 
 Each pull request explains how to reproduce the problem, how I tested the fix, and what I could not test.
 
@@ -16,8 +16,12 @@ Each pull request explains how to reproduce the problem, how I tested the fix, a
 |  | Empty or malformed scripts raised an uncaught error instead of showing a message | [#1000](https://github.com/ImperialCollegeLondon/FROG/pull/1000) |
 | [MichaelGoodeaux/TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) | `formatDate` was one day off in some time zones | [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) |
 |  | The package on npm could not be imported | [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37) |
+| [RJbalikian/wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) | The included data types could not hold 12-digit well numbers, so different wells ended up with the same number | [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) |
+|  | Passing in a dataframe failed, and a separate metadata table was ignored | [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | Uploads failed for free accounts, and non-ASCII file names were garbled | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
 | [fujidana/vscode-igorpro](https://github.com/fujidana/vscode-igorpro) | Function declarations spanning several lines were not recognized | [#93](https://github.com/fujidana/vscode-igorpro/pull/93) |
+| [georgejkaye/transport-tracker](https://github.com/georgejkaye/transport-tracker) | After losing its database connection, the backend had to be restarted | [#371](https://github.com/georgejkaye/transport-tracker/pull/371) |
+|  | Asking for another verification email failed with an error | [#372](https://github.com/georgejkaye/transport-tracker/pull/372) |
 | [guard3/GreekBot](https://github.com/guard3/GreekBot) | The project did not compile with GCC 15 | [#12](https://github.com/guard3/GreekBot/pull/12) |
 |  | The starboard count was one too high after the last reaction was removed | [#13](https://github.com/guard3/GreekBot/pull/13) |
 |  | `/ban` did not notice when the target was the bot itself | [#14](https://github.com/guard3/GreekBot/pull/14) |
@@ -37,6 +41,7 @@ Each pull request explains how to reproduce the problem, how I tested the fix, a
 |  | Wrong sign in sinh for large negative inputs | [#44](https://github.com/ryanmaguire/libtmpl/pull/44) |
 |  | `erfc` returned NaN for large negative inputs | [#45](https://github.com/ryanmaguire/libtmpl/pull/45) |
 |  | Quadruple-precision floor and ceil were sometimes off by one | [#46](https://github.com/ryanmaguire/libtmpl/pull/46) |
+| [serranocirrus/getActualClientRect](https://github.com/serranocirrus/getActualClientRect) | Measured positions were off when the page was scrolled to the bottom | [#10](https://github.com/serranocirrus/getActualClientRect/pull/10) |
 | [sorairolake/lzip-go](https://github.com/sorairolake/lzip-go) | Compressing an empty file produced a corrupt file | [#180](https://github.com/sorairolake/lzip-go/pull/180) |
 |  | Several cases where the original file was lost or an existing file was overwritten | [#181](https://github.com/sorairolake/lzip-go/pull/181) |
 |  | Reading into an empty buffer never returned | [#182](https://github.com/sorairolake/lzip-go/pull/182) |
@@ -57,6 +62,8 @@ A few changes touch dependencies, build settings, or code that deletes files. Th
 - [TypedDataHandler #37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37) changes the entry point paths in `package.json`.
 - [zserio-cpp17 #157](https://github.com/ndsev/zserio-cpp17/pull/157) and [zserio-cpp17 #158](https://github.com/ndsev/zserio-cpp17/pull/158) change CMake scripts used for code checks.
 - [GreekBot #13](https://github.com/guard3/GreekBot/pull/13) and [LotusRpc #328](https://github.com/tzijnge/LotusRpc/pull/328) register a new query and a new test in the CMake build files.
+- [transport-tracker #371](https://github.com/georgejkaye/transport-tracker/pull/371) changes how the database connection is opened, and adds shorter network timeouts. The part that reads the password is unchanged.
+- [wells4hydrogeology #55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) merges metadata that is passed in as a dataframe. It used to be ignored, so some results will differ from before.
 - [jparse #80](https://github.com/xexyl/jparse/pull/80) regenerates `jparse.ref.c`. Generated files like this are hard to review by eye, so I suggest generating it again with your own copy of flex and comparing.
 - [lzip-go #181](https://github.com/sorairolake/lzip-go/pull/181) changes when the original file is deleted. It now happens only after the new file has been written completely.
 

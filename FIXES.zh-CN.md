@@ -2,7 +2,7 @@
 
 [English](FIXES.md) · [回到首页](README.zh-CN.md)
 
-截至 2026 年 12 月 30 日，我向 19 个项目提交了 39 个修复。它们都还在等作者查看，目前没有一个被合并。
+截至 2026 年 12 月 30 日，我向 22 个项目提交了 44 个修复。它们都还在等作者查看，目前没有一个被合并。
 
 每个修复怎样重现、怎样测试、还有什么没有测到，都写在对应的合并请求里。
 
@@ -16,8 +16,12 @@
 |  | 打开空的或格式不对的脚本时程序出错，没有给出提示 | [#1000](https://github.com/ImperialCollegeLondon/FROG/pull/1000) |
 | [MichaelGoodeaux/TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) | `formatDate` 在部分时区会差一天 | [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) |
 |  | 从 npm 安装后无法导入 | [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37) |
+| [RJbalikian/wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) | 自带的类型设置装不下 12 位的井编号，不同的井变成同一个编号 | [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) |
+|  | 直接传入表格数据时报错，单独的元数据表被忽略 | [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | 免费账号无法上传，非英文文件名变成乱码 | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
 | [fujidana/vscode-igorpro](https://github.com/fujidana/vscode-igorpro) | 函数参数写成多行时无法识别 | [#93](https://github.com/fujidana/vscode-igorpro/pull/93) |
+| [georgejkaye/transport-tracker](https://github.com/georgejkaye/transport-tracker) | 数据库连接断开后，后台要重启才能恢复 | [#371](https://github.com/georgejkaye/transport-tracker/pull/371) |
+|  | 再次申请验证邮件时报错 | [#372](https://github.com/georgejkaye/transport-tracker/pull/372) |
 | [guard3/GreekBot](https://github.com/guard3/GreekBot) | 用 GCC 15 无法编译 | [#12](https://github.com/guard3/GreekBot/pull/12) |
 |  | 最后一个星标反应被移除后，计数多 1 | [#13](https://github.com/guard3/GreekBot/pull/13) |
 |  | `/ban` 没有识别出目标是机器人自己 | [#14](https://github.com/guard3/GreekBot/pull/14) |
@@ -37,6 +41,7 @@
 |  | 很大的负数求双曲正弦时正负号相反 | [#44](https://github.com/ryanmaguire/libtmpl/pull/44) |
 |  | 很大的负数求 `erfc` 时得不到数值 | [#45](https://github.com/ryanmaguire/libtmpl/pull/45) |
 |  | 四精度取整有时差 1 | [#46](https://github.com/ryanmaguire/libtmpl/pull/46) |
+| [serranocirrus/getActualClientRect](https://github.com/serranocirrus/getActualClientRect) | 页面滚动到底部时，量出的位置有偏差 | [#10](https://github.com/serranocirrus/getActualClientRect/pull/10) |
 | [sorairolake/lzip-go](https://github.com/sorairolake/lzip-go) | 压缩空文件会得到损坏的文件 | [#180](https://github.com/sorairolake/lzip-go/pull/180) |
 |  | 几种情况下会丢失原文件或覆盖已有文件 | [#181](https://github.com/sorairolake/lzip-go/pull/181) |
 |  | 用空缓冲区读取时卡死 | [#182](https://github.com/sorairolake/lzip-go/pull/182) |
@@ -57,6 +62,8 @@
 - [TypedDataHandler #37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37)：改了 `package.json` 里的入口文件路径。
 - [zserio-cpp17 #157](https://github.com/ndsev/zserio-cpp17/pull/157)、[zserio-cpp17 #158](https://github.com/ndsev/zserio-cpp17/pull/158)：改了用 CMake 写的代码检查脚本。
 - [GreekBot #13](https://github.com/guard3/GreekBot/pull/13)、[LotusRpc #328](https://github.com/tzijnge/LotusRpc/pull/328)：在 CMake 构建文件里登记了新增的查询语句和测试。
+- [transport-tracker #371](https://github.com/georgejkaye/transport-tracker/pull/371)：改了建立数据库连接的方式，并加上了较短的网络超时。没有改动读取密码的部分。
+- [wells4hydrogeology #55](https://github.com/RJbalikian/wells4hydrogeology/pull/55)：元数据以表格形式传入时，以前会被忽略，现在会合并进来，所以有些结果会和以前不同。
 - [jparse #80](https://github.com/xexyl/jparse/pull/80)：重新生成了 `jparse.ref.c`。这类生成的文件很难靠人读懂，建议用自己的 flex 再生成一次来比对。
 - [lzip-go #181](https://github.com/sorairolake/lzip-go/pull/181)：调整了删除原文件的时机，确认新文件完整写好之后才删除。
 
