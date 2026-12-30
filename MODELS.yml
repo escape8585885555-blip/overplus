@@ -1,0 +1,15 @@
+# 只接受各系列当前最新、已向普通用户开放的型号。
+# 更新时附上官方页面，并把旧型号移到 grace，写明截止日期。
+checked: 2026-12-30
+accepted:
+  - family: Claude Opus
+    model: Claude Opus 5.6
+    source: https://platform.claude.com/docs/en/models/overview
+  - family: Claude Fable
+    model: Claude Fable 5.2
+    source: https://platform.claude.com/docs/en/models/overview
+  - family: GPT Astra
+    model: GPT-6.3 Astra
+    source: https://developers.openai.com/api/docs/models
+grace_days: 14
+grace: []
