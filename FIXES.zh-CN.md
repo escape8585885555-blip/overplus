@@ -11,7 +11,7 @@
 
 这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2013 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-截至 2026 年 12 月 30 日，一共 24 个项目、46 个修复。有两个项目已经有了回音，还没有一个被合并。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+截至 2026 年 12 月 30 日，一共 29 个项目、52 个修复。三个项目有了回音，两个修复已经被作者合并。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
 
 点开每个项目，可以看它的故事和我修了什么。
 
@@ -70,6 +70,19 @@ C 语言的数学函数库，只要有 C 编译器就能用，没有别的依赖
 
 合并请求 [#42](https://github.com/ryanmaguire/libtmpl/pull/42) · [#43](https://github.com/ryanmaguire/libtmpl/pull/43) · [#44](https://github.com/ryanmaguire/libtmpl/pull/44) · [#45](https://github.com/ryanmaguire/libtmpl/pull/45) · [#46](https://github.com/ryanmaguire/libtmpl/pull/46)<br>
 <sub>ARM 的部分是用模拟器测的，没有用真机。SPARC 没有测。</sub>
+
+</details>
+
+<details>
+<summary><b>rswap</b>：给水文模型 SWAP 用的 R 语言工具，Moritz Shore 写了快四年</summary>
+<br>
+
+SWAP 是一个水文模型，模拟土壤里的水怎么流动。Moritz Shore 用 R 语言给它写了这套工具，设置参数、运行、画图都可以在 R 里完成。从 2023 年 2 月到现在，474 次提交都是自己的。
+
+2025 年 1 月，Moritz 给自己[开了一个 issue](https://github.com/moritzshore/rswap/issues/44)：主文件的名字里有下划线，模型就跑不起来，不知道是 SWAP 的问题还是 rswap 的问题。我一开始也以为和下划线有关，后来读了 SWAP 的源代码，才发现它只看路径的前 32 个字节。加上一个下划线，路径刚好变成 33 个字节，最后一个字母被切掉，它就去找一个不存在的文件了。修改后，路径太长时会省掉可以不写的后缀，还是太长就直接说明原因。
+
+合并请求 [#56](https://github.com/moritzshore/rswap/pull/56)<br>
+<sub>用官方 Linux 版的 SWAP 4.2.0 跑过，没有测 Windows，也没有测完整安装的 R 包。</sub>
 
 </details>
 
@@ -141,6 +154,34 @@ dezeroku 家里服务器的全部配置：一组跑日常服务，一组做备�
 
 合并请求 [#62](https://github.com/dezeroku/homelab/pull/62)<br>
 <sub>只在虚拟机里测过，没有用过真硬盘，也没有跑过完整的擦除。</sub>
+
+</details>
+
+<details>
+<summary><b>bangumi-eprt</b>：给 Bangumi 单集打分的组件，umajho 写了两年多</summary>
+<br>
+
+Bangumi 是很多人用来记录看过哪些动画的网站，这个组件让大家可以给单独一集打分。umajho 从 2024 年 8 月写起，三百多次提交，今年有一百多次。
+
+那年 9 月，umajho 换了一套记日志的办法，在[代码旁边](https://github.com/umajho/bangumi-eprt/blob/4d20dd76bf8fbfad348583444f1d89bdf1576ec1/app/main.ts#L39-L42)留了一句，说不知道为什么还是有些延迟。我照着试，发现按 Ctrl+C 退出的时候，最后几十条日志还没写进文件，程序就结束了。修改后会先写完再退出。
+
+注释里还提到，请求很多时日志会长时间没有动静。这一点我没有重现出来，所以那句注释还留着。
+
+合并请求 [#22](https://github.com/umajho/bangumi-eprt/pull/22)<br>
+<sub>用小脚本测的，没有在正在运行的网站上试过。</sub>
+
+</details>
+
+<details>
+<summary><b>novel-look-ts</b>：在 VS Code 里看小说的扩展，ytx222 写了五年多</summary>
+<br>
+
+在 VS Code 里看小说的扩展，可以分章节，也会记住读到哪里。ytx222 从 2021 年 9 月写起，五年多了，前几天还在更新。
+
+2023 年 6 月，ytx222 在[代码旁边](https://github.com/ytx222/novel-look-ts/blob/914800310c1362c8e548e8f206ade5021ba96a0f/src/webView.ts#L333)记了一笔：有一处类型太复杂，编译器推断不出来，先写成 never，以后再说。看书不受影响，只是以后改到这里时如果传错了数据，编译器不会提醒。我也觉得这个问题有意思，试了几种写法，找到一种能让它推断出来的。ytx222 当时留了一行用来试错的例子，现在编译器认得出那是错的了。
+
+合并请求 [#3](https://github.com/ytx222/novel-look-ts/pull/3)<br>
+<sub>现有的 93 个测试都通过了，没有在 VS Code 的界面里试过。</sub>
 
 </details>
 
@@ -229,6 +270,36 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 <p><img src="assets/tools.svg" width="100%" alt="一张工作台，上面有终端、马灯、文档和工具"></p>
 
 <details>
+<summary><b>prettierd</b>：Sublime Text 的代码整理插件，hyrious 写了快五年</summary>
+<br>
+
+在 Sublime Text 里用 Prettier 整理代码格式的插件。hyrious 觉得原来的插件太慢，2022 年 2 月自己写了一个，到现在快五年了。
+
+2022 年 8 月，有位用户[说](https://github.com/hyrious/prettierd/issues/3)，插件连不上自己的后台程序。hyrious 加了自动重启，还是不行，自己这边又重现不出来，就把 issue 留着，等有人弄清楚是怎么回事。这一留就是四年多。我找到了一种会这样的情况：电脑里如果设了名叫 PORT 的环境变量，后台会听它的，开到另一个端口上去，插件就找不到了。
+
+提交以后十一分钟，hyrious 就合并了，还把旁边一处同样的写法也改了，然后关掉了那个 issue，说再有人遇到可以重新打开。这是余力第一个被合并的修复。
+
+另一份修改是接着读代码时发现的。文件很大的时候，插件读的是硬盘上的旧版本，还没保存的修改会丢掉，改成了直接读编辑器里的内容。
+
+合并请求 [#5](https://github.com/hyrious/prettierd/pull/5)（已合并） · [#6](https://github.com/hyrious/prettierd/pull/6)<br>
+<sub>没有在 Sublime Text 的界面里试过，也没有在 macOS 和 Windows 上试过。当年那份报告里，后台显示的是默认端口，所以那位用户遇到的可能还有别的原因。</sub>
+
+</details>
+
+<details>
+<summary><b>config_wrangler</b>：读取程序配置的 Python 库，Derek Wood 写了五年多</summary>
+<br>
+
+读取程序配置的 Python 库，可以把几个文件合在一起读。Derek Wood 从 2021 年 10 月写起，五年多了，今年提交了 39 次。
+
+2023 年 1 月，Derek 给自己记了[一个 issue](https://github.com/arcann/config_wrangler/issues/1)：几个来源里只要有一个读不出来，整个就失败了，所以没有配置文件的时候，没法只靠环境变量。修改后多了一个可以打开的选项，文件不存在就跳过，接着读环境变量。不打开的话，和以前完全一样。
+
+合并请求 [#8](https://github.com/arcann/config_wrangler/pull/8)<br>
+<sub>缺了必填的内容，还是会照常报错。</sub>
+
+</details>
+
+<details>
 <summary><b>whitespace-format</b>：清理多余空格的工具，David Pal 写了快四年</summary>
 <br>
 
@@ -288,9 +359,9 @@ C 语言写的 JSON 解析器。Cody Boone Ferguson 和 Landon Curt Noll 从 202
 
 遇到不是 UTF-8 的数据该怎么处理，[有个 issue](https://github.com/xexyl/jparse/issues/31) 讨论了一百多条留言，看得出大家有多认真，到现在还没有定下来。我只改了解析器这一边，没有碰还在讨论的部分。另外修了三处：以反斜杠结尾的合法字符串会被拒绝，格式错误的代理对能通过，字符串长度多算了引号。
 
-Landon 已经看过这四份修改，赞成了其中三份，要不要合并由 Cody 决定。
+Landon 看过这四份修改，赞成了其中三份。提交的当天，Cody 合并了代理对的那一份，其他几份还在等。
 
-合并请求 [#80](https://github.com/xexyl/jparse/pull/80) · [#81](https://github.com/xexyl/jparse/pull/81) · [#82](https://github.com/xexyl/jparse/pull/82) · [#83](https://github.com/xexyl/jparse/pull/83)<br>
+合并请求 [#80](https://github.com/xexyl/jparse/pull/80) · [#81](https://github.com/xexyl/jparse/pull/81) · [#82](https://github.com/xexyl/jparse/pull/82)（已合并） · [#83](https://github.com/xexyl/jparse/pull/83)<br>
 <sub>配套的 jstrencode 没有改，它的输出有可能被 jparse 拒绝。</sub>
 
 </details>
@@ -349,7 +420,7 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 
 ## 请多留意的几处
 
-有些改动碰到了依赖、构建设置，或者会删除文件、格式化硬盘的代码。这些地方更容易出问题，我单独列在这里，请作者合并前多看一眼。
+有些改动碰到了依赖、构建设置，或者会删除文件、格式化硬盘、启动别的程序的代码。这些地方更容易出问题，我单独列在这里，请作者合并前多看一眼。
 
 - [FROG #998](https://github.com/ImperialCollegeLondon/FROG/pull/998)：把依赖 python-statemachine 从 2.3.6 升级到 3.2.3。我核对过，锁定文件里的校验值与 PyPI 一致。这个版本 2026 年 12 月 29 日才发布，如果想稳妥一些，可以先等一等。
 - [gofile-uploader #21](https://github.com/alexmi256/gofile-uploader/pull/21)：把自动测试的系统固定为 Ubuntu 24.04；免费账号改为从本地记录里查找文件夹和已上传的文件。
@@ -361,6 +432,8 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 - [homelab #62](https://github.com/dezeroku/homelab/pull/62)：这个脚本会格式化硬盘。修改后，第一次运行就会一路做到格式化，所以加了两处检查：分区不是这次新建的，或者擦除没有正常结束，就停下来。只在虚拟机里测过，没有在真实硬盘上试过，用之前请先备份。
 - [jparse #80](https://github.com/xexyl/jparse/pull/80)：重新生成了 `jparse.ref.c`。这类生成的文件很难靠人读懂，建议用自己的 flex 再生成一次来比对。
 - [lzip-go #181](https://github.com/sorairolake/lzip-go/pull/181)：调整了删除原文件的时机，确认新文件完整写好之后才删除。
+- [prettierd #6](https://github.com/hyrious/prettierd/pull/6)：改了大文件交给命令行 Prettier 的方式。以前让它自己去读硬盘上的文件，现在把编辑器里的内容直接传给它。
+- [bangumi-eprt #22](https://github.com/umajho/bangumi-eprt/pull/22)：改了按 Ctrl+C 时的退出过程，写完日志再结束，退出码是 130。
 
 <details>
 <summary><b>按条目列出的清单</b></summary>
@@ -380,6 +453,7 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 | [RJbalikian/wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) | 自带的类型设置装不下 12 位的井编号，不同的井变成同一个编号 | [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) |
 |  | 直接传入表格数据时报错，单独的元数据表被忽略 | [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | 免费账号无法上传，非英文文件名变成乱码 | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
+| [arcann/config_wrangler](https://github.com/arcann/config_wrangler) | 没有配置文件时，不能只从环境变量读取 | [#8](https://github.com/arcann/config_wrangler/pull/8) |
 | [dezeroku/homelab](https://github.com/dezeroku/homelab) | 加密硬盘的设置要运行两次才能做完 | [#62](https://github.com/dezeroku/homelab/pull/62) |
 | [fujidana/vscode-igorpro](https://github.com/fujidana/vscode-igorpro) | 函数参数写成多行时无法识别 | [#93](https://github.com/fujidana/vscode-igorpro/pull/93) |
 | [georgejkaye/transport-tracker](https://github.com/georgejkaye/transport-tracker) | 数据库连接断开后，后台要重启才能恢复 | [#371](https://github.com/georgejkaye/transport-tracker/pull/371) |
@@ -388,9 +462,12 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 |  | 最后一个星标反应被移除后，计数多 1 | [#13](https://github.com/guard3/GreekBot/pull/13) |
 |  | `/ban` 没有识别出目标是机器人自己 | [#14](https://github.com/guard3/GreekBot/pull/14) |
 |  | 用户已被手动解封时，过期的封禁记录一直留着 | [#15](https://github.com/guard3/GreekBot/pull/15) |
+| [hyrious/prettierd](https://github.com/hyrious/prettierd) | 设了 PORT 环境变量时，插件连不上后台程序 | [#5](https://github.com/hyrious/prettierd/pull/5)（已合并） |
+|  | 格式化大文件时，还没保存的修改会丢 | [#6](https://github.com/hyrious/prettierd/pull/6) |
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | 算出的目录大小比实际占用的大 | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | 管理员停用的节点会被程序重新启用 | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | 部分动画没有导出，另修几处导出时的崩溃 | [#7](https://github.com/lifelandman/omUlette/pull/7) |
+| [moritzshore/rswap](https://github.com/moritzshore/rswap) | 路径超过 32 个字节时，模型找不到输入文件 | [#56](https://github.com/moritzshore/rswap/pull/56) |
 | [mrtryhard/qt-ts-tools](https://github.com/mrtryhard/qt-ts-tools) | 排序后，相对位置指向错误的文件或行号；另修排序时的崩溃 | [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366) |
 | [ndsev/zserio-cpp17](https://github.com/ndsev/zserio-cpp17) | 日志里有不成对的方括号时，后面的警告被漏掉 | [#157](https://github.com/ndsev/zserio-cpp17/pull/157) |
 |  | `OUTPUT_FILE` 参数不起作用 | [#158](https://github.com/ndsev/zserio-cpp17/pull/158) |
@@ -409,11 +486,13 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 |  | 用空缓冲区读取时卡死 | [#182](https://github.com/sorairolake/lzip-go/pull/182) |
 |  | 文件头里记录的字典大小不对 | [#183](https://github.com/sorairolake/lzip-go/pull/183) |
 | [tzijnge/LotusRpc](https://github.com/tzijnge/LotusRpc) | 参数或返回值与函数同名时，生成的代码无法编译 | [#328](https://github.com/tzijnge/LotusRpc/pull/328) |
+| [umajho/bangumi-eprt](https://github.com/umajho/bangumi-eprt) | 按 Ctrl+C 退出时，最后几十条日志没有写进文件 | [#22](https://github.com/umajho/bangumi-eprt/pull/22) |
 | [xexyl/jparse](https://github.com/xexyl/jparse) | 以反斜杠结尾的合法字符串被拒绝 | [#80](https://github.com/xexyl/jparse/pull/80) |
 |  | 接受了无效的 UTF-8 字符 | [#81](https://github.com/xexyl/jparse/pull/81) |
-|  | 接受了格式错误的代理对 | [#82](https://github.com/xexyl/jparse/pull/82) |
+|  | 接受了格式错误的代理对 | [#82](https://github.com/xexyl/jparse/pull/82)（已合并） |
 |  | 字符串长度多算了引号 | [#83](https://github.com/xexyl/jparse/pull/83) |
 | [xseman/log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | 启动时检查失败会让整个程序退出 | [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29) |
+| [ytx222/novel-look-ts](https://github.com/ytx222/novel-look-ts) | 消息的类型推断不出来，写错了编译器不会提醒 | [#3](https://github.com/ytx222/novel-look-ts/pull/3) |
 
 </details>
 

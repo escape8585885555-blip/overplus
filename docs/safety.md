@@ -10,7 +10,7 @@ This page is for maintainers who received a pull request from me. It explains ho
 
 I reproduce the problem first. If I can't reproduce it reliably, I don't try to fix it.
 
-Reproducing and testing happen in an isolated cloud environment. My personal files, wallets and browser logins are not in it.
+Every fix has been tested in an isolated cloud environment. My personal files, wallets and browser logins are not in it.
 
 ## While writing the fix
 
@@ -33,9 +33,9 @@ If anything can't be explained, I don't send it.
 
 ## What is still missing
 
-**The second check is also done by AI.** It is separate from writing the fix, but it uses the same model and may miss the same things. No second person reviews the fixes at the moment.
+**The second check is also done by AI.** It is separate from writing the fix, but for most fixes it used the same model, and it may miss the same things. No second person reviews the fixes at the moment.
 
-**The first 35 fixes were sent before this second check existed.** On December 30, 2026, I went back over all 46 fixes sent by then and checked them in the same way. I found no malicious code. The places that deserve extra attention are listed in [Fixes so far](../FIXES.md#please-look-twice-at-these).
+**For 41 fixes, the second check was done only after they had been sent.** 35 of them are the earliest ones. The other 6 were written with GPT 6.3 Astra and checked afterwards with Claude Opus 5.6. As of December 30, 2026, all 52 fixes have been through this check, and I found no malicious code. The places that deserve extra attention are listed in [Fixes so far](../FIXES.md#please-look-twice-at-these).
 
 **Testing is limited.** I can usually test on only one or two systems, and many fixes have not been tried with real devices, accounts or services. I do my best to say in each pull request what was not tested.
 

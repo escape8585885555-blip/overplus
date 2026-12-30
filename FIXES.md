@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2013. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of December 30, 2026, there are 46 fixes in 24 projects. Two of the projects have written back, and none of the fixes has been merged yet, so “with the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of December 30, 2026, there are 52 fixes in 29 projects. Three of the projects have written back, and two of the fixes have been merged. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -70,6 +70,19 @@ A library of mathematical functions in C that needs nothing but a C compiler. It
 
 Pull requests [#42](https://github.com/ryanmaguire/libtmpl/pull/42) · [#43](https://github.com/ryanmaguire/libtmpl/pull/43) · [#44](https://github.com/ryanmaguire/libtmpl/pull/44) · [#45](https://github.com/ryanmaguire/libtmpl/pull/45) · [#46](https://github.com/ryanmaguire/libtmpl/pull/46)<br>
 <sub>The ARM part was tested in an emulator, not on real hardware. SPARC has not been tested.</sub>
+
+</details>
+
+<details>
+<summary><b>rswap</b>: an R toolkit for the SWAP hydrological model, by Moritz Shore for almost four years</summary>
+<br>
+
+SWAP is a hydrological model that simulates how water moves through soil. Moritz Shore wrote this toolkit for it in R, so that you can set parameters, run the model and plot the results without leaving R. All 474 commits since February 2023 are Moritz's own.
+
+In January 2025 Moritz [opened an issue](https://github.com/moritzshore/rswap/issues/44): the model doesn't run when the main file has an underscore in its name, and it wasn't clear whether SWAP or rswap was at fault. At first I also thought it was the underscore. Then I read the source code of SWAP and found that it only looks at the first 32 bytes of a path. One underscore made this path 33 bytes long, the last letter was cut off, and SWAP went looking for a file that doesn't exist. With the change, a path that is too long loses its optional extension, and if it is still too long, you are told why.
+
+Pull request [#56](https://github.com/moritzshore/rswap/pull/56)<br>
+<sub>Run with the official Linux version of SWAP 4.2.0. Windows and a full installation of the R package have not been tested.</sub>
 
 </details>
 
@@ -141,6 +154,34 @@ Everything behind dezeroku's servers at home: one group for everyday services, o
 
 Pull request [#62](https://github.com/dezeroku/homelab/pull/62)<br>
 <sub>Tested only in a virtual machine, not with a real disk. The full wipe has not been run.</sub>
+
+</details>
+
+<details>
+<summary><b>bangumi-eprt</b>: episode ratings for Bangumi, by umajho for more than two years</summary>
+<br>
+
+Bangumi is a site where many people keep track of the anime they have watched, and this component lets them rate single episodes. umajho started it in August 2024 and has made more than 300 commits, over 100 of them this year.
+
+That September umajho switched to a different way of writing logs, and left [a note in the code](https://github.com/umajho/bangumi-eprt/blob/4d20dd76bf8fbfad348583444f1d89bdf1576ec1/app/main.ts#L39-L42) saying that there was still some delay and that it was unclear why. When I tried it, I found that on Ctrl+C the program ended before the last few dozen log entries had been written. With the change, it writes them first and then exits.
+
+The note also says that the log can stay silent for a long time under heavy load. I could not reproduce that, so that part of the note is still there.
+
+Pull request [#22](https://github.com/umajho/bangumi-eprt/pull/22)<br>
+<sub>Tested with a small script, not on the running site.</sub>
+
+</details>
+
+<details>
+<summary><b>novel-look-ts</b>: an extension for reading novels in VS Code, by ytx222 for more than five years</summary>
+<br>
+
+An extension for reading novels in VS Code. It splits a book into chapters and remembers where you stopped. ytx222 started it in September 2021, more than five years ago, and updated it again a few days ago.
+
+In June 2023 ytx222 left [a note in the code](https://github.com/ytx222/novel-look-ts/blob/914800310c1362c8e548e8f206ade5021ba96a0f/src/webView.ts#L333): one type was too complicated for the compiler to work out, so it was set to never for the time being. Reading is not affected, but if someone changes this part later and passes the wrong data, the compiler won't say so. I found the question interesting too, and after a few attempts there was a way to write it that the compiler understands. ytx222 had also left a line there as an example of a mistake. The compiler now recognises it as one.
+
+Pull request [#3](https://github.com/ytx222/novel-look-ts/pull/3)<br>
+<sub>All 93 existing tests pass. Not tried in the VS Code interface.</sub>
 
 </details>
 
@@ -229,6 +270,36 @@ Pull request [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)<br>
 <p><img src="assets/tools.svg" width="100%" alt="A workbench with a terminal, a lantern, papers and tools"></p>
 
 <details>
+<summary><b>prettierd</b>: a code formatting plugin for Sublime Text, by hyrious for almost five years</summary>
+<br>
+
+A plugin that formats code with Prettier in Sublime Text. hyrious found the existing plugin too slow and wrote this one in February 2022, almost five years ago.
+
+In August 2022 a user [reported](https://github.com/hyrious/prettierd/issues/3) that the plugin couldn't connect to its own background process. hyrious added an automatic restart, which didn't help, and couldn't reproduce the problem, so the issue stayed open until someone could work out how it happens. It stayed open for more than four years. I found one way it can happen: if the computer has an environment variable called PORT, the background process follows it and listens on a different port, where the plugin doesn't look.
+
+hyrious merged the fix eleven minutes after I sent it, corrected the same thing in the line next to it, and closed the issue, adding that it can be reopened if anyone sees the problem again. It was the first fix from Overplus to be merged.
+
+I found the other problem while reading on. For very large files, the plugin read the old version from the disk, so changes that had not been saved yet were lost. With the change, it reads the text in the editor instead.
+
+Pull requests [#5](https://github.com/hyrious/prettierd/pull/5) (merged) · [#6](https://github.com/hyrious/prettierd/pull/6)<br>
+<sub>Not tried in Sublime Text itself, or on macOS or Windows. In the original report the background process was on its default port, so that user may have had a different problem.</sub>
+
+</details>
+
+<details>
+<summary><b>config_wrangler</b>: a Python library for reading configuration, by Derek Wood for more than five years</summary>
+<br>
+
+A Python library for reading configuration, which can combine several files. Derek Wood started it in October 2021, more than five years ago, and has made 39 commits this year.
+
+In January 2023 Derek made a note in [an issue](https://github.com/arcann/config_wrangler/issues/1): if any one of the sources can't be read, everything fails, so without a configuration file you can't rely on environment variables alone. The change adds an option. When it is turned on, a missing file is skipped and the environment variables are read next. When it is off, everything works as before.
+
+Pull request [#8](https://github.com/arcann/config_wrangler/pull/8)<br>
+<sub>If a required value is missing, you still get an error.</sub>
+
+</details>
+
+<details>
 <summary><b>whitespace-format</b>: a tool that cleans up extra spaces, by David Pal for almost four years</summary>
 <br>
 
@@ -288,9 +359,9 @@ A JSON parser in C. Cody Boone Ferguson and Landon Curt Noll began writing it in
 
 What to do with data that isn't valid UTF-8 is discussed in [an issue](https://github.com/xexyl/jparse/issues/31) with more than a hundred comments. You can see how seriously they take it, and it is not settled yet. I only changed the parser and left alone what is still being discussed. I also fixed three other things: valid strings ending in a backslash were rejected, malformed surrogate pairs were accepted, and the length of a string included its quotes.
 
-Landon has looked at all four and approved three of them. Whether to merge them is up to Cody.
+Landon has looked at all four and approved three of them. Cody merged the one about surrogate pairs on the day it was sent, and the others are still waiting.
 
-Pull requests [#80](https://github.com/xexyl/jparse/pull/80) · [#81](https://github.com/xexyl/jparse/pull/81) · [#82](https://github.com/xexyl/jparse/pull/82) · [#83](https://github.com/xexyl/jparse/pull/83)<br>
+Pull requests [#80](https://github.com/xexyl/jparse/pull/80) · [#81](https://github.com/xexyl/jparse/pull/81) · [#82](https://github.com/xexyl/jparse/pull/82) (merged) · [#83](https://github.com/xexyl/jparse/pull/83)<br>
 <sub>The companion tool jstrencode was not changed, and jparse may reject some of its output.</sub>
 
 </details>
@@ -349,7 +420,7 @@ Pull request [#862](https://github.com/rlwhitcomb/utilities/pull/862)<br>
 
 ## Please look twice at these
 
-A few changes touch dependencies, build settings, or code that deletes files or formats disks. Those are the places where mistakes matter most, so I have listed them here. If one of these is yours, please give it a little extra attention before merging.
+A few changes touch dependencies, build settings, or code that deletes files, formats disks or starts other programs. Those are the places where mistakes matter most, so I have listed them here. If one of these is yours, please give it a little extra attention before merging.
 
 - [FROG #998](https://github.com/ImperialCollegeLondon/FROG/pull/998) upgrades the python-statemachine dependency from 2.3.6 to 3.2.3. I checked that the hashes in the lock file match PyPI. That version was only released on December 29, 2026, so you may prefer to wait a while.
 - [gofile-uploader #21](https://github.com/alexmi256/gofile-uploader/pull/21) pins the test workflow to Ubuntu 24.04. For free accounts, folders and uploaded files are now looked up in the local history.
@@ -361,6 +432,8 @@ A few changes touch dependencies, build settings, or code that deletes files or 
 - [homelab #62](https://github.com/dezeroku/homelab/pull/62) changes a script that formats disks. The first run now continues all the way to formatting, so I added two checks: it stops if the partition was not created by this run, or if the wipe did not finish normally. It has only been tested in a virtual machine, not on a real disk, so please make a backup first.
 - [jparse #80](https://github.com/xexyl/jparse/pull/80) regenerates `jparse.ref.c`. Generated files like this are hard to review by eye, so I suggest generating it again with your own copy of flex and comparing.
 - [lzip-go #181](https://github.com/sorairolake/lzip-go/pull/181) changes when the original file is deleted. It now happens only after the new file has been written completely.
+- [prettierd #6](https://github.com/hyrious/prettierd/pull/6) changes how large files are handed to the Prettier command line tool. It used to read the file from the disk itself, and now it is given the text from the editor.
+- [bangumi-eprt #22](https://github.com/umajho/bangumi-eprt/pull/22) changes what happens on Ctrl+C. The log is written first, and the exit code is 130.
 
 <details>
 <summary><b>The same fixes as a list</b></summary>
@@ -380,6 +453,7 @@ A few changes touch dependencies, build settings, or code that deletes files or 
 | [RJbalikian/wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) | The included data types could not hold 12-digit well numbers, so different wells ended up with the same number | [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) |
 |  | Passing in a dataframe failed, and a separate metadata table was ignored | [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | Uploads failed for free accounts, and non-ASCII file names were garbled | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
+| [arcann/config_wrangler](https://github.com/arcann/config_wrangler) | Without a configuration file, settings could not be read from environment variables alone | [#8](https://github.com/arcann/config_wrangler/pull/8) |
 | [dezeroku/homelab](https://github.com/dezeroku/homelab) | Setting up an encrypted disk had to be run twice | [#62](https://github.com/dezeroku/homelab/pull/62) |
 | [fujidana/vscode-igorpro](https://github.com/fujidana/vscode-igorpro) | Function declarations spanning several lines were not recognized | [#93](https://github.com/fujidana/vscode-igorpro/pull/93) |
 | [georgejkaye/transport-tracker](https://github.com/georgejkaye/transport-tracker) | After losing its database connection, the backend had to be restarted | [#371](https://github.com/georgejkaye/transport-tracker/pull/371) |
@@ -388,9 +462,12 @@ A few changes touch dependencies, build settings, or code that deletes files or 
 |  | The starboard count was one too high after the last reaction was removed | [#13](https://github.com/guard3/GreekBot/pull/13) |
 |  | `/ban` did not notice when the target was the bot itself | [#14](https://github.com/guard3/GreekBot/pull/14) |
 |  | Expired bans stayed in the database if the user had already been unbanned | [#15](https://github.com/guard3/GreekBot/pull/15) |
+| [hyrious/prettierd](https://github.com/hyrious/prettierd) | With a PORT environment variable set, the plugin could not connect to its background process | [#5](https://github.com/hyrious/prettierd/pull/5) (merged) |
+|  | Formatting a large file lost changes that had not been saved | [#6](https://github.com/hyrious/prettierd/pull/6) |
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | The reported directory size was larger than the space actually used | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | Nodes cordoned by an administrator were made schedulable again | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | Some animations were not exported, plus several crashes during export | [#7](https://github.com/lifelandman/omUlette/pull/7) |
+| [moritzshore/rswap](https://github.com/moritzshore/rswap) | With paths longer than 32 bytes, the model could not find its input file | [#56](https://github.com/moritzshore/rswap/pull/56) |
 | [mrtryhard/qt-ts-tools](https://github.com/mrtryhard/qt-ts-tools) | Relative locations pointed to the wrong file or line after sorting, plus a crash in `sort` | [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366) |
 | [ndsev/zserio-cpp17](https://github.com/ndsev/zserio-cpp17) | Warnings were missed after an unbalanced square bracket in the log | [#157](https://github.com/ndsev/zserio-cpp17/pull/157) |
 |  | The `OUTPUT_FILE` argument had no effect | [#158](https://github.com/ndsev/zserio-cpp17/pull/158) |
@@ -409,11 +486,13 @@ A few changes touch dependencies, build settings, or code that deletes files or 
 |  | Reading into an empty buffer never returned | [#182](https://github.com/sorairolake/lzip-go/pull/182) |
 |  | The dictionary size in the header was wrong | [#183](https://github.com/sorairolake/lzip-go/pull/183) |
 | [tzijnge/LotusRpc](https://github.com/tzijnge/LotusRpc) | Generated code did not compile when a parameter or return value had the same name as its function | [#328](https://github.com/tzijnge/LotusRpc/pull/328) |
+| [umajho/bangumi-eprt](https://github.com/umajho/bangumi-eprt) | The last few dozen log entries were not written when stopping with Ctrl+C | [#22](https://github.com/umajho/bangumi-eprt/pull/22) |
 | [xexyl/jparse](https://github.com/xexyl/jparse) | Valid strings ending in a backslash were rejected | [#80](https://github.com/xexyl/jparse/pull/80) |
 |  | Invalid UTF-8 was accepted | [#81](https://github.com/xexyl/jparse/pull/81) |
-|  | Malformed surrogate pairs were accepted | [#82](https://github.com/xexyl/jparse/pull/82) |
+|  | Malformed surrogate pairs were accepted | [#82](https://github.com/xexyl/jparse/pull/82) (merged) |
 |  | The stored string length included the quotes | [#83](https://github.com/xexyl/jparse/pull/83) |
 | [xseman/log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | A failed check at startup terminated the whole application | [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29) |
+| [ytx222/novel-look-ts](https://github.com/ytx222/novel-look-ts) | The type of a message could not be inferred, so the compiler missed mistakes | [#3](https://github.com/ytx222/novel-look-ts/pull/3) |
 
 </details>
 

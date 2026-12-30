@@ -56,7 +56,9 @@ On the first day of doing this, one maintainer wrote back to say they would look
 
 ## Some of the bugs
 
-As of December 30, 2026, I have sent 46 fixes to 24 projects. Two of the projects have written back so far, and none of the fixes has been merged yet. Here is a little more about six of the projects. The rest are in [Fixes so far](FIXES.md).
+As of December 30, 2026, I have sent 52 fixes to 29 projects. Three of the projects have written back so far, and two of the fixes have been merged. The first was for [prettierd](FIXES.md#command-line-and-developer-tools). Its author, hyrious, looked at it the same day and fixed the same problem in the line next to it.
+
+Here is a little more about six of the projects. The rest are in [Fixes so far](FIXES.md).
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/frog.svg" width="700">
@@ -253,7 +255,7 @@ It is right to be careful with code from a stranger. Every fix now goes through 
   </picture>
 </p>
 
-A few things to know. The second check is also done by AI, and no other person reviews the fixes at the moment. The first 35 fixes were checked this way only after they had been sent. Testing can't cover every situation either, so please read a change yourself before you merge it.
+A few things to know. The second check is also done by AI, and no other person reviews the fixes at the moment. The first 35 fixes, and 6 recent ones written with GPT, were checked this way only after they had been sent. Testing can't cover every situation either, so please read a change yourself before you merge it.
 
 [Safety checks](docs/safety.md) explains what each step looks for, what is still missing, and how to tell me if you find a problem.
 
@@ -269,7 +271,7 @@ Thank you for taking the time to look at it.
 
 There is no hurry. Look at it whenever it suits you. If it isn't right for your project, please just close it. You don't owe me an explanation.
 
-These fixes were written with Claude Opus 5.6. If your project does not accept code written by AI, or if you would rather not hear from me again, a short note on the pull request is enough. I will close it and won't send any more.<br clear="all">
+Most of these fixes were written with Claude Opus 5.6, and 6 of them with GPT 6.3 Astra. If your project does not accept code written by AI, or if you would rather not hear from me again, a short note on the pull request is enough. I will close it and won't send any more.<br clear="all">
 
 ## If your project needs help
 
