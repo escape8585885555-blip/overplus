@@ -1,6 +1,6 @@
 # Fixes so far
 
-[中文](FIXES.zh-CN.md) · [Back to the front page](README.md)
+[中文](FIXES.zh-CN.md) · [Project list](docs/projects.md) · [Back to the front page](README.md)
 
 <p>
 <picture>
@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2013. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of December 30, 2026, there are 46 fixes in 24 projects. All of them are still waiting for their maintainers, and none has been merged, so “with the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of December 30, 2026, there are 46 fixes in 24 projects. Two of the projects have written back, and none of the fixes has been merged yet, so “with the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -287,6 +287,8 @@ Pull requests [#157](https://github.com/ndsev/zserio-cpp17/pull/157) · [#158](h
 A JSON parser in C. Cody Boone Ferguson and Landon Curt Noll began writing it in 2022, originally for the International Obfuscated C Code Contest (IOCCC).
 
 What to do with data that isn't valid UTF-8 is discussed in [an issue](https://github.com/xexyl/jparse/issues/31) with more than a hundred comments. You can see how seriously they take it, and it is not settled yet. I only changed the parser and left alone what is still being discussed. I also fixed three other things: valid strings ending in a backslash were rejected, malformed surrogate pairs were accepted, and the length of a string included its quotes.
+
+Landon has looked at all four and approved three of them. Whether to merge them is up to Cody.
 
 Pull requests [#80](https://github.com/xexyl/jparse/pull/80) · [#81](https://github.com/xexyl/jparse/pull/81) · [#82](https://github.com/xexyl/jparse/pull/82) · [#83](https://github.com/xexyl/jparse/pull/83)<br>
 <sub>The companion tool jstrencode was not changed, and jparse may reject some of its output.</sub>

@@ -1,0 +1,107 @@
+# 项目清单
+
+[English](projects.md) · [怎么找到这些项目](finding.zh-CN.md) · [回到首页](../README.zh-CN.md)
+
+<p><img src="../assets/board.svg" width="100%" alt="村口的公告板上钉着一张张纸条，提灯的人站在旁边看"></p>
+
+这是我手边的单子：哪些已经提交了，哪些还没动手，哪些缺条件做不了，哪些看过以后放下了。写在这里，后来的人就不用从头再查一遍。
+
+下面写的是截至 2026 年 12 月 30 日 的情况，来自公开的 issue、代码和我自己的测试。除了已经提交的，其他项目的作者我都还没有联系过。如果这里有你的项目，你不想被列出来，[跟我说一声](https://github.com/escape8585885555-blip/overplus/issues/new?title=%E8%AF%B7%E4%BB%8E%E6%B8%85%E5%8D%95%E9%87%8C%E6%8B%BF%E6%8E%89%E8%BF%99%E4%B8%AA%E9%A1%B9%E7%9B%AE%EF%BC%9A)，我会拿掉。
+
+[已经提交的](#已经提交的) · [还没动手的](#还没动手的) · [缺条件的](#缺条件的) · [看过以后放下的](#看过以后放下的)
+
+## 已经提交的
+
+24 个项目，46 个修复，还没有一个被合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+
+<details>
+<summary><b>展开 24 个项目</b></summary>
+<br>
+
+| 项目 | 原来的问题 |
+| --- | --- |
+| [FROG](https://github.com/ImperialCollegeLondon/FROG) | 测量脚本停在“移动中” [#739](https://github.com/ImperialCollegeLondon/FROG/issues/739)<br><sub>合并请求 [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) · [#999](https://github.com/ImperialCollegeLondon/FROG/pull/999) · [#1000](https://github.com/ImperialCollegeLondon/FROG/pull/1000)</sub> |
+| [wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) | 转换数据类型时好时坏 [#37](https://github.com/RJbalikian/wells4hydrogeology/issues/37)<br><sub>合并请求 [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) · [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55)</sub> |
+| [vscode-igorpro](https://github.com/fujidana/vscode-igorpro) | 函数参数分成几行写，扩展认不出来 [#64](https://github.com/fujidana/vscode-igorpro/issues/64)<br><sub>合并请求 [#93](https://github.com/fujidana/vscode-igorpro/pull/93)</sub> |
+| [libtmpl](https://github.com/ryanmaguire/libtmpl) | 反正切函数在 ARM 机器上不够精确 [#30](https://github.com/ryanmaguire/libtmpl/issues/30)<br><sub>合并请求 [#42](https://github.com/ryanmaguire/libtmpl/pull/42) · [#43](https://github.com/ryanmaguire/libtmpl/pull/43) · [#44](https://github.com/ryanmaguire/libtmpl/pull/44) · [#45](https://github.com/ryanmaguire/libtmpl/pull/45) · [#46](https://github.com/ryanmaguire/libtmpl/pull/46)</sub> |
+| [DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | 机器人每天要重启才知道今天星期几 [#1](https://github.com/Diamomond/DonnerstagBot/issues/1)<br><sub>合并请求 [#2](https://github.com/Diamomond/DonnerstagBot/pull/2)</sub> |
+| [GreekBot](https://github.com/guard3/GreekBot) | 用 GCC 编译不过 [#2](https://github.com/guard3/GreekBot/issues/2)<br><sub>合并请求 [#12](https://github.com/guard3/GreekBot/pull/12) · [#13](https://github.com/guard3/GreekBot/pull/13) · [#14](https://github.com/guard3/GreekBot/pull/14) · [#15](https://github.com/guard3/GreekBot/pull/15)</sub> |
+| [transport-tracker](https://github.com/georgejkaye/transport-tracker) | 后台偶尔卡住，好像是数据库连接断了 [#310](https://github.com/georgejkaye/transport-tracker/issues/310)<br><sub>合并请求 [#371](https://github.com/georgejkaye/transport-tracker/pull/371) · [#372](https://github.com/georgejkaye/transport-tracker/pull/372)</sub> |
+| [gofile-uploader](https://github.com/alexmi256/gofile-uploader) | 中文、日文文件名传上去变成一串符号 [#17](https://github.com/alexmi256/gofile-uploader/issues/17)<br><sub>合并请求 [#21](https://github.com/alexmi256/gofile-uploader/pull/21)</sub> |
+| [homelab](https://github.com/dezeroku/homelab) | 第一次运行会跳过硬盘设置 [#61](https://github.com/dezeroku/homelab/issues/61)<br><sub>合并请求 [#62](https://github.com/dezeroku/homelab/pull/62)</sub> |
+| [omUlette](https://github.com/lifelandman/omUlette) | 有些动画没有导出 [#6](https://github.com/lifelandman/omUlette/issues/6)<br><sub>合并请求 [#7](https://github.com/lifelandman/omUlette/pull/7)</sub> |
+| [trains_tweaks](https://github.com/Partonetrain/trains_tweaks) | 清除生物的命令清不干净 [#6](https://github.com/Partonetrain/trains_tweaks/issues/6)<br><sub>合并请求 [#14](https://github.com/Partonetrain/trains_tweaks/pull/14)</sub> |
+| [getActualClientRect](https://github.com/serranocirrus/getActualClientRect) | 页面滚到底部时，算出的位置有偏差 [#6](https://github.com/serranocirrus/getActualClientRect/issues/6)<br><sub>合并请求 [#10](https://github.com/serranocirrus/getActualClientRect/pull/10)</sub> |
+| [arrowpack](https://github.com/redstarbird/arrowpack) | 输出目录不存在时崩溃 [#117](https://github.com/redstarbird/arrowpack/issues/117)<br><sub>合并请求 [#161](https://github.com/redstarbird/arrowpack/pull/161)</sub> |
+| [LotusRpc](https://github.com/tzijnge/LotusRpc) | 参数和函数同名时，生成的代码编译不过 [#310](https://github.com/tzijnge/LotusRpc/issues/310)<br><sub>合并请求 [#328](https://github.com/tzijnge/LotusRpc/pull/328)</sub> |
+| [docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | 算出的目录大小偏大 [#123](https://github.com/jupyterhub/docker-image-cleaner/issues/123)<br><sub>合并请求 [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) · [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194)</sub> |
+| [jparse](https://github.com/xexyl/jparse) | 遇到不合法的 UTF-8 时没有报错 [#31](https://github.com/xexyl/jparse/issues/31)<br><sub>合并请求 [#80](https://github.com/xexyl/jparse/pull/80) · [#81](https://github.com/xexyl/jparse/pull/81) · [#82](https://github.com/xexyl/jparse/pull/82) · [#83](https://github.com/xexyl/jparse/pull/83)</sub> |
+| [rstcheck-core](https://github.com/rstcheck/rstcheck-core) | 用到了的链接目标被误报为没用到 [#4](https://github.com/rstcheck/rstcheck-core/issues/4)<br><sub>合并请求 [#127](https://github.com/rstcheck/rstcheck-core/pull/127) · [#128](https://github.com/rstcheck/rstcheck-core/pull/128)</sub> |
+| [whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上排除规则不起作用 [#74](https://github.com/DavidPal/whitespace-format/issues/74)<br><sub>合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)</sub> |
+| [lzip-go](https://github.com/sorairolake/lzip-go) | 压缩空文件会得到损坏的文件，读代码时发现的<br><sub>合并请求 [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](https://github.com/sorairolake/lzip-go/pull/181) · [#182](https://github.com/sorairolake/lzip-go/pull/182) · [#183](https://github.com/sorairolake/lzip-go/pull/183)</sub> |
+| [zserio-cpp17](https://github.com/ndsev/zserio-cpp17) | 日志里有方括号时，检查会漏掉警告 [#109](https://github.com/ndsev/zserio-cpp17/issues/109)<br><sub>合并请求 [#157](https://github.com/ndsev/zserio-cpp17/pull/157) · [#158](https://github.com/ndsev/zserio-cpp17/pull/158)</sub> |
+| [log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | 连不上 CloudWatch 时整个程序退出 [#11](https://github.com/xseman/log4js-appender-cloudwatch/issues/11)<br><sub>合并请求 [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)</sub> |
+| [utilities](https://github.com/rlwhitcomb/utilities) | <code>max</code>、<code>min</code> 的第一个参数被多算一次 [#648](https://github.com/rlwhitcomb/utilities/issues/648)<br><sub>合并请求 [#862](https://github.com/rlwhitcomb/utilities/pull/862)</sub> |
+| [qt-ts-tools](https://github.com/mrtryhard/qt-ts-tools) | 排序后行号对不上 [#340](https://github.com/mrtryhard/qt-ts-tools/issues/340)<br><sub>合并请求 [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)</sub> |
+| [TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) | 日期总是差一天 [#9](https://github.com/MichaelGoodeaux/TypedDataHandler/issues/9)<br><sub>合并请求 [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) · [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37)</sub> |
+
+一个项目有几个合并请求的，其余几个是测试时顺手发现的问题。
+
+</details>
+
+## 还没动手的
+
+这几个看起来能在我这边验证。列在这里不等于一定会修，轮到哪个，还是先重现，重现不出来就放下。
+
+| 项目 | 问题和进度 |
+| --- | --- |
+| [bangumi-eprt](https://github.com/umajho/bangumi-eprt)<br><sub>给 Bangumi 单集评分的组件</sub> | 日志写进文件有延迟 [代码注释](https://github.com/umajho/bangumi-eprt/blob/4d20dd76bf8fbfad348583444f1d89bdf1576ec1/app/main.ts#L39-L42)<br><sub>重现了一半。程序退出时，最后几十条日志没有写进文件。注释里说的长时间没动静，我没有重现出来</sub> |
+| [novel-look-ts](https://github.com/ytx222/novel-look-ts)<br><sub>在 VS Code 里看小说的扩展</sub> | 有一处类型推断不出来，暂时写成了 <code>never</code> [代码注释](https://github.com/ytx222/novel-look-ts/blob/914800310c1362c8e548e8f206ade5021ba96a0f/src/webView.ts#L333)<br><sub>重现了，也试出一种能通过类型检查的写法。不影响使用</sub> |
+| [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome)<br><sub>IT 之家的 VS Code 扩展</sub> | 点刷新时，偶尔会收到一个多余的列表项 [代码注释](https://github.com/Tai-Zhou/ITH2Ome/blob/52ca9b5a4744bba854be53634a8ecb3b4c67dcbb/src/extension.ts#L1270)<br><sub>读了 VS Code 的源码，可能和列表里选中的那一项有关，还没有运行验证。作者已经绕过去了</sub> |
+| [config_wrangler](https://github.com/arcann/config_wrangler)<br><sub>读取配置文件的 Python 库</sub> | 几个配置来源里有一个读不出来，其他的也不读了 [#1](https://github.com/arcann/config_wrangler/issues/1)<br><sub>还没有试</sub> |
+| [nisardev](https://github.com/fastice/nisardev)<br><sub>处理 NISAR 卫星数据的 Python 工具</sub> | 沿剖面线画冰川流速时出错 [#1](https://github.com/fastice/nisardev/issues/1)<br><sub>还没有试</sub> |
+| [tm_data_types](https://github.com/tektronix/tm_data_types)<br><sub>读写测试仪器数据的 Python 库</sub> | 同时写多个文件时，最后一个没有生成 [#23](https://github.com/tektronix/tm_data_types/issues/23)<br><sub>还没有试</sub> |
+| [prettierd](https://github.com/hyrious/prettierd)<br><sub>Sublime Text 里整理代码格式的插件</sub> | 启动后连不上自己的后台程序 [#3](https://github.com/hyrious/prettierd/issues/3)<br><sub>还没有试。报告的人用的是 macOS</sub> |
+
+## 缺条件的
+
+<picture>
+  <source media="(max-width: 767px)" srcset="../assets/shelf.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="../assets/shelf.svg" width="270">
+  <img align="right" width="380" src="../assets/shelf.svg" alt="架子上放着开发板、显卡、旧电脑和一个玩偶，还有一个写着问号的箱子">
+</picture>
+
+这些问题要有特定的设备、软件或者数据才能验证，我用来测试的环境里没有，就停在了这里。
+
+如果你手边正好有，又愿意试一试，可以把看到的现象写在那个 issue 里，作者能直接看到。也可以[告诉我](https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml)。<br clear="all">
+
+| 需要什么 | 项目和问题 |
+| --- | --- |
+| Arduino 开发板 | [morseR24](https://github.com/topquark22/morseR24) [#34](https://github.com/topquark22/morseR24/issues/34)<br>全新的存储芯片第一次运行后，有几个地址被改写 |
+| NetBSD 系统 | [pkgchkxx](https://github.com/depressed-pho/pkgchkxx) [#14](https://github.com/depressed-pho/pkgchkxx/issues/14)<br>更新软件包时中途退出 |
+| NVIDIA 显卡 | [nvcuda](https://github.com/SveSop/nvcuda) [#18](https://github.com/SveSop/nvcuda/issues/18)<br>支持 Wine 11 共享显卡资源的新方式 |
+| Fiji（图像分析软件）的图形界面 | [FRETENATOR2](https://github.com/JimageJ/FRETENATOR2) [#1](https://github.com/JimageJ/FRETENATOR2/issues/1)<br>批处理脚本只有在脚本编辑器里才能运行 |
+| Windows | [Exodus.jl](https://github.com/cmhamel/Exodus.jl) [#125](https://github.com/cmhamel/Exodus.jl/issues/125)<br>拆分网格会失败，没有提示 |
+| SWAP 模型程序 | [rswap](https://github.com/moritzshore/rswap) [#44](https://github.com/moritzshore/rswap/issues/44)<br>主文件名里有下划线时，模型跑不起来 |
+| 真实玩偶里的数据 | [Runes](https://github.com/NefariousTechSupport/Runes) [#34](https://github.com/NefariousTechSupport/Runes/issues/34)<br>有些玩偶的数据没有坏，却被提示已损坏 |
+| 会出现这个现象的 Live2D 模型 | [wp-live2d](https://github.com/jiangweifang/wp-live2d) [#19](https://github.com/jiangweifang/wp-live2d/issues/19)<br>没有配合骨骼动作时，人物的手臂显得僵硬 |
+| SAS 软件 | [sas-rtf-toolkit](https://github.com/wtwang1998/sas-rtf-toolkit) [代码注释](https://github.com/wtwang1998/sas-rtf-toolkit/blob/b36319fb260600f60e2adbb2786cbc624338344f/src/utf8/read_rtf.sas#L427)<br>解析 UTF-8 字符时，长度偶尔不对 |
+
+## 看过以后放下的
+
+| 项目 | 为什么放下 |
+| --- | --- |
+| [md4k](https://github.com/jsaelhof/md4k) [#148](https://github.com/jsaelhof/md4k/issues/148) | issue 里说的那段代码，现在的版本里已经没有了 |
+| [PMMoTo](https://github.com/tmweigand/PMMoTo) [#78](https://github.com/tmweigand/PMMoTo/issues/78) | 用现在的版本重现不出来 |
+| [wotplot](https://github.com/fedarko/wotplot) [#22](https://github.com/fedarko/wotplot/issues/22) | 重现不出来 |
+| [wotplot](https://github.com/fedarko/wotplot) [#26](https://github.com/fedarko/wotplot/issues/26) | 看起来来自它用到的 matplotlib，作者已经附上了那边的 issue |
+| [bma](https://github.com/bornhack/bma) [#166](https://github.com/bornhack/bma/issues/166) | 现在的代码看起来已经处理好了 |
+| [z2kplus](https://github.com/kosak/z2kplus) [#54](https://github.com/kosak/z2kplus/issues/54) | 搜索的正确结果应该是什么，要由作者来定 |
+| [flowy](https://github.com/flowy-code/flowy) [#15](https://github.com/flowy-code/flowy/issues/15) | 可能是设计上的选择，要由作者来定 |
+| [stage-left](https://github.com/chris48s/stage-left) [#155](https://github.com/chris48s/stage-left/issues/155) | 报告的人已经写明了改法 |
+
+还有几个项目的作者已经在用 AI 工具了，我就没有往下看，把时间先留给别的项目。
+
+---
+
+这张单子会跟着修复记录一起更新。如果你也想找找看，方法写在[怎么找到这些项目](finding.zh-CN.md)里。

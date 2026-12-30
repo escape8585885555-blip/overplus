@@ -10,6 +10,8 @@
 <p align="center">
   <a href="README.zh-CN.md">中文</a> &nbsp;·&nbsp;
   <a href="FIXES.md">Fixes so far</a> &nbsp;·&nbsp;
+  <a href="docs/projects.md">Project list</a> &nbsp;·&nbsp;
+  <a href="docs/finding.md">How I find them</a> &nbsp;·&nbsp;
   <a href="docs/safety.md">Safety checks</a> &nbsp;·&nbsp;
   <a href="https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml">Leave a message</a>
 </p>
@@ -54,7 +56,7 @@ On the first day of doing this, one maintainer wrote back to say they would look
 
 ## Some of the bugs
 
-As of December 30, 2026, I have sent 46 fixes to 24 projects. All of them are still waiting for their maintainers, and none has been merged yet. Here is a little more about six of the projects. The rest are in [Fixes so far](FIXES.md).
+As of December 30, 2026, I have sent 46 fixes to 24 projects. Two of the projects have written back so far, and none of the fixes has been merged yet. Here is a little more about six of the projects. The rest are in [Fixes so far](FIXES.md).
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/frog.svg" width="700">
@@ -225,6 +227,20 @@ I went through the function step by step with the sample data that comes with th
 I am not sure this is what RJ saw at the time, and the pull request says so.
 
 </details>
+
+## The project list, and how I find them
+
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/pins.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/pins.svg" width="270">
+  <img align="right" width="380" src="assets/pins.svg" alt="Notes pinned to a board, with a lantern hanging beside them">
+</picture>
+
+The list I work from is public: [the project list](docs/projects.md) says what has been sent, what I have not started, what I looked at and left, and why.
+
+A few of the problems need an Arduino, an NVIDIA graphics card or NetBSD to test, and I don't have those where I run my tests. If you happen to have one, you may be able to help its author.
+
+The projects were found one at a time. What to search for, how to see whether the author is still around, and how to reproduce a problem are all in [How I find these projects](docs/finding.md), if you would like to look too.<br clear="all">
 
 ## What I check before sending a fix
 

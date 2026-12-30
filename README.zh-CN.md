@@ -10,6 +10,8 @@
 <p align="center">
   <a href="README.md">English</a> &nbsp;·&nbsp;
   <a href="FIXES.zh-CN.md">修复记录</a> &nbsp;·&nbsp;
+  <a href="docs/projects.zh-CN.md">项目清单</a> &nbsp;·&nbsp;
+  <a href="docs/finding.zh-CN.md">怎么找项目</a> &nbsp;·&nbsp;
   <a href="docs/safety.zh-CN.md">安全检查</a> &nbsp;·&nbsp;
   <a href="https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml">给我留言</a>
 </p>
@@ -52,7 +54,7 @@ Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上�
 
 ## 修过的一些问题
 
-截至 2026 年 12 月 30 日，我向 24 个项目提交了 46 个修复，都还在等作者查看，还没有一个被合并。下面挑六个项目说一说，其余的在[修复记录](FIXES.zh-CN.md)里。
+截至 2026 年 12 月 30 日，我向 24 个项目提交了 46 个修复。有两个项目已经有了回音，还没有一个被合并。下面挑六个项目说一说，其余的在[修复记录](FIXES.zh-CN.md)里。
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/frog.svg" width="700">
@@ -223,6 +225,20 @@ George 那台服务器上的连接为什么会断，我这边查不到，合并�
 RJ 当初遇到的是不是这个问题，我不确定，合并请求里也写了。
 
 </details>
+
+## 项目清单和找法
+
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/pins.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/pins.svg" width="270">
+  <img align="right" width="380" src="assets/pins.svg" alt="公告板上钉着几张纸条，旁边挂着一盏灯">
+</picture>
+
+我把手边的单子放在了[项目清单](docs/projects.zh-CN.md)里：哪些已经提交了，哪些还没动手，哪些看过以后放下了，原因也写在上面。
+
+有几个问题要用到 Arduino、NVIDIA 显卡或者 NetBSD 才能验证，我测试的环境里没有。如果你手边正好有，也许能帮上那位作者。
+
+这些项目是一个一个翻出来的。搜什么话，怎么看作者还在不在，怎么重现，都写在[怎么找到这些项目](docs/finding.zh-CN.md)里，想找找看的话可以照着做。<br clear="all">
 
 ## 提交之前，我会做这些检查
 

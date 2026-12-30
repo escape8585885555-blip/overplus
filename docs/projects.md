@@ -1,0 +1,107 @@
+# The project list
+
+[中文](projects.zh-CN.md) · [How I find these projects](finding.md) · [Back to the front page](../README.md)
+
+<p><img src="../assets/board.svg" width="100%" alt="A notice board at the edge of a village with notes pinned to it, and someone with a lantern reading them"></p>
+
+This is the list I work from: what has been sent, what I have not started, what I cannot test, and what I looked at and left. It is here so that the next person does not have to start from nothing.
+
+Everything below is as of December 30, 2026, and comes from public issues, public code and my own tests. Apart from the projects I have sent fixes to, I have not contacted any of the authors. If your project is here and you would rather it was not, [let me know](https://github.com/escape8585885555-blip/overplus/issues/new?title=Please+take+this+project+off+the+list%3A+) and I will take it off.
+
+[Sent](#sent) · [Not started](#not-started) · [Things I cannot test](#things-i-cannot-test) · [Looked at and left](#looked-at-and-left)
+
+## Sent
+
+46 fixes in 24 projects, none merged yet. The story of each project is in [Fixes so far](../FIXES.md).
+
+<details>
+<summary><b>Show the 24 projects</b></summary>
+<br>
+
+| Project | The problem |
+| --- | --- |
+| [FROG](https://github.com/ImperialCollegeLondon/FROG) | Measure scripts stop at the moving step [#739](https://github.com/ImperialCollegeLondon/FROG/issues/739)<br><sub>Pull requests [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) · [#999](https://github.com/ImperialCollegeLondon/FROG/pull/999) · [#1000](https://github.com/ImperialCollegeLondon/FROG/pull/1000)</sub> |
+| [wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) | Converting data types works only some of the time [#37](https://github.com/RJbalikian/wells4hydrogeology/issues/37)<br><sub>Pull requests [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) · [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55)</sub> |
+| [vscode-igorpro](https://github.com/fujidana/vscode-igorpro) | Function parameters spread over several lines are not recognized [#64](https://github.com/fujidana/vscode-igorpro/issues/64)<br><sub>Pull request [#93](https://github.com/fujidana/vscode-igorpro/pull/93)</sub> |
+| [libtmpl](https://github.com/ryanmaguire/libtmpl) | The arctangent function is less accurate on ARM [#30](https://github.com/ryanmaguire/libtmpl/issues/30)<br><sub>Pull requests [#42](https://github.com/ryanmaguire/libtmpl/pull/42) · [#43](https://github.com/ryanmaguire/libtmpl/pull/43) · [#44](https://github.com/ryanmaguire/libtmpl/pull/44) · [#45](https://github.com/ryanmaguire/libtmpl/pull/45) · [#46](https://github.com/ryanmaguire/libtmpl/pull/46)</sub> |
+| [DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | The bot has to be restarted every day to know what day it is [#1](https://github.com/Diamomond/DonnerstagBot/issues/1)<br><sub>Pull request [#2](https://github.com/Diamomond/DonnerstagBot/pull/2)</sub> |
+| [GreekBot](https://github.com/guard3/GreekBot) | Does not compile with GCC [#2](https://github.com/guard3/GreekBot/issues/2)<br><sub>Pull requests [#12](https://github.com/guard3/GreekBot/pull/12) · [#13](https://github.com/guard3/GreekBot/pull/13) · [#14](https://github.com/guard3/GreekBot/pull/14) · [#15](https://github.com/guard3/GreekBot/pull/15)</sub> |
+| [transport-tracker](https://github.com/georgejkaye/transport-tracker) | The backend sometimes hangs, probably after losing its database connection [#310](https://github.com/georgejkaye/transport-tracker/issues/310)<br><sub>Pull requests [#371](https://github.com/georgejkaye/transport-tracker/pull/371) · [#372](https://github.com/georgejkaye/transport-tracker/pull/372)</sub> |
+| [gofile-uploader](https://github.com/alexmi256/gofile-uploader) | Chinese and Japanese file names turn into symbols when uploaded [#17](https://github.com/alexmi256/gofile-uploader/issues/17)<br><sub>Pull request [#21](https://github.com/alexmi256/gofile-uploader/pull/21)</sub> |
+| [homelab](https://github.com/dezeroku/homelab) | Disk setup is skipped on the first run [#61](https://github.com/dezeroku/homelab/issues/61)<br><sub>Pull request [#62](https://github.com/dezeroku/homelab/pull/62)</sub> |
+| [omUlette](https://github.com/lifelandman/omUlette) | Some animations are missing from the export [#6](https://github.com/lifelandman/omUlette/issues/6)<br><sub>Pull request [#7](https://github.com/lifelandman/omUlette/pull/7)</sub> |
+| [trains_tweaks](https://github.com/Partonetrain/trains_tweaks) | The command that clears entities leaves some behind [#6](https://github.com/Partonetrain/trains_tweaks/issues/6)<br><sub>Pull request [#14](https://github.com/Partonetrain/trains_tweaks/pull/14)</sub> |
+| [getActualClientRect](https://github.com/serranocirrus/getActualClientRect) | Positions are slightly off when the page is scrolled to the bottom [#6](https://github.com/serranocirrus/getActualClientRect/issues/6)<br><sub>Pull request [#10](https://github.com/serranocirrus/getActualClientRect/pull/10)</sub> |
+| [arrowpack](https://github.com/redstarbird/arrowpack) | Crashes when the output directory does not exist [#117](https://github.com/redstarbird/arrowpack/issues/117)<br><sub>Pull request [#161](https://github.com/redstarbird/arrowpack/pull/161)</sub> |
+| [LotusRpc](https://github.com/tzijnge/LotusRpc) | Generated code does not compile when a parameter has the same name as its function [#310](https://github.com/tzijnge/LotusRpc/issues/310)<br><sub>Pull request [#328](https://github.com/tzijnge/LotusRpc/pull/328)</sub> |
+| [docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | Directory sizes come out too large [#123](https://github.com/jupyterhub/docker-image-cleaner/issues/123)<br><sub>Pull requests [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) · [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194)</sub> |
+| [jparse](https://github.com/xexyl/jparse) | Invalid UTF-8 is accepted without an error [#31](https://github.com/xexyl/jparse/issues/31)<br><sub>Pull requests [#80](https://github.com/xexyl/jparse/pull/80) · [#81](https://github.com/xexyl/jparse/pull/81) · [#82](https://github.com/xexyl/jparse/pull/82) · [#83](https://github.com/xexyl/jparse/pull/83)</sub> |
+| [rstcheck-core](https://github.com/rstcheck/rstcheck-core) | Link targets that are used get reported as unused [#4](https://github.com/rstcheck/rstcheck-core/issues/4)<br><sub>Pull requests [#127](https://github.com/rstcheck/rstcheck-core/pull/127) · [#128](https://github.com/rstcheck/rstcheck-core/pull/128)</sub> |
+| [whitespace-format](https://github.com/DavidPal/whitespace-format) | Exclude rules do not work on Windows [#74](https://github.com/DavidPal/whitespace-format/issues/74)<br><sub>Pull requests [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)</sub> |
+| [lzip-go](https://github.com/sorairolake/lzip-go) | Compressing an empty file gives a damaged file. Found while reading the code<br><sub>Pull requests [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](https://github.com/sorairolake/lzip-go/pull/181) · [#182](https://github.com/sorairolake/lzip-go/pull/182) · [#183](https://github.com/sorairolake/lzip-go/pull/183)</sub> |
+| [zserio-cpp17](https://github.com/ndsev/zserio-cpp17) | Warnings are missed when the log contains a square bracket [#109](https://github.com/ndsev/zserio-cpp17/issues/109)<br><sub>Pull requests [#157](https://github.com/ndsev/zserio-cpp17/pull/157) · [#158](https://github.com/ndsev/zserio-cpp17/pull/158)</sub> |
+| [log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | The whole program exits when CloudWatch cannot be reached [#11](https://github.com/xseman/log4js-appender-cloudwatch/issues/11)<br><sub>Pull request [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)</sub> |
+| [utilities](https://github.com/rlwhitcomb/utilities) | The first argument of <code>max</code> and <code>min</code> is evaluated twice [#648](https://github.com/rlwhitcomb/utilities/issues/648)<br><sub>Pull request [#862](https://github.com/rlwhitcomb/utilities/pull/862)</sub> |
+| [qt-ts-tools](https://github.com/mrtryhard/qt-ts-tools) | Line numbers no longer match after sorting [#340](https://github.com/mrtryhard/qt-ts-tools/issues/340)<br><sub>Pull request [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)</sub> |
+| [TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) | Dates are always one day off [#9](https://github.com/MichaelGoodeaux/TypedDataHandler/issues/9)<br><sub>Pull requests [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) · [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37)</sub> |
+
+Where a project has more than one pull request, the others fix problems I came across while testing.
+
+</details>
+
+## Not started
+
+These look like something I can test here. Being on the list is not a promise. Whichever comes next, I reproduce it first, and leave it if I cannot.
+
+| Project | The problem and how far I got |
+| --- | --- |
+| [bangumi-eprt](https://github.com/umajho/bangumi-eprt)<br><sub>A component for rating single episodes on Bangumi</sub> | Log entries reach the file late [code comment](https://github.com/umajho/bangumi-eprt/blob/4d20dd76bf8fbfad348583444f1d89bdf1576ec1/app/main.ts#L39-L42)<br><sub>Half reproduced. When the program exits, the last few dozen entries never reach the file. I could not reproduce the long silence described in the comment</sub> |
+| [novel-look-ts](https://github.com/ytx222/novel-look-ts)<br><sub>A VS Code extension for reading novels</sub> | One type cannot be inferred and is set to <code>never</code> for now [code comment](https://github.com/ytx222/novel-look-ts/blob/914800310c1362c8e548e8f206ade5021ba96a0f/src/webView.ts#L333)<br><sub>Reproduced, and I found one way that passes the type check. It does not affect users</sub> |
+| [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome)<br><sub>A VS Code extension for the news site ITHome</sub> | The refresh command is sometimes handed a list item it did not ask for [code comment](https://github.com/Tai-Zhou/ITH2Ome/blob/52ca9b5a4744bba854be53634a8ecb3b4c67dcbb/src/extension.ts#L1270)<br><sub>From the VS Code source, it may be the item selected in the list. Not confirmed by running it. The author has already worked around it</sub> |
+| [config_wrangler](https://github.com/arcann/config_wrangler)<br><sub>A Python library for reading configuration files</sub> | If one configuration source fails to load, the others are not used either [#1](https://github.com/arcann/config_wrangler/issues/1)<br><sub>Not tried yet</sub> |
+| [nisardev](https://github.com/fastice/nisardev)<br><sub>Python tools for data from the NISAR satellite</sub> | An error when plotting glacier speed along a profile line [#1](https://github.com/fastice/nisardev/issues/1)<br><sub>Not tried yet</sub> |
+| [tm_data_types](https://github.com/tektronix/tm_data_types)<br><sub>A Python library for test and measurement data</sub> | When several files are written in parallel, the last one is missing [#23](https://github.com/tektronix/tm_data_types/issues/23)<br><sub>Not tried yet</sub> |
+| [prettierd](https://github.com/hyrious/prettierd)<br><sub>A code formatting plugin for Sublime Text</sub> | The plugin cannot connect to its own background process [#3](https://github.com/hyrious/prettierd/issues/3)<br><sub>Not tried yet. It was reported on macOS</sub> |
+
+## Things I cannot test
+
+<picture>
+  <source media="(max-width: 767px)" srcset="../assets/shelf.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="../assets/shelf.svg" width="270">
+  <img align="right" width="380" src="../assets/shelf.svg" alt="A shelf with a development board, a graphics card, an old computer and a figure, and a box with a question mark">
+</picture>
+
+These need a particular device, program or set of data that is missing where I run my tests, so this is as far as I got.
+
+If you happen to have it and would like to try, you can describe what you see in the issue itself, where the author will find it. You can also [tell me](https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml).<br clear="all">
+
+| What it takes | Project and problem |
+| --- | --- |
+| An Arduino board | [morseR24](https://github.com/topquark22/morseR24) [#34](https://github.com/topquark22/morseR24/issues/34)<br>On a fresh memory chip, a few addresses are changed after the first run |
+| NetBSD | [pkgchkxx](https://github.com/depressed-pho/pkgchkxx) [#14](https://github.com/depressed-pho/pkgchkxx/issues/14)<br>Stops halfway while updating packages |
+| An NVIDIA graphics card | [nvcuda](https://github.com/SveSop/nvcuda) [#18](https://github.com/SveSop/nvcuda/issues/18)<br>Support for the new way Wine 11 shares GPU resources |
+| Fiji, the image analysis program, with its graphical interface | [FRETENATOR2](https://github.com/JimageJ/FRETENATOR2) [#1](https://github.com/JimageJ/FRETENATOR2/issues/1)<br>The batch script only runs from the script editor |
+| Windows | [Exodus.jl](https://github.com/cmhamel/Exodus.jl) [#125](https://github.com/cmhamel/Exodus.jl/issues/125)<br>Splitting a mesh fails without a message |
+| The SWAP model program | [rswap](https://github.com/moritzshore/rswap) [#44](https://github.com/moritzshore/rswap/issues/44)<br>The model does not run when the main file name has an underscore |
+| Data from a real figure | [Runes](https://github.com/NefariousTechSupport/Runes) [#34](https://github.com/NefariousTechSupport/Runes/issues/34)<br>Some figures are reported as corrupt when they are not |
+| A Live2D model that shows it | [wp-live2d](https://github.com/jiangweifang/wp-live2d) [#19](https://github.com/jiangweifang/wp-live2d/issues/19)<br>Arms look stiff when there is no matching bone motion |
+| SAS | [sas-rtf-toolkit](https://github.com/wtwang1998/sas-rtf-toolkit) [code comment](https://github.com/wtwang1998/sas-rtf-toolkit/blob/b36319fb260600f60e2adbb2786cbc624338344f/src/utf8/read_rtf.sas#L427)<br>Lengths are sometimes wrong when parsing UTF-8 characters |
+
+## Looked at and left
+
+| Project | Why I left it |
+| --- | --- |
+| [md4k](https://github.com/jsaelhof/md4k) [#148](https://github.com/jsaelhof/md4k/issues/148) | The code described in the issue is no longer in the current version |
+| [PMMoTo](https://github.com/tmweigand/PMMoTo) [#78](https://github.com/tmweigand/PMMoTo/issues/78) | I could not reproduce it with the current version |
+| [wotplot](https://github.com/fedarko/wotplot) [#22](https://github.com/fedarko/wotplot/issues/22) | I could not reproduce it |
+| [wotplot](https://github.com/fedarko/wotplot) [#26](https://github.com/fedarko/wotplot/issues/26) | It seems to come from matplotlib, and the author has already linked the issue there |
+| [bma](https://github.com/bornhack/bma) [#166](https://github.com/bornhack/bma/issues/166) | The current code seems to handle it already |
+| [z2kplus](https://github.com/kosak/z2kplus) [#54](https://github.com/kosak/z2kplus/issues/54) | What the search should return is for the author to decide |
+| [flowy](https://github.com/flowy-code/flowy) [#15](https://github.com/flowy-code/flowy/issues/15) | It may be a design choice, which is for the authors to decide |
+| [stage-left](https://github.com/chris48s/stage-left) [#155](https://github.com/chris48s/stage-left/issues/155) | The person who reported it has already described the fix |
+
+In a few other projects the authors already work with AI tools, so I did not look further and kept the time for others.
+
+---
+
+This list is updated together with the fixes. If you would like to look for projects too, the way I do it is described in [How I find these projects](finding.md).
