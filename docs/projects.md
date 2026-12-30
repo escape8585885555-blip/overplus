@@ -12,10 +12,10 @@ Everything below is as of December 30, 2026, and comes from public issues, publi
 
 ## Sent
 
-65 pull requests in 34 projects, 6 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
+68 pull requests in 37 projects, 6 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
 
 <details>
-<summary><b>Show the 34 projects</b></summary>
+<summary><b>Show the 37 projects</b></summary>
 <br>
 
 | Project | The problem |
@@ -54,6 +54,9 @@ Everything below is as of December 30, 2026, and comes from public issues, publi
 | [valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | When four DJ photos fit in a row, the last two sit too high<br><sub>Pull request [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28)</sub> |
 | [celestine](https://github.com/cyanochroite/celestine) | The line ending settings don’t match the files, and the four tests don’t run on some versions of Python<br><sub>Pull requests [#25](https://github.com/cyanochroite/celestine/pull/25) · [#26](https://github.com/cyanochroite/celestine/pull/26)</sub> |
 | [NUAA_ClassSchedule](https://github.com/miaotony/NUAA_ClassSchedule) | Three periods in a row become two calendar events [#11](https://github.com/miaotony/NUAA_ClassSchedule/issues/11)<br><sub>Pull request [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49)</sub> |
+| [otter-web](https://github.com/astro-otter/otter-web) | On a phone the navigation is cut off and the paper form is wider than the screen [#17](https://github.com/astro-otter/otter-web/issues/17)<br><sub>Pull request [#56](https://github.com/astro-otter/otter-web/pull/56)</sub> |
+| [board-score-hub](https://github.com/cophilot/board-score-hub) | Printed score sheets have the wrong date and a blank last score [#28](https://github.com/cophilot/board-score-hub/issues/28)<br><sub>Pull request [#89](https://github.com/cophilot/board-score-hub/pull/89)</sub> |
+| [cTune](https://github.com/An7ar35/ctune) | The interface is only in English, and the author would like to add other languages [#35](https://github.com/An7ar35/ctune/issues/35)<br><sub>Pull request [#41](https://github.com/An7ar35/ctune/pull/41)</sub> |
 
 Some problems turned up in testing, others in a reply from a maintainer. A pull request counts once, even when it fixes several things.
 

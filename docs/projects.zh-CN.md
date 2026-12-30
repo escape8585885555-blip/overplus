@@ -12,10 +12,10 @@
 
 ## 已经提交的
 
-34 个项目，65 份合并请求，其中 6 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+37 个项目，68 份合并请求，其中 6 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
 
 <details>
-<summary><b>展开 34 个项目</b></summary>
+<summary><b>展开 37 个项目</b></summary>
 <br>
 
 | 项目 | 原来的问题 |
@@ -54,6 +54,9 @@
 | [valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | 员工页的 DJ 照片一排四张时，后两张会偏高<br><sub>合并请求 [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28)</sub> |
 | [celestine](https://github.com/cyanochroite/celestine) | 换行的设置和文件对不上，自带的四个测试在部分 Python 版本上跑不起来<br><sub>合并请求 [#25](https://github.com/cyanochroite/celestine/pull/25) · [#26](https://github.com/cyanochroite/celestine/pull/26)</sub> |
 | [NUAA_ClassSchedule](https://github.com/miaotony/NUAA_ClassSchedule) | 连着上三节的课，导进日历会变成两条 [#11](https://github.com/miaotony/NUAA_ClassSchedule/issues/11)<br><sub>合并请求 [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49)</sub> |
+| [otter-web](https://github.com/astro-otter/otter-web) | 手机上看不到导航，提交论文的表单比屏幕宽 [#17](https://github.com/astro-otter/otter-web/issues/17)<br><sub>合并请求 [#56](https://github.com/astro-otter/otter-web/pull/56)</sub> |
+| [board-score-hub](https://github.com/cophilot/board-score-hub) | 打印出来的日期不对，最后一格分数是空的 [#28](https://github.com/cophilot/board-score-hub/issues/28)<br><sub>合并请求 [#89](https://github.com/cophilot/board-score-hub/pull/89)</sub> |
+| [cTune](https://github.com/An7ar35/ctune) | 界面只有英文，作者想加上切换语言 [#35](https://github.com/An7ar35/ctune/issues/35)<br><sub>合并请求 [#41](https://github.com/An7ar35/ctune/pull/41)</sub> |
 
 有些问题是测试时碰见的，有些是作者回信时提到的。一份合并请求有时会一起改几处，这里只算一份。
 

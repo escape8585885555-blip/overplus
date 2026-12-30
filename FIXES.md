@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2013. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of December 30, 2026, this page covers 65 pull requests across 34 projects. Maintainers of six projects have [written back](README.md#letters-back), and three projects have merged six of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of December 30, 2026, this page covers 68 pull requests across 37 projects. Maintainers of six projects have [written back](README.md#letters-back), and three projects have merged six of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -126,6 +126,21 @@ I first made only the outer frame smaller. The scrollbar went away, but the anim
 
 Pull request [#565](https://github.com/sxs-collaboration/www_black-holes_org/pull/565)<br>
 <sub>I used the original animation in Chromium at seven widths. I haven’t tried it on a phone.</sub>
+
+</details>
+
+<details>
+<summary><b>OTTER</b>: an open catalog of astronomical observations, whose website Noah Franz has looked after for more than two years</summary>
+<br>
+
+Some objects in the sky flare up and then fade away. Supernovae are one kind, and astronomers call all of them transients. OTTER gathers published observations of them into one open catalog, with every wavelength in one place, so that other researchers can find them. Anyone who comes across a paper that belongs there can submit it on the website.
+
+Of the 191 commits behind the website, 171 are Noah Franz’s. In March 2025 Noah wrote a note to self: [it looks really bad on phones and tablets](https://github.com/astro-otter/otter-web/issues/17). The containers probably needed to follow the size of the screen, but Noah was not sure how to do that in NiceGUI. The note has been open since then, while the site kept growing. December 2026 alone has 66 commits.
+
+I opened it at the width of a phone. Of the six links, I could see the first two and the first few letters of “Upload Data”. On the submission page, the box for the paper’s DOI was wider than the whole screen. Noah’s idea was right, so I followed it. On narrow screens the six links now fold into a menu and the form fits the screen, and on a computer everything looks as it did. The next time someone reads a paper that belongs in OTTER on their phone, they can send it in right there.
+
+Pull request [#56](https://github.com/astro-otter/otter-web/pull/56)<br>
+<sub>Tried at ten simulated widths in Chromium. The database was replaced by a local stand-in. I did not connect to OTTER’s real database or submit a paper. The existing Python tests give the same results before and after.</sub>
 
 </details>
 
@@ -314,6 +329,40 @@ So I tried that class. Seven weeks of it used to give fourteen events: near the 
 
 Pull request [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49)<br>
 <sub>Tested with miaotony’s own examples and a public sample from 2026. All 17 tests passed. I have not logged in to the university’s website.</sub>
+
+</details>
+
+<details>
+<summary><b>board-score-hub</b>: score sheets for board games, by cophilot for more than two years</summary>
+<br>
+
+Every board game needs someone to keep score. cophilot has been turning the score sheets of one game after another into web pages. There are more than sixty now, and the latest was added on Christmas Eve. If a game is missing, you can open an issue and ask for it.
+
+A finished score sheet can be printed and kept. In March 2025 cophilot wrote a note to self that [printing had several bugs, such as a wrong date](https://github.com/cophilot/board-score-hub/issues/28).
+
+So I set the browser’s clock to New Year’s Eve and tried it. I filled in the last score at 11:59 pm and printed just after midnight. The sheet still had the day before on it, which made it a year out. While checking the date I noticed something harder to spot. One player’s total said 39, but the scores above it added up to 27, because the last 12 points had been left blank. A few days later, nobody could have told from that sheet where the 12 points came from.
+
+Printing used to copy the page into a new window, and the number typed last did not come along. Now it prints the page you are looking at, with the date of that day and every score in place. Players’ names used to be cut off, and that is fixed too.
+
+Pull request [#89](https://github.com/cophilot/board-score-hub/pull/89)<br>
+<sub>Checked on A4 PDFs made by Chromium. I have not tried a real printer, Firefox or Safari.</sub>
+
+</details>
+
+<details>
+<summary><b>cTune</b>: internet radio in the terminal, by An7ar35 for more than five years</summary>
+<br>
+
+An internet radio player for the Linux terminal, written in C. You can search for stations, keep favourites and use the mouse. An7ar35 has worked on it for more than five years and released a new version on December 24, 2026.
+
+All the text of the interface is kept in one file. Since the day the code was first published in 2021, a comment there has said that it could one day load other languages, perhaps in a future release, “if I can be bothered”. In October 2025 someone [reported a problem in Russian](https://github.com/An7ar35/ctune/issues/34), said thanks for being able to see Cyrillic letters, and asked whether the interface might be translated some day. A week later An7ar35 opened an [issue](https://github.com/An7ar35/ctune/issues/35) with a list of the three things it would take.
+
+I worked down that list. Because the text was already in one place, the search window and its help could change language without being touched. A language file is plain text with one phrase per line, and anything not translated yet stays in English. I started with Simplified Chinese, which covers searching, favourites and the keyboard help.
+
+Trying it in Chinese turned up one small thing. The word for “search” takes four columns on the screen, but the program counted its six bytes, so the area you could click was two columns too wide. That is fixed as well.
+
+Pull request [#41](https://github.com/An7ar35/ctune/pull/41)<br>
+<sub>Built and tested on Debian. A new language takes effect after a restart. I have not gone through the whole interface while listening to a station.</sub>
 
 </details>
 
@@ -621,6 +670,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 - [celestine #25](https://github.com/cyanochroite/celestine/pull/25) adds a Git setting, so that Python files are checked out with LF line endings. The Windows batch files are unchanged.
 - [jparse #85](https://github.com/xexyl/jparse/pull/85) changes where memory is freed, and how `-e` and `-Q` treat standard input.
 - [NUAA_ClassSchedule #49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49) replaces the part that reads the timetable, so the number of exported events will differ from before.
+- [cTune #41](https://github.com/An7ar35/ctune/pull/41) adds code that reads language files, and changes how the configuration file is read and saved. Language files are only read from cTune’s own configuration directory, and translations containing `%` are skipped.
 
 <details>
 <summary><b>The same fixes as a list</b></summary>
@@ -628,6 +678,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 
 | Project | What was fixed | Pull request |
 | --- | --- | --- |
+| [An7ar35/ctune](https://github.com/An7ar35/ctune) | The interface was only in English, and tabs with Chinese labels had too wide a click area | [#41](https://github.com/An7ar35/ctune/pull/41) |
 | [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | On Windows, `--exclude` did not match paths with backslashes, so excluded files were still changed | [#75](https://github.com/DavidPal/whitespace-format/pull/75) |
 |  | Crash on Windows when the output is redirected to a file | [#76](https://github.com/DavidPal/whitespace-format/pull/76) |
 | [Diamomond/DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | The bot had to be restarted every day to notice the date had changed, plus three related problems | [#2](https://github.com/Diamomond/DonnerstagBot/pull/2) |
@@ -643,6 +694,8 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [R-a-dio/valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | In a row of four DJs the last two photos sat too high | [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | Uploads failed for free accounts, and non-ASCII file names were garbled | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
 | [arcann/config_wrangler](https://github.com/arcann/config_wrangler) | Without a configuration file, settings could not be read from environment variables alone | [#8](https://github.com/arcann/config_wrangler/pull/8) |
+| [astro-otter/otter-web](https://github.com/astro-otter/otter-web) | On a phone only two of six links could be seen, and the paper form was wider than the screen | [#56](https://github.com/astro-otter/otter-web/pull/56) |
+| [cophilot/board-score-hub](https://github.com/cophilot/board-score-hub) | Printed score sheets had the wrong date, a blank last score and clipped names | [#89](https://github.com/cophilot/board-score-hub/pull/89) |
 | [cyanochroite/celestine](https://github.com/cyanochroite/celestine) | The tools expected different line endings from nearly all the Python files | [#25](https://github.com/cyanochroite/celestine/pull/25) |
 |  | Tests failed to start on Python 3.12 and 3.13, and one failed on 3.14 | [#26](https://github.com/cyanochroite/celestine/pull/26) |
 | [dezeroku/homelab](https://github.com/dezeroku/homelab) | Setting up an encrypted disk had to be run twice | [#62](https://github.com/dezeroku/homelab/pull/62) |

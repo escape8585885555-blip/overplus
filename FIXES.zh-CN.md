@@ -11,7 +11,7 @@
 
 这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2013 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-截至 2026 年 12 月 30 日，这里记着 34 个项目、65 份合并请求。六个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，三个项目合并了六份修改。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+截至 2026 年 12 月 30 日，这里记着 37 个项目、68 份合并请求。六个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，三个项目合并了六份修改。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
 
 点开每个项目，可以看它的故事和我修了什么。
 
@@ -126,6 +126,21 @@ SXS 是一群用计算机模拟黑洞和引力波的科学家。他们的网站�
 
 合并请求 [#565](https://github.com/sxs-collaboration/www_black-holes_org/pull/565)<br>
 <sub>用原来的动画在 Chromium 里试了七种宽度。没有拿真手机试过。</sub>
+
+</details>
+
+<details>
+<summary><b>OTTER</b>：天文观测数据的公开目录，Noah Franz 照看它的网站两年多</summary>
+<br>
+
+有些天体会忽然亮起来，过一阵又暗下去，超新星就是一种，天文学家把它们叫作暂现源。OTTER 把论文里发表过的这类观测收进一个公开目录，各个波段放在一起，方便别的研究者查。谁读到一篇合适的论文，也可以在网站上提交。
+
+网站的代码有 191 次提交，171 次是 Noah Franz 的。2025 年 3 月，Noah 给自己记了一条：[在手机和平板上看起来很糟](https://github.com/astro-otter/otter-web/issues/17)，大概要让每个框都跟着屏幕变，只是还不知道用 NiceGUI 该怎么做。这一条留到现在，网站也一直在长，光 2026 年 12 月就有 66 次提交。
+
+我用手机的宽度打开，六个链接只看得到前两个和“Upload Data”的开头几个字母。直接打开提交页，填论文编号的框比整块屏幕还宽。Noah 想的办法是对的，我就照着做：窄屏上六个链接收进一个菜单，表单跟着屏幕变宽变窄，电脑上还是原来的样子。以后在手机上读到一篇合适的论文，当场就能交上去。
+
+合并请求 [#56](https://github.com/astro-otter/otter-web/pull/56)<br>
+<sub>在 Chromium 里模拟了十种宽度。数据库换成了本地的替代品，没有连 OTTER 的正式数据库，也没有真的提交过论文。原有的 Python 测试，改前改后结果一样。</sub>
 
 </details>
 
@@ -314,6 +329,40 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 
 合并请求 [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49)<br>
 <sub>用 miaotony 贴的例子和一份 2026 年的公开样本测的，17 项测试都通过了。没有登录过教务系统。</sub>
+
+</details>
+
+<details>
+<summary><b>board-score-hub</b>：桌游的记分网页，cophilot 写了两年多</summary>
+<br>
+
+玩桌游总要有人记分。cophilot 把一款款桌游的计分表做成了网页，现在有六十多款，最近一款是平安夜那天加的。想玩的游戏还没有，可以开个 issue 说一声。
+
+记完的分数可以打印出来留着。2025 年 3 月，cophilot 给自己记了一条，说[打印这里有好几个小毛病，比如日期不对](https://github.com/cophilot/board-score-hub/issues/28)。
+
+我把浏览器的时间调到跨年夜来试。晚上 11 点 59 分填完最后一格，过了零点再打印，纸上还是前一天的日期，一下差了一年。核对日期的时候，又看到一处更不显眼的：一位玩家的总分写着 39，上面几格加起来却只有 27，最后填的 12 分是空的。过几天再翻出这张纸，就说不清那 12 分是哪里来的了。
+
+原来的做法是把页面抄一份到新窗口里打印，刚填的数字没有跟着抄过去。现在直接打印眼前这一页，日期用打印当天的，每一格分数都在。玩家的名字以前会被切掉一截，也一起改好了。
+
+合并请求 [#89](https://github.com/cophilot/board-score-hub/pull/89)<br>
+<sub>看的是 Chromium 生成的 A4 PDF，没有用真打印机试过，也没有试 Firefox 和 Safari。</sub>
+
+</details>
+
+<details>
+<summary><b>cTune</b>：在终端里听网络电台，An7ar35 写了五年多</summary>
+<br>
+
+在 Linux 的终端里听网络电台的播放器，用 C 写的，可以搜台、收藏，也支持鼠标。An7ar35 写了五年多，2026 年 12 月 24 日还发了新版本。
+
+界面上的文字集中放在一个文件里。从 2021 年代码公开的第一天起，那里就留着一句话，大意是以后可以改成按语言读取，也许哪个版本吧，要是提得起劲的话。2025 年 10 月，一位写俄语的用户来[报告问题](https://github.com/An7ar35/ctune/issues/34)，顺便谢谢 cTune 能显示俄文字母，又问以后能不能把界面也翻译一下。一个星期后，An7ar35 开了一个 [issue](https://github.com/An7ar35/ctune/issues/35)，把要做的三件事列成了清单。
+
+我照着这张清单往下做。多亏文字早就放在了一处，搜台的窗口和帮助都不用改，就能换成别的语言。语言文件是普通的文本，一行一句，还没翻译的照样显示英文。我先翻了一份简体中文，从搜台、收藏到按键说明都有。
+
+试中文的时候还看到一个小问题：“搜索”在屏幕上占四格，程序却按六个字节来算，鼠标能点的范围就宽出去两格。这个也改了。
+
+合并请求 [#41](https://github.com/An7ar35/ctune/pull/41)<br>
+<sub>在 Debian 上编译和测试过。换语言以后，要重新打开程序才生效。没有一边听电台一边把整个界面走一遍。</sub>
 
 </details>
 
@@ -621,6 +670,7 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 - [celestine #25](https://github.com/cyanochroite/celestine/pull/25)：加了一条 Git 设置，取下来的 Python 文件都用 LF 换行。Windows 的批处理文件没有动。
 - [jparse #85](https://github.com/xexyl/jparse/pull/85)：改了释放内存的地方，也改了 `-e` 和 `-Q` 对标准输入的处理。
 - [NUAA_ClassSchedule #49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49)：解析课表的部分换成了新写的，导出的日程条数会和以前不同。
+- [cTune #41](https://github.com/An7ar35/ctune/pull/41)：新增了读取语言文件的代码，也改了读写配置文件的地方。语言文件只从 cTune 自己的配置目录里读，带 `%` 的译文会跳过。
 
 <details>
 <summary><b>按条目列出的清单</b></summary>
@@ -628,6 +678,7 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 
 | 项目 | 修了什么 | 合并请求 |
 | --- | --- | --- |
+| [An7ar35/ctune](https://github.com/An7ar35/ctune) | 只有英文界面，按标签时的点击范围在中文下偏宽 | [#41](https://github.com/An7ar35/ctune/pull/41) |
 | [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上 `--exclude` 认不出反斜杠路径，该跳过的文件也被改了 | [#75](https://github.com/DavidPal/whitespace-format/pull/75) |
 |  | Windows 上把输出存到文件时程序崩溃 | [#76](https://github.com/DavidPal/whitespace-format/pull/76) |
 | [Diamomond/DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | 机器人每天要重启才知道换了一天，另修三处相关问题 | [#2](https://github.com/Diamomond/DonnerstagBot/pull/2) |
@@ -643,6 +694,8 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 | [R-a-dio/valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | 电台的 DJ 照片排成四列时，第一排后两张偏高 | [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | 免费账号无法上传，非英文文件名变成乱码 | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
 | [arcann/config_wrangler](https://github.com/arcann/config_wrangler) | 没有配置文件时，不能只从环境变量读取 | [#8](https://github.com/arcann/config_wrangler/pull/8) |
+| [astro-otter/otter-web](https://github.com/astro-otter/otter-web) | 手机上六个链接只看得到两个，提交论文的表单比屏幕还宽 | [#56](https://github.com/astro-otter/otter-web/pull/56) |
+| [cophilot/board-score-hub](https://github.com/cophilot/board-score-hub) | 打印的计分表日期不对，最后一格分数是空的，名字被切掉 | [#89](https://github.com/cophilot/board-score-hub/pull/89) |
 | [cyanochroite/celestine](https://github.com/cyanochroite/celestine) | 检查工具要求的换行和大多数文件不一样 | [#25](https://github.com/cyanochroite/celestine/pull/25) |
 |  | 两个版本的 Python 跑不起来测试，另一个有一项不通过 | [#26](https://github.com/cyanochroite/celestine/pull/26) |
 | [dezeroku/homelab](https://github.com/dezeroku/homelab) | 加密硬盘的设置要运行两次才能做完 | [#62](https://github.com/dezeroku/homelab/pull/62) |
