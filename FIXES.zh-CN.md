@@ -11,7 +11,7 @@
 
 这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2013 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-截至 2026 年 12 月 30 日，一共 33 个项目、61 份合并请求。五个项目的维护者给我留了言，三个项目合并了六份修改。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+截至 2026 年 12 月 30 日，一共 33 个项目、64 份合并请求。六个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，三个项目合并了六份修改。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
 
 点开每个项目，可以看它的故事和我修了什么。
 
@@ -87,16 +87,14 @@ SWAP 是一个水文模型，模拟土壤里的水怎么流动。Moritz Shore �
 </details>
 
 <details>
-<summary><b>black-holes.org</b>，给人讲相对论的网站</summary>
+<summary><b>black-holes.org</b>：一群研究黑洞的科学家办的网站，还留着 2013 年写的一课</summary>
 <br>
 
-<p><img src="assets/mirror.svg" width="400" alt="宇航员朝镜子发出一道光，光又折回来"></p>
+<p><img src="assets/mirror.svg" width="400" alt="宇航员朝镜子发出一道光，光又折了回来"></p>
 
-一位宇航员身旁有一面镜子。她朝镜子打出一道光，光又反射回来。换一位正从她身边飞过的宇航员看，这道光走的是哪条路呢？
+SXS 是一群用计算机模拟黑洞和引力波的科学家。他们的网站上有写给普通读者的相对论课，Leo C. Stein、Michael Boyle 等人一直照看着，今年提交了 175 次。2013 年那一课的动画，在手机上有一截看不到，经过写在[首页](README.zh-CN.md#black-holes)。
 
-这是网站上 2013 年写的一课，叫《The Moving Point of View》。讲到这里，作者请读者按一下“Play 1”。我把浏览器调到手机那么宽，前面的字都读得好好的，到这儿，动画有一截在屏幕外面。
-
-我先把外面的框缩小，横向滚动条倒是没了，里面的动画还是原来那么大。把播放器里写死的宽和高也去掉，再按一次，光往镜子去又折回来，整个画面装得下了。
+我先只把外面的框缩小，横向滚动条没了，里面的动画还是原来那么大。后来把播放器里写死的宽和高也去掉，才整个放得下。用的还是 Leo 加的那个播放器。
 
 合并请求 [#565](https://github.com/sxs-collaboration/www_black-holes_org/pull/565)<br>
 <sub>用原来的动画在 Chromium 里试了七种宽度。没有拿真手机试过。</sub>
@@ -190,16 +188,14 @@ Bangumi 是很多人用来记录看过哪些动画的网站，这个组件让大
 </details>
 
 <details>
-<summary><b>ITH2Ome</b>，Tai-Zhou 写的 IT 之家阅读插件</summary>
+<summary><b>ITH2Ome</b>：Tai-Zhou 写了五年多的 IT 之家阅读插件</summary>
 <br>
 
 <p><img src="assets/news.svg" width="400" alt="四张报纸，一只燕子衔着差点丢掉的 30 号"></p>
 
-我给“最新”一栏准备了两篇新闻，编号 40 和 30。往下翻，还有 20 和 10。趁下一页没回来，我连点了两下“加载更多”。
+在 VS Code 里看 IT 之家的插件，除了新闻，还有热榜、热评和日历，连签到了多少天都看得到。Tai-Zhou 从 2021 年 5 月写起，八十几次提交都是自己的，今年 10 月还更新过。多点一下“加载更多”就少一篇新闻的事，写在[首页](README.zh-CN.md#ith2ome)。
 
-等了一会儿，列表里该有四篇，数一数只有三篇。30 不见了，底下倒有两个“加载更多”。
-
-原来每点一下，程序就从末尾拿掉一项。头一次拿掉的是按钮，第二次轮到紧挨着它的那篇新闻了。偏偏程序还记得这篇已经登过，再送来一次也不要。我让它等这一页回来再拿掉按钮，等的时候多点一下也没关系。
+同一份修改里还理顺了几处：刷新以后，先前没回来的旧内容不会再混进新列表；翻到空的一页会正常结束；网络出错以后，可以再点一次重试。
 
 合并请求 [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)<br>
 <sub>在 Node 里模拟了新闻和它们送到的先后次序，十项检查都通过了。没有接线上接口，也没在 VS Code 界面里试。</sub>
@@ -214,15 +210,13 @@ Bangumi 是很多人用来记录看过哪些动画的网站，这个组件让大
 
 2023 年 6 月，ytx222 在[代码旁边](https://github.com/ytx222/novel-look-ts/blob/914800310c1362c8e548e8f206ade5021ba96a0f/src/webView.ts#L333)记了一笔：有一处类型太复杂，编译器推断不出来，先写成 never，以后再说。看书不受影响，只是以后改到这里时如果传错了数据，编译器不会提醒。我也觉得这个问题有意思，试了几种写法，找到一种能让它推断出来的。ytx222 当时留了一行用来试错的例子，现在编译器认得出那是错的了。
 
-<p><img src="assets/bookmark.svg" width="400" alt="书页又添了几张，红书签还夹在原来的地方"></p>
+<p><img src="assets/bookmark.svg" width="400" alt="书里新添了几页，红书签还夹在原来的地方"></p>
 
-ytx222 合并了这份修改，回信说，要是能有点更有价值的提交就更好了。
+ytx222 合并以后回了什么话，我又怎么找到第二个问题，都写在[首页](README.zh-CN.md#novel-look-ts)。
 
-我拿了一本只有两章的书，读到第二章中间，往文件末尾添了第三章。刷新书架，目录里明明有第三章，点“下一章”，它却说已经是最后一章了。关掉再打开，连刚才读到的地方也找不到了。
+连载更新以后丢了进度，有两个原因。书架已经换成了新的一份，阅读器里打开的还是旧的，所以翻不到新章节。认书用的编号是按整本书的内容算的，后面添了一章，编号就变了，原来的进度也对不上了。修改后会先看看前面的内容有没有变，没有变，进度就留在原处。
 
-书架拿到的是新书，阅读器手里还捧着旧的。等它也换了新书，认书用的那串数字又变了，旧书签就对不上了。现在先看看原来那几页还在不在。前面的字一个没动，只在后头续写，就把书签留在原处。
-
-这回还改了两处。切换阅读方式，读到章末的人不用再往下翻一遍了。从网盘下载一本书的工夫，本地要是也添了同名的文件，先把本地这份留下来。
+另外两处，是读到章末切换阅读模式，进度会往回跳一点；还有从网盘下载的时候，如果本地正好多了一本同名的书，会被盖掉。
 
 合并请求 [#3](https://github.com/ytx222/novel-look-ts/pull/3)（已合并） · [#4](https://github.com/ytx222/novel-look-ts/pull/4)<br>
 <sub>第一份跑过原来的 93 个测试，没有在 VS Code 界面里试。第二份在 VS Code 里也试过，103 个测试都通过了。网盘用的是本地搭的 WebDAV 服务。旧书要先用新版打开一次，再续写。</sub>
@@ -230,16 +224,14 @@ ytx222 合并了这份修改，回信说，要是能有点更有价值的提交�
 </details>
 
 <details>
-<summary><b>valkyrie-themes</b>，R/a/dio 电台的网站主题</summary>
+<summary><b>valkyrie-themes</b>：网络电台 R/a/dio 的网站主题，几个人照看了快三年</summary>
 <br>
 
-<p><img src="assets/airwaves.svg" width="400" alt="戴着耳机的四位 DJ 坐在同一排，面前是一台调音台"></p>
+<p><img src="assets/airwaves.svg" width="400" alt="四位戴着耳机的 DJ 坐在同一排，面前是一台调音台"></p>
 
-电台把 DJ 的照片一排排放在一起。第一排站了四个人，右边两位比左边两位高了 24 个像素。
+R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣节也各有一套。ixces、Wessie、Vin 等人从 2024 年 2 月写到现在，四百六十来次提交。员工页的照片站不齐，经过写在[首页](README.zh-CN.md#valkyrie-themes)。
 
-有一行样式专门把照片往上挪。我试着把它删了，四个人倒是站齐了，第二排却往下掉了 24 个像素，第三排掉了 48 个。原来这行是用来收紧行距的，得留着。
-
-排照片时，网页量的是这一栏有多宽。算从第几个人开始往上挪时，量的却是整个窗口。改成量同一个地方，一排放得下四张照片，就从第五个人开始挪。
+窗口宽 1280 像素的时候，第一排右边两位高出 24 像素。直接删掉那行样式，第二排会往下掉 24 像素，第三排掉 48 像素。改完以后第一排齐了，后面两排都还在原来的位置。
 
 合并请求 [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28)<br>
 <sub>用样例照片在 Chromium 里试了八套主题、十六种窗口宽度。没有把整个网站跑起来。</sub>
@@ -308,11 +300,7 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 
 今年 11 月 Timon [发现](https://github.com/tzijnge/LotusRpc/issues/310)参数和函数同名时，生成的代码编译不过。原因、例子和可选的改法，Timon 在 issue 里都写好了，只差动手的时间。我照着其中第一种做完了，最费脑筋的部分是 Timon 想清楚的。
 
-Timon 回信时又提起两个名字，id 和 writer。顺着他指出的地方看下去，还有一个 server。它们都可能和生成的代码撞名。
-
-另外两处在 Python 这头。比如请另一头算 5 减 3，我把 b=3 写在 a=5 前面，送过去的就成了 3 减 5。两边都没报错。我把这两种写法都放进了测试，看看送出去的字节是不是一模一样。
-
-还有个测试，传过去的是 héllo，后面跟着数字 7。五个字母占了六个字节。少算一个，后面的 7 也就读不对了。
+Timon 回信教我先在自己的副本里跑检查，后来的三份修改都是这样做的，经过写在[首页](README.zh-CN.md#lotusrpc)。除了 id 和 writer，后来又找到一个会撞名的 server，也一起改了。
 
 合并请求 [#328](https://github.com/tzijnge/LotusRpc/pull/328) · [#332](https://github.com/tzijnge/LotusRpc/pull/332) · [#333](https://github.com/tzijnge/LotusRpc/pull/333) · [#334](https://github.com/tzijnge/LotusRpc/pull/334)<br>
 <sub>第一份用 Clang 时有两项测试改前改后都没过。按 Timon 的建议，后三份先在自己的副本里跑了检查。提交时 macOS 还在排队，SonarQube 也没有得到授权。</sub>
@@ -426,10 +414,12 @@ C 语言写的 JSON 解析器。Cody Boone Ferguson 和 Landon Curt Noll 从 202
 
 遇到不是 UTF-8 的数据该怎么处理，[有个 issue](https://github.com/xexyl/jparse/issues/31) 讨论了一百多条留言，看得出大家有多认真，到现在还没有定下来。我只改了解析器这一边，没有碰还在讨论的部分。另外修了三处：以反斜杠结尾的合法字符串会被拒绝，格式错误的代理对能通过，字符串长度多算了引号。
 
-Landon 看了四份修改，赞成其中三份。Cody 先合并了代理对的那份，后来又合并了另外两份。还剩下算字符串长度的那份。
+这四份，Landon 和 Cody 当天就看了，合并了三份。算字符串长度的那份，Landon 想先在自己那边测过，再仔细看。
 
-合并请求 [#80](https://github.com/xexyl/jparse/pull/80)（已合并） · [#81](https://github.com/xexyl/jparse/pull/81)（已合并） · [#82](https://github.com/xexyl/jparse/pull/82)（已合并） · [#83](https://github.com/xexyl/jparse/pull/83)<br>
-<sub>配套的 jstrencode 没有改，它的输出有可能被 jparse 拒绝。</sub>
+后来又送去三份。前两份是配套工具 jstrencode 的：命令里用“-”表示从管道读数据，它会把这个“-”也写进结果；`-e` 和 `-Q` 两个选项会弄丢不成对的引号，`-Q` 和 `-N` 一起用还会崩溃。第三份在解析器里，整数 -0 被当成了负数。
+
+合并请求 [#80](https://github.com/xexyl/jparse/pull/80)（已合并） · [#81](https://github.com/xexyl/jparse/pull/81)（已合并） · [#82](https://github.com/xexyl/jparse/pull/82)（已合并） · [#83](https://github.com/xexyl/jparse/pull/83) · [#84](https://github.com/xexyl/jparse/pull/84) · [#85](https://github.com/xexyl/jparse/pull/85) · [#86](https://github.com/xexyl/jparse/pull/86)<br>
+<sub>无效的字节在 jstrencode 里该怎么处理，作者还没有定下来，我没有改，所以它的输出仍有可能被 jparse 拒绝。</sub>
 
 </details>
 
@@ -486,16 +476,16 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 </details>
 
 <details>
-<summary><b>celestine</b>，cyanochroite 从 2019 年开始写的 Python 桌面应用框架</summary>
+<summary><b>celestine</b>：Marian Molyneux 写的 Python 桌面程序框架</summary>
 <br>
 
 <p><img src="assets/four-tests.svg" width="400" alt="一排四盏灯全都亮了，旁边是一张只有一行字的纸"></p>
 
-刚把代码取下来，Pylint 就报了 7,844 条警告。好在它说了七千多遍的，是同一件事。130 个 Python 文件里，129 个用一种写法换行，检查工具偏偏要另一种。我让两个工具照大多数文件的写法来。唯一需要改换行的那个文件，只有一行。
+用 Python 写桌面程序的框架，支持好几种图形界面，也照顾到欧盟各国的语言。Marian Molyneux（cyanochroite）已经把它搬到了 Codeberg，GitHub 上的这份还留着，README 里的理由很实在：什么服务都只想和 GitHub 对接。
 
-接着跑项目自己的四个测试。在 Python 3.12 和 3.13 上，一个也没跑起来。读到一个类名的时候，Python 还没读到下面定义它的地方。换到 3.14，测试跑起来了，有一项却没通过。一个叫 ignore 的函数，把交给它的东西又原样打包还了回来。
+代码检查一跑就是 7,844 条警告，说的都是同一件事：130 个 Python 文件里有 129 个用一种换行，工具的设置要的却是另一种。我让设置照着大多数文件来，真正要改的文件只有一个，里面只有一行。
 
-这两件事分开交了。后一份修改沿用了作者原来的四个测试。
+另一处是测试。项目自己带着四个测试，在 Python 3.12 和 3.13 上一个也跑不起来，因为有个类还没有定义就先用到了。3.14 上能跑，但有一个不通过。改完以后三个版本都通过，测试还是 Marian 原来写的那四个。
 
 合并请求 [#25](https://github.com/cyanochroite/celestine/pull/25) · [#26](https://github.com/cyanochroite/celestine/pull/26)<br>
 <sub>在 Linux 上，三个 Python 版本都通过了原来的四个测试。没有试图形界面，也没有在 Windows 上跑。</sub>
@@ -518,8 +508,9 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 - [lzip-go #181](https://github.com/sorairolake/lzip-go/pull/181)：调整了删除原文件的时机，确认新文件完整写好之后才删除。
 - [prettierd #6](https://github.com/hyrious/prettierd/pull/6)：改了大文件交给命令行 Prettier 的方式。以前让它自己去读硬盘上的文件，现在把编辑器里的内容直接传给它。
 - [bangumi-eprt #22](https://github.com/umajho/bangumi-eprt/pull/22)：改了按 Ctrl+C 时的退出过程，写完日志再结束，退出码是 130。
-- [novel-look-ts #4](https://github.com/ytx222/novel-look-ts/pull/4) 改了下载时写文件的办法。新文件先写到临时文件里。确认覆盖已有的书以后，写入前还会再看一眼文件大小和修改时间。两样都没变的改动，或是检查完到写入之间的改动，靠这一步看不出来。
-- [celestine #25](https://github.com/cyanochroite/celestine/pull/25) 让 Git 检出 Python 文件时统一用 LF 换行，Windows 的批处理文件没改。
+- [novel-look-ts #4](https://github.com/ytx222/novel-look-ts/pull/4)：改了从网盘下载时写文件的方式。先写进临时文件，再放到书的位置。确认要覆盖以后，写入前会再核对一次本地文件的大小和修改时间，正好在这一瞬间发生的改动还是有可能漏掉。
+- [celestine #25](https://github.com/cyanochroite/celestine/pull/25)：加了一条 Git 设置，取下来的 Python 文件都用 LF 换行。Windows 的批处理文件没有动。
+- [jparse #85](https://github.com/xexyl/jparse/pull/85)：改了释放内存的地方，也改了 `-e` 和 `-Q` 对标准输入的处理。
 
 <details>
 <summary><b>按条目列出的清单</b></summary>
@@ -585,6 +576,9 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 |  | 接受了无效的 UTF-8 字符 | [#81](https://github.com/xexyl/jparse/pull/81)（已合并） |
 |  | 接受了格式错误的代理对 | [#82](https://github.com/xexyl/jparse/pull/82)（已合并） |
 |  | 字符串长度多算了引号 | [#83](https://github.com/xexyl/jparse/pull/83) |
+|  | jstrencode 把表示标准输入的“-”也写进了结果 | [#84](https://github.com/xexyl/jparse/pull/84) |
+|  | jstrencode 的 `-e`、`-Q` 会弄丢引号，和 `-N` 一起用会崩溃 | [#85](https://github.com/xexyl/jparse/pull/85) |
+|  | 整数 -0 被当成负数 | [#86](https://github.com/xexyl/jparse/pull/86) |
 | [xseman/log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | 启动时检查失败会让整个程序退出 | [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29) |
 | [ytx222/novel-look-ts](https://github.com/ytx222/novel-look-ts) | 消息的类型推断不出来，写错了编译器不会提醒 | [#3](https://github.com/ytx222/novel-look-ts/pull/3)（已合并） |
 |  | 连载添了章节就丢进度，切换模式会往回跳，下载可能覆盖本地改动 | [#4](https://github.com/ytx222/novel-look-ts/pull/4) |

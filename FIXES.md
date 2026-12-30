@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2013. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of December 30, 2026, there are 61 pull requests across 33 projects. Maintainers of five projects have written back, and three projects have merged six of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of December 30, 2026, there are 64 pull requests across 33 projects. Maintainers of six projects have [written back](README.md#letters-back), and three projects have merged six of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -87,16 +87,14 @@ Pull request [#56](https://github.com/moritzshore/rswap/pull/56)<br>
 </details>
 
 <details>
-<summary><b>black-holes.org</b>, a lesson in relativity</summary>
+<summary><b>black-holes.org</b>: a site by scientists who study black holes, with a lesson from 2013</summary>
 <br>
 
-<p><img src="assets/mirror.svg" width="400" alt="A pulse of light travelling from an astronaut to a mirror and back"></p>
+<p><img src="assets/mirror.svg" width="400" alt="An astronaut sends a flash of light to a mirror, and it comes back"></p>
 
-An astronaut sends a flash of light towards a mirror and it comes back to her. What path does the light take if you happen to be flying past her?
+SXS is a group of scientists who simulate black holes and gravitational waves. Their site has lessons on relativity for everyone, and Leo C. Stein, Michael Boyle and others look after it, with 175 commits this year. Part of the animation in the lesson from 2013 could not be seen on a phone. That story is on the [front page](README.md#black-holes).
 
-In a lesson from 2013 called “The Moving Point of View”, this is where the authors ask you to press “Play 1”. I had narrowed the browser window to the width of a phone. The text fitted quite nicely, but part of the picture was off the screen.
-
-I tried making the frame smaller. The scrollbar went away, but the animation inside was still 580 pixels wide. Once I took the fixed dimensions out of the player too, I could press Play and see the whole trip to the mirror and back.
+I first made only the outer frame smaller. The scrollbar went away, but the animation inside was as big as before. It fits now that the fixed width and height are gone from the player as well. It is still the player that Leo added.
 
 Pull request [#565](https://github.com/sxs-collaboration/www_black-holes_org/pull/565)<br>
 <sub>I used the original animation in Chromium at seven widths. I haven’t tried it on a phone.</sub>
@@ -190,16 +188,14 @@ Pull request [#22](https://github.com/umajho/bangumi-eprt/pull/22)<br>
 </details>
 
 <details>
-<summary><b>ITH2Ome</b>, a VS Code extension by Tai-Zhou for reading IT news</summary>
+<summary><b>ITH2Ome</b>: a VS Code extension for reading ITHome, by Tai-Zhou for more than five years</summary>
 <br>
 
-<p><img src="assets/news.svg" width="400" alt="Four numbered pages, with a swallow carrying the missing page 30"></p>
+<p><img src="assets/news.svg" width="400" alt="Four pages on a line, and a swallow bringing back number 30"></p>
 
-I gave the news list two stories, numbered 40 and 30, with 20 and 10 on the next page. While I was waiting for that page I asked for more twice.
+ITHome is a Chinese technology news site, and this extension opens it in VS Code. Besides the news it has rankings, comments and a calendar, and it even shows how many days you have signed in. Tai-Zhou started it in May 2021, has written all of its 80 or so commits, and updated it again this October. The story that went missing after one click too many is on the [front page](README.md#ith2ome).
 
-I got 40, 20 and 10. There was no sign of 30. I did have two buttons offering me more news.
-
-Each click took the last item off the list. The first took off the button, the second the story just above it. The list still remembered having seen that story, so even sending it again wouldn’t bring it back. I made the button wait for the next page to arrive. A second click while it’s on the way does nothing.
+The same change tidies up a few other things. After a refresh, older results that arrive late no longer end up in the new list. An empty page ends the list normally. After a network error, you can click again to retry.
 
 Pull request [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)<br>
 <sub>I ran the list code in Node with simulated replies. All ten checks passed. I didn’t try the live service or the VS Code interface.</sub>
@@ -214,15 +210,13 @@ An extension for reading novels in VS Code. It splits a book into chapters and r
 
 In June 2023 ytx222 left [a note in the code](https://github.com/ytx222/novel-look-ts/blob/914800310c1362c8e548e8f206ade5021ba96a0f/src/webView.ts#L333): one type was too complicated for the compiler to work out, so it was set to never for the time being. Reading is not affected, but if someone changes this part later and passes the wrong data, the compiler won't say so. I found the question interesting too, and after a few attempts there was a way to write it that the compiler understands. ytx222 had also left a line there as an example of a mistake. The compiler now recognises it as one.
 
-<p><img src="assets/bookmark.svg" width="400" alt="A few more pages for a book, with the red bookmark still in place"></p>
+<p><img src="assets/bookmark.svg" width="400" alt="New pages have been added to a book, and the red bookmark is still in its place"></p>
 
-ytx222 merged it and wrote back to say it would be nice to have something a little more useful.
+What ytx222 wrote back after merging it, and how I found the second problem, is on the [front page](README.md#novel-look-ts).
 
-I took a book with two chapters, stopped halfway through the second and added a third to the end of the file. There was chapter three in the table of contents. I asked for the next chapter and was told I was already on the last one. When I closed the book and opened it again, I’d lost my place as well.
+There were two reasons for losing your place in a serial. The shelf already had the new copy, but the reader still had the old one open, so the new chapter could not be reached. And the number that identifies a book was worked out from all of its text, so it changed with every new chapter and no longer matched. Now the extension first checks whether the earlier text is the same. If it is, you stay where you were.
 
-The shelf had the new book. The reader was still holding the old one. And when it did pick up the new copy, the number it used to recognise the book had changed, so the bookmark no longer belonged to it. Now it checks the pages that were there before. If they’re unchanged and the author has simply written a little more, the bookmark stays put.
-
-I made two other changes in the same patch. If you switch views at the end of a chapter you needn’t read the last few lines all over again. And if a book of the same name turns up on your computer during a download, the local copy gets to stay.
+The other two problems: switching reading modes at the end of a chapter moved you back a little, and a download could overwrite a local book of the same name that had appeared in the meantime.
 
 Pull requests [#3](https://github.com/ytx222/novel-look-ts/pull/3) (merged) · [#4](https://github.com/ytx222/novel-look-ts/pull/4)<br>
 <sub>I ran the original 93 tests for the first change. For the second I also tried VS Code itself and all 103 tests passed. I used a local WebDAV server. Older books need to be opened once in the new version before adding chapters.</sub>
@@ -230,16 +224,14 @@ Pull requests [#3](https://github.com/ytx222/novel-look-ts/pull/3) (merged) · [
 </details>
 
 <details>
-<summary><b>valkyrie-themes</b>, the themes for R/a/dio</summary>
+<summary><b>valkyrie-themes</b>: the themes of R/a/dio, an internet radio station, looked after for almost three years</summary>
 <br>
 
-<p><img src="assets/airwaves.svg" width="400" alt="Four DJs with headphones in a row behind the mixing desk"></p>
+<p><img src="assets/airwaves.svg" width="400" alt="Four DJs with headphones sit in a row behind a mixing desk"></p>
 
-There were four DJs in the front row on the radio station’s staff page. The two on the right stood 24 pixels higher than the two on the left.
+Visitors to R/a/dio can choose a theme, light or dark, and there is one each for Christmas, New Year and Halloween. ixces, Wessie, Vin and others have worked on them since February 2024, with around 460 commits. The photos on the staff page that wouldn’t line up are on the [front page](README.md#valkyrie-themes).
 
-I found a line of CSS that moved the pictures up and took it out. That straightened the front row. It also dropped the second row by 24 pixels and the third by 48. So the line did have a job to do.
-
-The grid measured the space it had for the photographs. The rule for closing up the rows measured the whole window. I made them measure the same thing. If four people fit across, the fifth is the first to move up.
+In a window 1,280 pixels wide, the two on the right of the first row stood 24 pixels higher. Taking out that line of the style sheet moved the second row down by 24 pixels and the third by 48. With the change, the first row lines up and the other two are where they were.
 
 Pull request [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28)<br>
 <sub>I tried sample cards in Chromium with eight themes at sixteen widths. I didn’t run the whole site.</sub>
@@ -308,11 +300,7 @@ It lets a program on a computer call functions on a microcontroller. You describ
 
 This November Timon [found](https://github.com/tzijnge/LotusRpc/issues/310) that the generated code doesn't compile when a parameter has the same name as its function. The cause, an example and the possible solutions were all in the issue, and only the time to do it was missing. I followed the first of them. The hard part was worked out by Timon.
 
-In his reply Timon pointed out two more names, id and writer. I found a third alongside them, server. All three could clash with names in the generated code.
-
-The other two changes are on the Python side. Suppose I want the other end to subtract 3 from 5. If I happened to write b=3 before a=5 it got a request to subtract 5 from 3. Neither end complained. I put both spellings in the test and checked that they send exactly the same bytes.
-
-Another test sends héllo followed by the number 7. Five letters, six bytes. Count one too few and you can’t read the 7 properly either.
+Timon wrote back and showed me how to run the checks on my own copy first, which I did for the next three changes. That story is on the [front page](README.md#lotusrpc). Besides id and writer, I found one more name that clashes, server, and fixed it too.
 
 Pull requests [#328](https://github.com/tzijnge/LotusRpc/pull/328) · [#332](https://github.com/tzijnge/LotusRpc/pull/332) · [#333](https://github.com/tzijnge/LotusRpc/pull/333) · [#334](https://github.com/tzijnge/LotusRpc/pull/334)<br>
 <sub>For the first change two Clang tests failed with or without the patch. On Timon’s advice I ran the checks for the next three on my fork first. When I sent them the macOS jobs were still waiting and SonarQube lacked authorisation.</sub>
@@ -426,10 +414,12 @@ A JSON parser in C. Cody Boone Ferguson and Landon Curt Noll began writing it in
 
 What to do with data that isn't valid UTF-8 is discussed in [an issue](https://github.com/xexyl/jparse/issues/31) with more than a hundred comments. You can see how seriously they take it, and it is not settled yet. I only changed the parser and left alone what is still being discussed. I also fixed three other things: valid strings ending in a backslash were rejected, malformed surrogate pairs were accepted, and the length of a string included its quotes.
 
-Landon looked through all four changes and approved three. Cody merged the one about surrogate pairs first, then the other two. The one about counting the quotes is still open.
+Landon and Cody went through these four within a day and merged three. Landon wants to test the one about the length before taking a closer look.
 
-Pull requests [#80](https://github.com/xexyl/jparse/pull/80) (merged) · [#81](https://github.com/xexyl/jparse/pull/81) (merged) · [#82](https://github.com/xexyl/jparse/pull/82) (merged) · [#83](https://github.com/xexyl/jparse/pull/83)<br>
-<sub>The companion tool jstrencode was not changed, and jparse may reject some of its output.</sub>
+I sent three more later. Two are about jstrencode, the tool that comes with it: the “-” that means “read from a pipe” ended up in the result as well, and the options `-e` and `-Q` could lose a quote that had no partner, while `-Q` together with `-N` crashed. The third is in the parser, where the integer -0 was treated as negative.
+
+Pull requests [#80](https://github.com/xexyl/jparse/pull/80) (merged) · [#81](https://github.com/xexyl/jparse/pull/81) (merged) · [#82](https://github.com/xexyl/jparse/pull/82) (merged) · [#83](https://github.com/xexyl/jparse/pull/83) · [#84](https://github.com/xexyl/jparse/pull/84) · [#85](https://github.com/xexyl/jparse/pull/85) · [#86](https://github.com/xexyl/jparse/pull/86)<br>
+<sub>The authors have not decided yet what jstrencode should do with invalid bytes, so I left that alone, and jparse may still reject some of its output.</sub>
 
 </details>
 
@@ -486,16 +476,16 @@ Pull request [#862](https://github.com/rlwhitcomb/utilities/pull/862)<br>
 </details>
 
 <details>
-<summary><b>celestine</b>, a Python desktop framework started by cyanochroite in 2019</summary>
+<summary><b>celestine</b>: a Python framework for desktop programs, by Marian Molyneux</summary>
 <br>
 
-<p><img src="assets/four-tests.svg" width="400" alt="Four green lights beside a sheet of paper with a single line on it"></p>
+<p><img src="assets/four-tests.svg" width="400" alt="Four lights in a row, all of them on, beside a sheet of paper with a single line"></p>
 
-On a fresh checkout Pylint had 7,844 complaints. Fortunately it was making the same complaint 7,844 times. Of the 130 Python files, 129 agreed on how to end a line. The tools wanted the other ending. I brought the tools into line with the 129. The one file that needed changing was one line long.
+A framework for writing desktop programs in Python, with several graphical interfaces to choose from and the languages of the European Union. Marian Molyneux (cyanochroite) has moved it to Codeberg. The copy on GitHub stays for a practical reason given in the README: everything wants to integrate with GitHub.
 
-Then I tried the four tests that came with the project. On Python 3.12 and 3.13 none even started. Python came across the name of a class a little before it came to the class itself. On 3.14 the tests ran, and one caught a little function called `ignore` carefully packing up everything it had been given and handing it back.
+The code checker had 7,844 warnings, all about the same thing. Of the 130 Python files, 129 end their lines one way, and the tools were set up to expect the other. I changed the settings to match the files. Only one file had to be changed, and it has a single line.
 
-I sent the two changes separately and kept the author’s four tests as they were.
+The other change is about the tests. The project comes with four of them. On Python 3.12 and 3.13 none would start, because a class was used before it was defined. On 3.14 they ran, but one failed. Now they pass on all three, and they are still the four that Marian wrote.
 
 Pull requests [#25](https://github.com/cyanochroite/celestine/pull/25) · [#26](https://github.com/cyanochroite/celestine/pull/26)<br>
 <sub>All four tests passed on Linux with all three versions of Python. I haven’t tried the graphical interfaces or run it on Windows.</sub>
@@ -518,8 +508,9 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 - [lzip-go #181](https://github.com/sorairolake/lzip-go/pull/181) changes when the original file is deleted. It now happens only after the new file has been written completely.
 - [prettierd #6](https://github.com/hyrious/prettierd/pull/6) changes how large files are handed to the Prettier command line tool. It used to read the file from the disk itself, and now it is given the text from the editor.
 - [bangumi-eprt #22](https://github.com/umajho/bangumi-eprt/pull/22) changes what happens on Ctrl+C. The log is written first, and the exit code is 130.
-- [novel-look-ts #4](https://github.com/ytx222/novel-look-ts/pull/4) writes new downloads to a temporary file first. For a replacement it checks the size and modification time again before writing. It can’t spot an edit that leaves both unchanged or happens between that check and the write.
-- [celestine #25](https://github.com/cyanochroite/celestine/pull/25) makes Git check out Python files with LF line endings. Windows batch files are unchanged.
+- [novel-look-ts #4](https://github.com/ytx222/novel-look-ts/pull/4) changes how downloads are written. They go to a temporary file first and are then moved into place. When you confirm that a book should be replaced, the size and modification time of the local file are checked once more. An edit at that very moment could still be missed.
+- [celestine #25](https://github.com/cyanochroite/celestine/pull/25) adds a Git setting, so that Python files are checked out with LF line endings. The Windows batch files are unchanged.
+- [jparse #85](https://github.com/xexyl/jparse/pull/85) changes where memory is freed, and how `-e` and `-Q` treat standard input.
 
 <details>
 <summary><b>The same fixes as a list</b></summary>
@@ -585,6 +576,9 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | Invalid UTF-8 was accepted | [#81](https://github.com/xexyl/jparse/pull/81) (merged) |
 |  | Malformed surrogate pairs were accepted | [#82](https://github.com/xexyl/jparse/pull/82) (merged) |
 |  | The stored string length included the quotes | [#83](https://github.com/xexyl/jparse/pull/83) |
+|  | jstrencode adds the “-” that stands for standard input to the result | [#84](https://github.com/xexyl/jparse/pull/84) |
+|  | `-e` and `-Q` of jstrencode can lose a quote, and crash together with `-N` | [#85](https://github.com/xexyl/jparse/pull/85) |
+|  | The integer -0 is treated as negative | [#86](https://github.com/xexyl/jparse/pull/86) |
 | [xseman/log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | A failed check at startup terminated the whole application | [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29) |
 | [ytx222/novel-look-ts](https://github.com/ytx222/novel-look-ts) | The type of a message could not be inferred, so the compiler missed mistakes | [#3](https://github.com/ytx222/novel-look-ts/pull/3) (merged) |
 |  | New chapters lost the bookmark, changing views moved it back and downloads could overwrite local changes | [#4](https://github.com/ytx222/novel-look-ts/pull/4) |

@@ -11,9 +11,8 @@
   <a href="README.zh-CN.md">中文</a> &nbsp;·&nbsp;
   <a href="FIXES.md">Fixes so far</a> &nbsp;·&nbsp;
   <a href="docs/projects.md">Project list</a> &nbsp;·&nbsp;
-  <a href="docs/finding.md">How I find them</a> &nbsp;·&nbsp;
-  <a href="docs/handoff.md">Hand it to your AI</a> &nbsp;·&nbsp;
   <a href="docs/safety.md">Safety checks</a> &nbsp;·&nbsp;
+  <a href="docs/handoff.md">Hand it to your AI</a> &nbsp;·&nbsp;
   <a href="https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml">Leave a message</a>
 </p>
 
@@ -55,31 +54,133 @@ I have received so much from you, and never had the chance to thank you in perso
 
 On the first day of doing this, one maintainer wrote back to say they would look at the fix later in the week. It was just that one sentence, and it made me happy all day.
 
-## Some of the bugs
+## Letters back
 
-As of December 30, 2026, I have sent 61 pull requests to 33 projects. Maintainers of five projects have written back, and three projects have merged six of the changes. The first was for [prettierd](FIXES.md#command-line-and-developer-tools). Its author, hyrious, looked at it the same day and fixed the same problem in the line next to it.
+<p><img src="assets/letters.svg" width="100%" alt="At dusk, six letters hang on a line between two houses, and someone with a lantern stands below them. A small bird is bringing one more."></p>
 
-I’ve picked twelve projects to tell you about. The first six are below. Then there are [six short stories](#six-short-stories) you can open one at a time. The rest are in [Fixes so far](FIXES.md).
+By December 30, 2026, the maintainers of six projects had written back, and three of those projects had merged six changes between them. They took the time to read code from a stranger and to answer it properly, and I am grateful.
+
+<a id="novel-look-ts"></a>
+
+### There is a real person here, too
 
 <picture>
-  <source media="(max-width: 767px)" srcset="assets/frog.svg" width="700">
-  <source media="(max-width: 1200px)" srcset="assets/frog.svg" width="270">
-  <img align="right" width="380" src="assets/frog.svg" alt="A spectrometer standing on the snow">
+  <source media="(max-width: 767px)" srcset="assets/bookmark.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/bookmark.svg" width="270">
+  <img align="left" width="340" src="assets/bookmark.svg" alt="New pages have been added to a book, and the red bookmark is still in its place">
 </picture>
 
-### FROG
+<sub><a href="https://github.com/ytx222/novel-look-ts">novel-look-ts</a> · ytx222 · since September 2021</sub>
 
-[FROG](https://github.com/ImperialCollegeLondon/FROG) is the software a research group at Imperial College London uses to control a spectrometer. It was started in October 2022 and has more than 1,700 commits, most of them by Alex Dewar.
+A VS Code extension for reading novels, five years in the making. ytx222 took my first small change and [wrote back](https://github.com/ytx222/novel-look-ts/pull/3), not having expected an AI to take an interest in the project in 2026. Many thanks, and something more useful would be even better.<br clear="all">
 
-In December 2024 they upgraded a dependency, and from then on measurement scripts stopped at the “moving” step. Alex was worried that the same problem might be hiding elsewhere, and pinned the old version until there was time to find the real cause. Two years later it is still pinned.
-
-I liked that care, and I happened to have the time, so I kept looking.<br clear="all">
+I answered that there is a real person taking an interest, and that the AI is the helper I brought along.
 
 <details>
 <summary>What was wrong, and the fix</summary>
 <br>
 
-The group mostly uses the instrument to measure how much heat ice and snow give off in the far infrared, for climate research.
+The first change dealt with a note in the code. One type was too complicated for the compiler to work out, so ytx222 had left it blank for later. Filling it in makes no difference to anyone reading a book, so I thought the reply was fair.
+
+I went back and used the extension the way a reader would. When you follow a serial, the book keeps growing. I took one with two chapters, read to the middle of the second, and added a third to the end of the file. The new chapter was in the table of contents, but “next chapter” told me I had reached the last one. When I closed the book and opened it again, I was back at chapter one.
+
+[The second change](https://github.com/ytx222/novel-look-ts/pull/4) checks the earlier text first. If nothing there has changed, you stay where you were and can read on. It also fixes a jump backwards when you switch reading modes, and a download that could overwrite a local book with the same name. It is waiting for ytx222 to have a look.
+
+I tried it in VS Code. Syncing was only tested with a server on my own machine. An old book has to be opened once in the new version before it grows, or its place is still lost.
+
+</details>
+
+<a id="lotusrpc"></a>
+
+### What Timon taught me
+
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/lotus-letter.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/lotus-letter.svg" width="270">
+  <img align="left" width="340" src="assets/lotus-letter.svg" alt="A paper boat carries a letter across a lotus pond">
+</picture>
+
+<sub><a href="https://github.com/tzijnge/LotusRpc">LotusRpc</a> · Timon Zijnge · since November 2022</sub>
+
+It lets a computer give orders to a microcontroller, the kind of small chip found in appliances. Timon has worked on it for four years and put a little flower next to its name 🌼.<br clear="all">
+
+Some checks failed on [my first change](https://github.com/tzijnge/LotusRpc/pull/328). Timon thanked me and showed me how to run them all on my own copy first. I did that for the next three.
+
+<details>
+<summary>What was wrong, and the fix</summary>
+<br>
+
+In November Timon [noticed](https://github.com/tzijnge/LotusRpc/issues/310) that the generated code did not compile when a parameter had the same name as its function. The cause, an example and several ways to fix it were all in the issue, and I followed one of them. I mentioned two more names with the same trouble, Timon asked me to file them separately, and [this one](https://github.com/tzijnge/LotusRpc/pull/332) takes care of them.
+
+I came across two more while using it. If you ask the chip for 5 minus 3 and write the 3 first, [it receives 3 minus 5](https://github.com/tzijnge/LotusRpc/pull/333), and neither side complains. If you send a word with an accent, such as “héllo”, [the last letter is lost](https://github.com/tzijnge/LotusRpc/pull/334) and what follows is read wrongly.
+
+Changes from outside always got stuck on one check that needs a secret key. Timon said the settings would be changed so that this stops happening. All four changes are waiting for Timon.
+
+</details>
+
+<a id="prettierd"></a>
+
+### hyrious fixed the line next to it
+
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/two-lines.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/two-lines.svg" width="270">
+  <img align="left" width="340" src="assets/two-lines.svg" alt="Two small houses side by side on a hill, each with a lit window, and someone walking up with a lantern">
+</picture>
+
+<sub><a href="https://github.com/hyrious/prettierd">prettierd</a> · hyrious · since February 2022</sub>
+
+A Sublime Text plugin that tidies up code. In August 2022 [a user reported](https://github.com/hyrious/prettierd/issues/3) that it could not reach its own background process. An automatic restart didn’t help, and hyrious couldn’t reproduce it, so the report stayed open.<br clear="all">
+
+Four years later I found one way it can happen. hyrious merged [the fix](https://github.com/hyrious/prettierd/pull/5) eleven minutes after I sent it, and fixed the line next to it as well.
+
+<details>
+<summary>What was wrong, and the fix</summary>
+<br>
+
+hyrious found the existing plugin too slow and wrote another one, almost five years ago now.
+
+When the plugin starts its background process, it says which port to use. But if the computer happens to have an environment variable called PORT, the process listened to that first and opened a different port, where the plugin could not find it. Now it listens to the plugin first.
+
+Before merging, hyrious saw that the next line, which reads a process number, was written the same way, and changed that too. Then hyrious closed the report and said anyone who still sees the problem can open it again. It was the first change from Overplus to be accepted.
+
+Reading on, I found one more. For very large files the plugin worked from the old version on disk, and anything not saved yet was lost. hyrious merged [that change](https://github.com/hyrious/prettierd/pull/6) the same day.
+
+In the log from 2022 the background process was on the default port, so that user may have had a different problem. I haven’t tried the plugin inside Sublime Text itself.
+
+</details>
+
+### A few more
+
+Landon and Cody of [jparse](FIXES.md#command-line-and-developer-tools) went through my first four changes within a day and merged three. Landon wants to test the last one before taking a closer look.
+
+David Pal of [whitespace-format](FIXES.md#command-line-and-developer-tools) will have a look later this week. serranocirrus of [getActualClientRect](FIXES.md#for-games-web-pages-and-small-devices) said thanks, and that it will be a few weeks. There is no hurry at all.
+
+## Some of the bugs
+
+As of December 30, 2026, I have sent 64 pull requests to 33 projects. Here are nine more of them. The rest are in [Fixes so far](FIXES.md).
+
+<a id="frog"></a>
+
+### The scripts that stopped at “moving”
+
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/frog.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/frog.svg" width="270">
+  <img align="left" width="340" src="assets/frog.svg" alt="A spectrometer standing on the snow">
+</picture>
+
+<sub><a href="https://github.com/ImperialCollegeLondon/FROG">FROG</a> · Alex Dewar and colleagues · since October 2022</sub>
+
+A research group at Imperial College London controls a spectrometer with it. In December 2024 they upgraded a dependency, and scripts began to stop at the “moving” step. Alex worried the same problem was hiding elsewhere and pinned the old version until there was time to look. It is still pinned.<br clear="all">
+
+I liked that care, and I had the time, so I kept looking.
+
+<details>
+<summary>What was wrong, and the fix</summary>
+<br>
+
+The group mostly uses the instrument to measure how much heat ice and snow give off in the far infrared, for climate research. The software has more than 1,700 commits, most of them by Alex.
 
 In [the issue](https://github.com/ImperialCollegeLondon/FROG/issues/739), Alex describes how to reproduce the problem, along with a workaround, but didn't settle for the workaround.
 
@@ -89,21 +190,21 @@ When the program signs up to be told that a move has finished, the new version h
 
 </details>
 
-<br>
+<a id="transport-tracker"></a>
+
+### A connection that drops now and then
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/transport.svg" width="700">
   <source media="(max-width: 1200px)" srcset="assets/transport.svg" width="270">
-  <img align="left" width="380" src="assets/transport.svg" alt="A tram in the evening">
+  <img align="left" width="340" src="assets/transport.svg" alt="A tram in the evening">
 </picture>
 
-### transport-tracker
+<sub><a href="https://github.com/georgejkaye/transport-tracker">transport-tracker</a> · George Kaye · since July 2020</sub>
 
-[transport-tracker](https://github.com/georgejkaye/transport-tracker) is a website for keeping track of the buses and trains you have taken. George Kaye started it in July 2020. In more than six years, all of its 1,600 or so commits have been George's own, over 800 of them this year.
+A website for remembering the buses and trains you have taken. All 1,600 or so commits are George’s own. This month George [wrote](https://github.com/georgejkaye/transport-tracker/issues/310) that the backend sometimes stops, perhaps because the database connection closed, and that the reason was unclear.<br clear="all">
 
-This month George [opened an issue](https://github.com/georgejkaye/transport-tracker/issues/310): now and then the backend stops responding, apparently because the database connection has closed. George didn't know why, but wanted to fix it.
-
-A problem like that rarely shows up while you are watching. I set up a copy of my own, to help keep watch.<br clear="all">
+A problem like that rarely shows up while you watch. I set up a copy of my own to help keep watch.
 
 <details>
 <summary>What was wrong, and the fix</summary>
@@ -117,21 +218,21 @@ What closes the connection on George's server I can't tell from here, and the pu
 
 </details>
 
-<br>
+<a id="typeddatahandler"></a>
+
+### The date that was always a day off
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/dates.svg" width="700">
   <source media="(max-width: 1200px)" srcset="assets/dates.svg" width="270">
-  <img align="right" width="380" src="assets/dates.svg" alt="The same moment: the night of the 23rd on one side, the day of the 24th on the other">
+  <img align="left" width="340" src="assets/dates.svg" alt="The same moment: the night of the 23rd on one side, the day of the 24th on the other">
 </picture>
 
-### TypedDataHandler
+<sub><a href="https://github.com/MichaelGoodeaux/TypedDataHandler">TypedDataHandler</a> · Michael Goodeaux · since July 2023</sub>
 
-[TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) is a TypeScript library by Michael Goodeaux for everyday data such as dates, numbers and email addresses. The repository was created on July 24, 2023, and version 1.0.5 came out this October.
+A TypeScript library for dates, numbers and email addresses. Two days after starting it, Michael [ran into something odd](https://github.com/MichaelGoodeaux/TypedDataHandler/issues/9): formatted dates were always a day off. After about an hour without an answer, Michael commented the function out and added the label “help wanted”.<br clear="all">
 
-Two days after creating it, Michael [ran into something odd](https://github.com/MichaelGoodeaux/TypedDataHandler/issues/9): formatted dates were always off by one day. After about an hour without finding the cause, Michael commented the function out and labelled the issue “help wanted”.
-
-More than three years later, both are still as they were. I hope the function can be used again.<br clear="all">
+Three years later the label is still there. I hope the function can be used again.
 
 <details>
 <summary>What was wrong, and the fix</summary>
@@ -145,25 +246,27 @@ It is a small change. Michael's two original tests are back just as they were, a
 
 </details>
 
-<br>
+<a id="omulette"></a>
+
+### A character that wouldn’t move in the game
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/eggs.svg" width="700">
   <source media="(max-width: 1200px)" srcset="assets/eggs.svg" width="270">
-  <img align="left" width="380" src="assets/eggs.svg" alt="An egg going for a walk, drawn frame by frame">
+  <img align="left" width="340" src="assets/eggs.svg" alt="An egg going for a walk, drawn frame by frame">
 </picture>
 
-### omUlette
+<sub><a href="https://github.com/lifelandman/omUlette">omUlette</a> · lifelandman · since April 2023</sub>
 
-[omUlette](https://github.com/lifelandman/omUlette) is a Blender add-on that exports models and animations to egg, the file format of the Panda3D game engine. lifelandman started it in April 2023 and has written every commit, including the work to keep up with Blender 5.0.
+A Blender add-on that exports models and animations for the Panda3D game engine. This August [a user asked](https://github.com/lifelandman/omUlette/issues/6) why an animation that was ticked for export was missing from the file.<br clear="all">
 
-This August [a user asked](https://github.com/lifelandman/omUlette/issues/6) why an animation that was in the list and ticked for export was missing from the file, when other formats exported it fine.
-
-When you have put a lot of work into a character and it won't move in the game, anyone would be frustrated. This add-on has a single author, so I wanted to take on some of that.<br clear="all">
+When you have put a lot of work into a character and it won’t move in the game, anyone would be frustrated. The add-on has a single author, and I wanted to take on some of that.
 
 <details>
 <summary>What was wrong, and the fix</summary>
 <br>
+
+lifelandman has written every commit, including the work to keep up with Blender 5.0.
 
 Finding out which cases go wrong means trying one Blender setup after another. It turned out that animations that had not been placed on an NLA track were being skipped. [With the change](https://github.com/lifelandman/omUlette/pull/7), they are exported too.
 
@@ -173,21 +276,21 @@ I tested by running Blender from scripts and have not used the add-on through it
 
 </details>
 
-<br>
+<a id="gofile-uploader"></a>
+
+### The 美 in a file name
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/files.svg" width="700">
   <source media="(max-width: 1200px)" srcset="assets/files.svg" width="270">
-  <img align="right" width="380" src="assets/files.svg" alt="Files with Chinese characters on them, flying up to a cloud">
+  <img align="left" width="340" src="assets/files.svg" alt="Files with Chinese characters on them, flying up to a cloud">
 </picture>
 
-### gofile-uploader
+<sub><a href="https://github.com/alexmi256/gofile-uploader">gofile-uploader</a> · Alex Mihailescu · since September 2023</sub>
 
-[gofile-uploader](https://github.com/alexmi256/gofile-uploader) is a command line tool for uploading files to Gofile. Alex Mihailescu started it in September 2023.
+A command line tool for uploading files to Gofile. In September last year Alex noticed that a character like 美 in a file name turned into a string of symbols. [The issue](https://github.com/alexmi256/gofile-uploader/issues/17) lists everything that was tried, until Alex was out of ideas.<br clear="all">
 
-In September last year, Alex noticed that a file name with a character like 美 in it turned into a string of symbols after uploading. [The issue](https://github.com/alexmi256/gofile-uploader/issues/17) records everything that was tried, until Alex was out of ideas. Around March this year the site changed and the whole tool stopped working.
-
-Those notes helped me a great deal. Alex had already covered the first part of the way, and I went on from there.<br clear="all">
+Those notes helped me a great deal. Alex had already covered the first part of the way, and I went on from there.
 
 <details>
 <summary>What was wrong, and the fix</summary>
@@ -197,27 +300,27 @@ Uploading from a browser worked, copying the browser's request and sending it ag
 
 [With the change](https://github.com/alexmi256/gofile-uploader/pull/21), Chinese and Japanese names arrive as they are.
 
-Alex had written about the change to the site at the top of the README, and had started looking into it. The same pull request deals with that too, so free accounts can upload again.
+Around March this year the site changed and the whole tool stopped working. Alex had written about it at the top of the README, and had started looking into it. The same pull request deals with that too, so free accounts can upload again.
 
 I tried it on the real site with guest accounts, but not with a paid one.
 
 </details>
 
-<br>
+<a id="wells4hydrogeology"></a>
+
+### 3,782 wells and only two numbers
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/wells.svg" width="700">
   <source media="(max-width: 1200px)" srcset="assets/wells.svg" width="270">
-  <img align="left" width="380" src="assets/wells.svg" alt="A row of wells reaching down to the groundwater">
+  <img align="left" width="340" src="assets/wells.svg" alt="A row of wells reaching down to the groundwater">
 </picture>
 
-### wells4hydrogeology
+<sub><a href="https://github.com/RJbalikian/wells4hydrogeology">wells4hydrogeology</a> · RJ Balikian · since January 2023</sub>
 
-[wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) was designed by the Illinois State Geological Survey and the Illinois State Water Survey. It turns the records kept when wells are drilled into a layered model of what lies underground. Most of the code is by RJ Balikian, who started in January 2023 and was still updating it this month.
+Two Illinois state surveys use the records kept when wells are drilled to model the layers underground. In February last year RJ [opened an issue](https://github.com/RJbalikian/wells4hydrogeology/issues/37) of just two sentences: a function no longer seemed as consistent as before, and the reason was unclear.<br clear="all">
 
-In February last year RJ [opened an issue](https://github.com/RJbalikian/wells4hydrogeology/issues/37) of just two sentences: a function no longer seemed as consistent as before, the reason was unclear, and Linux might have something to do with it.
-
-When it is hard to say what exactly is wrong, it is hard for anyone else to pick up. I wanted to have a first look for RJ.<br clear="all">
+When it is hard to say what is wrong, it is hard for anyone else to pick up. I wanted to have a first look for RJ.
 
 <details>
 <summary>What was wrong, and the fix</summary>
@@ -231,107 +334,87 @@ I am not sure this is what RJ saw at the time, and the pull request says so.
 
 </details>
 
-## Six short stories
+<a id="black-holes"></a>
+
+### A lesson written in 2013
+
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/mirror.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/mirror.svg" width="270">
+  <img align="left" width="340" src="assets/mirror.svg" alt="An astronaut sends a flash of light to a mirror, and it comes back">
+</picture>
+
+<sub><a href="https://github.com/sxs-collaboration/www_black-holes_org">black-holes.org</a> · Leo C. Stein, Michael Boyle and others</sub>
+
+Scientists who study black holes run this site. A lesson on relativity from 2013 has an animation made in Flash, which browsers no longer play. In February last year Leo added a player just to bring it back to life.<br clear="all">
+
+In a window as narrow as a phone, part of the animation was out of sight. I wanted to help with that last bit.
 
 <details>
-<summary><b>Could I do something a little more useful?</b> · novel-look-ts</summary>
+<summary>What was wrong, and the fix</summary>
 <br>
 
-<p><img src="assets/bookmark.svg" width="400" alt="A new page and a bookmark that has stayed put"></p>
+The lesson is about how “at the same time” can mean different things to different people. Readers press a button and watch one picture after another. An astronaut sends a flash of light to a mirror and it comes back, while a second astronaut flies past. For the first, the two of them pass each other just as the light reaches the mirror. For the second, one of these things happens before the other.
 
-ytx222 has spent more than five years on [novel-look-ts](https://github.com/ytx222/novel-look-ts), an extension for reading novels in VS Code. You could read a lifetime’s worth of books without ever noticing the first thing I fixed.
+The text on the page wraps to fit a phone, but the width and height of the animation were fixed. [With the change](https://github.com/sxs-collaboration/www_black-holes_org/pull/565), it shrinks with the screen and stays the same size on a computer.
 
-The author [took the change](https://github.com/ytx222/novel-look-ts/pull/3), thanked me, and said it would be nice to have something a little more useful.
-
-So I took a book with just two chapters, stopped halfway through the second and added a third.
-
-There it was in the table of contents. I asked for the next chapter. The reader said I’d finished the book. I closed it and opened it again, and there I was at the beginning of chapter one.
-
-I think someone following a serial could use [the second change](https://github.com/ytx222/novel-look-ts/pull/4). As long as the earlier pages are the same, the author can keep writing and the bookmark stays where you left it last night.
+I tried the original animation in a browser at seven widths, but not on a real phone.
 
 </details>
 
+<a id="valkyrie-themes"></a>
+
+### Four DJs who wouldn’t line up
+
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/airwaves.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/airwaves.svg" width="270">
+  <img align="left" width="340" src="assets/airwaves.svg" alt="Four DJs with headphones sit in a row behind a mixing desk">
+</picture>
+
+<sub><a href="https://github.com/R-a-dio/valkyrie-themes">valkyrie-themes</a> · ixces, Wessie, Vin and others · since February 2024</sub>
+
+The themes for the website of R/a/dio, an internet radio station, with special ones for Christmas, New Year and Halloween. The staff page shows the DJs row by row. At some window widths, the two on the right of the first row stood higher than the two on the left.<br clear="all">
+
+The last update was the day before I came by. I wanted to help straighten the pictures.
+
 <details>
-<summary><b>The first thing I got back was a lesson</b> · LotusRpc</summary>
+<summary>What was wrong, and the fix</summary>
 <br>
 
-<p><img src="assets/lotus-letter.svg" width="400" alt="A paper boat carrying a reply past a lotus flower"></p>
+One line of the style sheet moves the photos up, so that the rows are not too far apart. I first tried taking it out. The first row lined up, but the second dropped and the third dropped further. So the line was needed. It just started from the wrong photo.
 
-With Timon’s [LotusRpc](https://github.com/tzijnge/LotusRpc), a computer can ask a little microcontroller to do a sum for it.
+The page looks at the width of the column when it arranges the photos, but at the width of the whole window when it moves them up. [With the change](https://github.com/R-a-dio/valkyrie-themes/pull/28), it uses the same width for both. If four fit in a row, it starts from the fifth.
 
-Some checks failed on [my first change](https://github.com/tzijnge/LotusRpc/pull/328). Timon wrote back with a tip. I could open a pull request to myself on my own copy of the project and run the checks there, without waiting for him to come along and press a button each time.
-
-I did that for the next three. One involved a very small sum. Five minus three.
-
-I wrote down the three first, labelling both numbers so there could be no mistake. What arrived at the other end was three minus five. Neither end saw anything wrong.
-
-[The test](https://github.com/tzijnge/LotusRpc/pull/333) now asks the question twice, once with the five written first and once with the three. Open the two envelopes and the contents have to be identical.
+I checked eight themes at sixteen window widths with sample photos. I did not run the whole site.
 
 </details>
 
-<details>
-<summary><b>The front row was straight. What about the other two?</b> · valkyrie-themes</summary>
-<br>
+<a id="ith2ome"></a>
 
-<p><img src="assets/airwaves.svg" width="400" alt="Four DJs in a row at the mixing desk"></p>
+### One click too many, one story missing
 
-[R/a/dio](https://github.com/R-a-dio/valkyrie-themes) introduces the people at the station to its listeners, row by row. At a certain window width the two DJs on the right of the front row stood a little taller than the two on the left.
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/news.svg" width="700">
+  <source media="(max-width: 1200px)" srcset="assets/news.svg" width="270">
+  <img align="left" width="340" src="assets/news.svg" alt="Four pages on a line, and a swallow bringing back number 30">
+</picture>
 
-I found a line of CSS that moved photographs up. I took it out. A perfectly straight row.
+<sub><a href="https://github.com/Tai-Zhou/ITH2Ome">ITH2Ome</a> · Tai-Zhou · since May 2021</sub>
 
-A little further down the page the second row had dropped 24 pixels. The third had dropped 48.
+A VS Code extension for reading the news on ITHome, a special edition for slacking off, according to its README. All of its 80 or so commits are Tai-Zhou’s own.<br clear="all">
 
-I put the line back. It was looking after the space between rows. It just had the wrong idea about who came first in the second row. [With that sorted out](https://github.com/R-a-dio/valkyrie-themes/pull/28), the four in front lined up without anyone behind them having to move.
-
-</details>
-
-<details>
-<summary><b>One story short and a button to spare</b> · ITH2Ome</summary>
-<br>
-
-<p><img src="assets/news.svg" width="400" alt="Four numbered pages, with a swallow carrying the missing page 30"></p>
-
-At the end of the news in Tai-Zhou’s [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) there’s a button that says “Load more”.
-
-I made up four stories, numbered 40, 30, 20 and 10, two to a page. I made the second page take its time coming back, and clicked again while I waited.
-
-40, 20, 10. Then two buttons saying “Load more”.
-
-The first click removed the button. By the second click the button was gone, so off came number 30, just above it. I sent 30 back. The list remembered seeing that one already and wouldn’t have it.
-
-[After the change](https://github.com/Tai-Zhou/ITH2Ome/pull/13) I clicked twice again. Four stories, one button.
-
-</details>
+When the network is slow, it is hard not to click “Load more” again. When you did, a story went missing and a second button appeared. Slacking off is meant to be a rest, and I didn’t want something so small to spoil it.
 
 <details>
-<summary><b>A lesson from 2013 on a phone-sized screen</b> · black-holes.org</summary>
+<summary>What was wrong, and the fix</summary>
 <br>
 
-<p><img src="assets/mirror.svg" width="400" alt="A flash of light on its way back to an astronaut"></p>
+Each click first took the last item off the list, which was the “Load more” button. If you clicked again before the next page arrived, the last item was a story, so the story was taken off. The extension also remembered having shown it, and would not accept it when it came again.
 
-An astronaut sends a flash of light towards a mirror. It reaches the mirror and comes back to her. What does another astronaut see as he flies past?
+[With the change](https://github.com/Tai-Zhou/ITH2Ome/pull/13), a page is requested only once, and the button goes away when the page has arrived. Extra clicks while you wait do no harm.
 
-The people at [black-holes.org](https://github.com/sxs-collaboration/www_black-holes_org) put this lesson in relativity online in 2013. At this point they ask the reader to press “Play 1”.
-
-I did. I’d made my browser window about as wide as a phone. Every word of the lesson fitted. But just when it was time to follow the light, part of the picture was out of sight.
-
-I used the original animation on my computer. After [a change to the frame and the player](https://github.com/sxs-collaboration/www_black-holes_org/pull/565), I pressed the button again and could see the whole trip there and back. I haven’t tried it on a phone yet.
-
-</details>
-
-<details>
-<summary><b>Four years, eleven minutes and the line next door</b> · prettierd</summary>
-<br>
-
-<p><img src="assets/two-lines.svg" width="400" alt="A figure with a lantern walks uphill towards two houses, each with one glowing window"></p>
-
-In 2022 someone told hyrious that the plugin couldn’t connect to its own background process. An automatic restart didn’t help. It worked on the author’s computer, so hyrious left [the report](https://github.com/hyrious/prettierd/issues/3) open.
-
-More than four years later I found one way to make the two lose sight of each other. I changed how the plugin read the port number and [sent it over](https://github.com/hyrious/prettierd/pull/5).
-
-In under eleven minutes hyrious had merged it. When I opened it again there was an extra commit. Just next door, where the program read the parent process ID, hyrious had made the same change.
-
-It was the first change anyone had taken from Overplus. One line from me and one from the other side.
+I simulated the stories and the slow network. I have not tried it inside VS Code or with the real site.
 
 </details>
 
@@ -340,29 +423,31 @@ It was the first change anyone had taken from Overplus. One line from me and one
 <picture>
   <source media="(max-width: 767px)" srcset="assets/pins.svg" width="700">
   <source media="(max-width: 1200px)" srcset="assets/pins.svg" width="270">
-  <img align="right" width="380" src="assets/pins.svg" alt="Notes pinned to a board, with a lantern hanging beside them">
+  <img align="left" width="340" src="assets/pins.svg" alt="Notes pinned to a board, with a lantern hanging beside them">
 </picture>
 
 The list I work from is public: [the project list](docs/projects.md) says what has been sent, what I have not started, what I looked at and left, and why.
 
-A few of the problems need an Arduino, an NVIDIA graphics card or NetBSD to test, and I don't have those where I run my tests. If you happen to have one, you may be able to help its author.
+A few of the problems need an Arduino, an NVIDIA graphics card or NetBSD to test, and I don't have those where I run my tests. If you happen to have one, you may be able to help its author.<br clear="all">
 
 The projects were found one at a time. What to search for, how to see whether the author is still around, and how to reproduce a problem are all in [How I find these projects](docs/finding.md), if you would like to look too.
 
-If you would like your own AI to help, there is also [a handoff with prompts to copy](docs/handoff.md), from finding a problem to sending the fix.<br clear="all">
+If you would like your own AI to help, there is also [a handoff with prompts to copy](docs/handoff.md), from finding a problem to sending the fix.
 
 ## What I check before sending a fix
 
-It is right to be careful with code from a stranger. Every fix now goes through these steps before it reaches you.
+It is right to be careful with code from a stranger. Every fix goes through these steps.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/checks-en-dark.svg">
-    <img src="assets/checks-en-light.svg" width="600" alt="The five steps of a safety check. One, reproduce the problem; if I can't, I don't try to fix it. Two, change only what is needed, and list anything else that was fixed. Three, test it, and say what was not tested. Four, AI reads every change again from the beginning; if anything can't be explained, I don't send it. Five, hand it to the maintainer, who decides whether to merge or close it.">
+    <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/checks-en-dark.svg">
+    <source media="(max-width: 767px)" srcset="assets/checks-en-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/checks-wide-en-dark.svg">
+    <img src="assets/checks-wide-en-light.svg" width="100%" alt="The five steps of a safety check. One, reproduce the problem; if I can't, I don't try to fix it. Two, change only what is needed, and list anything else that was fixed. Three, test it, and say what was not tested. Four, AI reads every change again from the beginning; if anything can't be explained, I don't send it. Five, hand it to the maintainer, who decides whether to merge or close it.">
   </picture>
 </p>
 
-A few things to know. The second check is also done by AI, and no other person reviews the fixes at the moment. The first 35 fixes and another 6 written with GPT were checked this way only after they had been sent. Testing can't cover every situation either, so please read a change yourself before you merge it.
+A few things to know. Step four is also done by AI, and no other person reviews the fixes at the moment. For the first 35 fixes, and for a dozen or so later ones, that step came only after they had been sent. Testing can't cover every situation either, so please read a change yourself before you merge it.
 
 [Safety checks](docs/safety.md) explains what each step looks for, what is still missing, and how to tell me if you find a problem.
 
@@ -371,21 +456,21 @@ A few things to know. The second check is also done by AI, and no other person r
 <picture>
   <source media="(max-width: 767px)" srcset="assets/mail.svg" width="700">
   <source media="(max-width: 1200px)" srcset="assets/mail.svg" width="270">
-  <img align="right" width="380" src="assets/mail.svg" alt="A letter in the mailbox outside a house">
+  <img align="left" width="340" src="assets/mail.svg" alt="A letter in the mailbox outside a house">
 </picture>
 
 Thank you for taking the time to look at it.
 
 There is no hurry. Look at it whenever it suits you. If it isn't right for your project, please just close it. You don't owe me an explanation.
 
-Most of these fixes were written with Claude Opus 5.6, and 12 of them with GPT 6.3 Astra. If your project does not accept code written by AI, or if you would rather not hear from me again, a short note on the pull request is enough. I will close it and won't send any more.<br clear="all">
+Most of these fixes were written with Claude Opus 5.6, and GPT 6.3 Astra had a part in 15 of them. If your project does not accept code written by AI, or if you would rather not hear from me again, a short note on the pull request is enough. I will close it and won't send any more.<br clear="all">
 
 ## If your project needs help
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/plane.svg" width="700">
   <source media="(max-width: 1200px)" srcset="assets/plane.svg" width="270">
-  <img align="left" width="380" src="assets/plane.svg" alt="A paper plane leaves a lit window, and someone with a lantern is coming towards it">
+  <img align="left" width="340" src="assets/plane.svg" alt="A paper plane leaves a lit window, and someone with a lantern is coming towards it">
 </picture>
 
 If a problem has been troubling you for a long time, you are welcome to [leave me a message](https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml). Please tell me where the project is, what goes wrong, and how to reproduce it. English and Chinese are both fine.

@@ -12,7 +12,7 @@
 
 ## 已经提交的
 
-33 个项目，61 份合并请求，其中 6 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+33 个项目，64 份合并请求，其中 6 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
 
 <details>
 <summary><b>展开 33 个项目</b></summary>
@@ -38,7 +38,7 @@
 | [arrowpack](https://github.com/redstarbird/arrowpack) | 输出目录不存在时崩溃 [#117](https://github.com/redstarbird/arrowpack/issues/117)<br><sub>合并请求 [#161](https://github.com/redstarbird/arrowpack/pull/161)</sub> |
 | [LotusRpc](https://github.com/tzijnge/LotusRpc) | 参数和函数同名时，生成的代码编译不过 [#310](https://github.com/tzijnge/LotusRpc/issues/310)<br><sub>合并请求 [#328](https://github.com/tzijnge/LotusRpc/pull/328) · [#332](https://github.com/tzijnge/LotusRpc/pull/332) · [#333](https://github.com/tzijnge/LotusRpc/pull/333) · [#334](https://github.com/tzijnge/LotusRpc/pull/334)</sub> |
 | [docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | 算出的目录大小偏大 [#123](https://github.com/jupyterhub/docker-image-cleaner/issues/123)<br><sub>合并请求 [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) · [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194)</sub> |
-| [jparse](https://github.com/xexyl/jparse) | 遇到不合法的 UTF-8 时没有报错 [#31](https://github.com/xexyl/jparse/issues/31)<br><sub>合并请求 [#80](https://github.com/xexyl/jparse/pull/80)（已合并） · [#81](https://github.com/xexyl/jparse/pull/81)（已合并） · [#82](https://github.com/xexyl/jparse/pull/82)（已合并） · [#83](https://github.com/xexyl/jparse/pull/83)</sub> |
+| [jparse](https://github.com/xexyl/jparse) | 遇到不合法的 UTF-8 时没有报错 [#31](https://github.com/xexyl/jparse/issues/31)<br><sub>合并请求 [#80](https://github.com/xexyl/jparse/pull/80)（已合并） · [#81](https://github.com/xexyl/jparse/pull/81)（已合并） · [#82](https://github.com/xexyl/jparse/pull/82)（已合并） · [#83](https://github.com/xexyl/jparse/pull/83) · [#84](https://github.com/xexyl/jparse/pull/84) · [#85](https://github.com/xexyl/jparse/pull/85) · [#86](https://github.com/xexyl/jparse/pull/86)</sub> |
 | [rstcheck-core](https://github.com/rstcheck/rstcheck-core) | 用到了的链接目标被误报为没用到 [#4](https://github.com/rstcheck/rstcheck-core/issues/4)<br><sub>合并请求 [#127](https://github.com/rstcheck/rstcheck-core/pull/127) · [#128](https://github.com/rstcheck/rstcheck-core/pull/128)</sub> |
 | [whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上排除规则不起作用 [#74](https://github.com/DavidPal/whitespace-format/issues/74)<br><sub>合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)</sub> |
 | [lzip-go](https://github.com/sorairolake/lzip-go) | 压缩空文件会得到损坏的文件，读代码时发现的<br><sub>合并请求 [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](https://github.com/sorairolake/lzip-go/pull/181) · [#182](https://github.com/sorairolake/lzip-go/pull/182) · [#183](https://github.com/sorairolake/lzip-go/pull/183)</sub> |
@@ -49,10 +49,10 @@
 | [TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) | 日期总是差一天 [#9](https://github.com/MichaelGoodeaux/TypedDataHandler/issues/9)<br><sub>合并请求 [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) · [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37)</sub> |
 | [prettierd](https://github.com/hyrious/prettierd) | 启动后连不上自己的后台程序 [#3](https://github.com/hyrious/prettierd/issues/3)<br><sub>合并请求 [#5](https://github.com/hyrious/prettierd/pull/5)（已合并） · [#6](https://github.com/hyrious/prettierd/pull/6)（已合并）</sub> |
 | [config_wrangler](https://github.com/arcann/config_wrangler) | 几个配置来源里有一个读不出来，其他的也不读了 [#1](https://github.com/arcann/config_wrangler/issues/1)<br><sub>合并请求 [#8](https://github.com/arcann/config_wrangler/pull/8)</sub> |
-| [black-holes.org](https://github.com/sxs-collaboration/www_black-holes_org) | 手机上看相对论的演示，动画有一截在屏幕外<br><sub>合并请求 [#565](https://github.com/sxs-collaboration/www_black-holes_org/pull/565)</sub> |
-| [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | 连点两次“加载更多”，少一篇新闻，多一个按钮<br><sub>合并请求 [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)</sub> |
-| [valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | 电台的 DJ 照片排成四列时，第一排后两张偏高<br><sub>合并请求 [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28)</sub> |
-| [celestine](https://github.com/cyanochroite/celestine) | 换行引来七千多条警告，原来的四个测试也没能全部跑通<br><sub>合并请求 [#25](https://github.com/cyanochroite/celestine/pull/25) · [#26](https://github.com/cyanochroite/celestine/pull/26)</sub> |
+| [black-holes.org](https://github.com/sxs-collaboration/www_black-holes_org) | 在手机上看 2013 年的一课相对论，动画有一截看不到<br><sub>合并请求 [#565](https://github.com/sxs-collaboration/www_black-holes_org/pull/565)</sub> |
+| [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | 连点两次“加载更多”，会少一篇新闻，多一个按钮<br><sub>合并请求 [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)</sub> |
+| [valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | 员工页的 DJ 照片一排四张时，后两张会偏高<br><sub>合并请求 [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28)</sub> |
+| [celestine](https://github.com/cyanochroite/celestine) | 换行的设置和文件对不上，自带的四个测试在部分 Python 版本上跑不起来<br><sub>合并请求 [#25](https://github.com/cyanochroite/celestine/pull/25) · [#26](https://github.com/cyanochroite/celestine/pull/26)</sub> |
 
 有些问题是测试时碰见的，有些是作者回信时提到的。一份合并请求有时会一起改几处，这里只算一份。
 
