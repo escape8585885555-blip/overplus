@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="190" viewBox="0 0 400 190" role="img" aria-label="四项测试和一张只写了一行的纸">
+<defs>
+  <clipPath id="panel"><rect width="400" height="190" rx="10"/></clipPath>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f2d9b7"/><stop offset="1" stop-color="#eeb982"/></linearGradient>
+</defs>
+<g clip-path="url(#panel)" stroke-linecap="round" stroke-linejoin="round">
+<rect width="400" height="190" fill="url(#sky)"/>
+<rect x="0" y="145" width="400" height="45" rx="0" fill="#ce9264"/><rect x="0" y="150" width="400" height="40" rx="0" fill="#ad6841"/><ellipse cx="139" cy="159" rx="103" ry="5" fill="#713f32" opacity=".45"/><ellipse cx="315" cy="163" rx="64" ry="5" fill="#713f32" opacity=".45"/><rect x="111" y="111" width="48" height="39" rx="0" fill="#1d383c"/><rect x="87" y="149" width="96" height="8" rx="2" fill="#1d383c"/><rect x="26" y="26" width="218" height="105" rx="10" fill="#1d383c"/><rect x="33" y="33" width="204" height="90" rx="6" fill="#255054"/><circle cx="46" cy="44" r="3" fill="#ec9565"/><circle cx="57" cy="44" r="3" fill="#ffd77e"/><circle cx="68" cy="44" r="3" fill="#84c5ad"/><circle cx="65" cy="81" r="20" fill="#1d383c"/><circle cx="65" cy="81" r="16" fill="#88d5ac"/><path d="M58 81l5 5 10 -11" fill="none" stroke="#1d383c" stroke-width="3"/><rect x="53" y="107" width="24" height="3" rx="1" fill="#6b9992"/><circle cx="112" cy="81" r="20" fill="#1d383c"/><circle cx="112" cy="81" r="16" fill="#88d5ac"/><path d="M105 81l5 5 10 -11" fill="none" stroke="#1d383c" stroke-width="3"/><rect x="100" y="107" width="24" height="3" rx="1" fill="#6b9992"/><circle cx="159" cy="81" r="20" fill="#1d383c"/><circle cx="159" cy="81" r="16" fill="#88d5ac"/><path d="M152 81l5 5 10 -11" fill="none" stroke="#1d383c" stroke-width="3"/><rect x="147" y="107" width="24" height="3" rx="1" fill="#6b9992"/><circle cx="206" cy="81" r="20" fill="#1d383c"/><circle cx="206" cy="81" r="16" fill="#88d5ac"/><path d="M199 81l5 5 10 -11" fill="none" stroke="#1d383c" stroke-width="3"/><rect x="194" y="107" width="24" height="3" rx="1" fill="#6b9992"/>
+<g transform="translate(268 42) rotate(-7 49 55)">
+<rect x="5" y="6" width="96" height="111" rx="3" fill="#c2a37c"/><rect x="0" y="0" width="96" height="111" rx="3" fill="#fff9ee"/><rect x="13" y="23" width="68" height="5" rx="2" fill="#287174"/><path d="M57 12V1q0 -9 7 -9t7 9v13q0 5 -4 5t-4 -5V4" fill="none" stroke="#bb5039" stroke-width="2.8"/>
+</g>
+<g transform="translate(309 146) rotate(-49)">
+<rect x="10" y="-5" width="89" height="10" rx="2" fill="#ffd77e"/><rect x="87" y="-5" width="11" height="10" rx="1" fill="#bb5039"/><path d="M10 -5L0 0 10 5Z" fill="#f5dfbd" stroke="none" stroke-width="1"/><circle cx="0" cy="0" r="2" fill="#1d383c"/>
+</g>
+</g>
+</svg>

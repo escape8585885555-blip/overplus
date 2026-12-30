@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2013. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of December 30, 2026, there are 52 fixes in 29 projects. Three of the projects have written back, and two of the fixes have been merged. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of December 30, 2026, there are 61 pull requests across 33 projects. Maintainers of five projects have written back, and three projects have merged six of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -83,6 +83,23 @@ In January 2025 Moritz [opened an issue](https://github.com/moritzshore/rswap/is
 
 Pull request [#56](https://github.com/moritzshore/rswap/pull/56)<br>
 <sub>Run with the official Linux version of SWAP 4.2.0. Windows and a full installation of the R package have not been tested.</sub>
+
+</details>
+
+<details>
+<summary><b>black-holes.org</b>, a lesson in relativity</summary>
+<br>
+
+<p><img src="assets/mirror.svg" width="400" alt="A pulse of light travelling from an astronaut to a mirror and back"></p>
+
+An astronaut sends a flash of light towards a mirror and it comes back to her. What path does the light take if you happen to be flying past her?
+
+In a lesson from 2013 called “The Moving Point of View”, this is where the authors ask you to press “Play 1”. I had narrowed the browser window to the width of a phone. The text fitted quite nicely, but part of the picture was off the screen.
+
+I tried making the frame smaller. The scrollbar went away, but the animation inside was still 580 pixels wide. Once I took the fixed dimensions out of the player too, I could press Play and see the whole trip to the mirror and back.
+
+Pull request [#565](https://github.com/sxs-collaboration/www_black-holes_org/pull/565)<br>
+<sub>I used the original animation in Chromium at seven widths. I haven’t tried it on a phone.</sub>
 
 </details>
 
@@ -173,6 +190,23 @@ Pull request [#22](https://github.com/umajho/bangumi-eprt/pull/22)<br>
 </details>
 
 <details>
+<summary><b>ITH2Ome</b>, a VS Code extension by Tai-Zhou for reading IT news</summary>
+<br>
+
+<p><img src="assets/news.svg" width="400" alt="Four stories in order, with one button for the next page"></p>
+
+I gave the news list two stories, numbered 40 and 30, with 20 and 10 on the next page. While I was waiting for that page I asked for more twice.
+
+I got 40, 20 and 10. There was no sign of 30. I did have two buttons offering me more news.
+
+Each click took the last item off the list. The first took off the button, the second the story just above it. The list still remembered having seen that story, so even sending it again wouldn’t bring it back. I made the button wait for the next page to arrive. A second click while it’s on the way does nothing.
+
+Pull request [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)<br>
+<sub>I ran the list code in Node with simulated replies. All ten checks passed. I didn’t try the live service or the VS Code interface.</sub>
+
+</details>
+
+<details>
 <summary><b>novel-look-ts</b>: an extension for reading novels in VS Code, by ytx222 for more than five years</summary>
 <br>
 
@@ -180,8 +214,35 @@ An extension for reading novels in VS Code. It splits a book into chapters and r
 
 In June 2023 ytx222 left [a note in the code](https://github.com/ytx222/novel-look-ts/blob/914800310c1362c8e548e8f206ade5021ba96a0f/src/webView.ts#L333): one type was too complicated for the compiler to work out, so it was set to never for the time being. Reading is not affected, but if someone changes this part later and passes the wrong data, the compiler won't say so. I found the question interesting too, and after a few attempts there was a way to write it that the compiler understands. ytx222 had also left a line there as an example of a mistake. The compiler now recognises it as one.
 
-Pull request [#3](https://github.com/ytx222/novel-look-ts/pull/3)<br>
-<sub>All 93 existing tests pass. Not tried in the VS Code interface.</sub>
+<p><img src="assets/bookmark.svg" width="400" alt="A few more pages for a book, with the red bookmark still in place"></p>
+
+ytx222 merged it and wrote back to say it would be nice to have something a little more useful.
+
+I took a book with two chapters, stopped halfway through the second and added a third to the end of the file. There was chapter three in the table of contents. I asked for the next chapter and was told I was already on the last one. When I closed the book and opened it again, I’d lost my place as well.
+
+The shelf had the new book. The reader was still holding the old one. And when it did pick up the new copy, the number it used to recognise the book had changed, so the bookmark no longer belonged to it. Now it checks the pages that were there before. If they’re unchanged and the author has simply written a little more, the bookmark stays put.
+
+I made two other changes in the same patch. If you switch views at the end of a chapter you needn’t read the last few lines all over again. And if a book of the same name turns up on your computer during a download, the local copy gets to stay.
+
+Pull requests [#3](https://github.com/ytx222/novel-look-ts/pull/3) (merged) · [#4](https://github.com/ytx222/novel-look-ts/pull/4)<br>
+<sub>I ran the original 93 tests for the first change. For the second I also tried VS Code itself and all 103 tests passed. I used a local WebDAV server. Older books need to be opened once in the new version before adding chapters.</sub>
+
+</details>
+
+<details>
+<summary><b>valkyrie-themes</b>, the themes for R/a/dio</summary>
+<br>
+
+<p><img src="assets/airwaves.svg" width="400" alt="Four DJs with headphones in a row behind the mixing desk"></p>
+
+There were four DJs in the front row on the radio station’s staff page. The two on the right stood 24 pixels higher than the two on the left.
+
+I found a line of CSS that moved the pictures up and took it out. That straightened the front row. It also dropped the second row by 24 pixels and the third by 48. So the line did have a job to do.
+
+The grid measured the space it had for the photographs. The rule for closing up the rows measured the whole window. I made them measure the same thing. If four people fit across, the fifth is the first to move up.
+
+Pull request [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28)<br>
+<sub>I tried sample cards in Chromium with eight themes at sixteen widths. I didn’t run the whole site.</sub>
 
 </details>
 
@@ -247,8 +308,14 @@ It lets a program on a computer call functions on a microcontroller. You describ
 
 This November Timon [found](https://github.com/tzijnge/LotusRpc/issues/310) that the generated code doesn't compile when a parameter has the same name as its function. The cause, an example and the possible solutions were all in the issue, and only the time to do it was missing. I followed the first of them. The hard part was worked out by Timon.
 
-Pull request [#328](https://github.com/tzijnge/LotusRpc/pull/328)<br>
-<sub>With Clang, two tests fail on my side, with or without this change.</sub>
+In his reply Timon pointed out two more names, id and writer. I found a third alongside them, server. All three could clash with names in the generated code.
+
+The other two changes are on the Python side. Suppose I want the other end to subtract 3 from 5. If I happened to write b=3 before a=5 it got a request to subtract 5 from 3. Neither end complained. I put both spellings in the test and checked that they send exactly the same bytes.
+
+Another test sends héllo followed by the number 7. Five letters, six bytes. Count one too few and you can’t read the 7 properly either.
+
+Pull requests [#328](https://github.com/tzijnge/LotusRpc/pull/328) · [#332](https://github.com/tzijnge/LotusRpc/pull/332) · [#333](https://github.com/tzijnge/LotusRpc/pull/333) · [#334](https://github.com/tzijnge/LotusRpc/pull/334)<br>
+<sub>For the first change two Clang tests failed with or without the patch. On Timon’s advice I ran the checks for the next three on my fork first. When I sent them the macOS jobs were still waiting and SonarQube lacked authorisation.</sub>
 
 </details>
 
@@ -281,7 +348,7 @@ hyrious merged the fix eleven minutes after I sent it, corrected the same thing 
 
 I found the other problem while reading on. For very large files, the plugin read the old version from the disk, so changes that had not been saved yet were lost. With the change, it reads the text in the editor instead.
 
-Pull requests [#5](https://github.com/hyrious/prettierd/pull/5) (merged) · [#6](https://github.com/hyrious/prettierd/pull/6)<br>
+Pull requests [#5](https://github.com/hyrious/prettierd/pull/5) (merged) · [#6](https://github.com/hyrious/prettierd/pull/6) (merged)<br>
 <sub>Not tried in Sublime Text itself, or on macOS or Windows. In the original report the background process was on its default port, so that user may have had a different problem.</sub>
 
 </details>
@@ -359,9 +426,9 @@ A JSON parser in C. Cody Boone Ferguson and Landon Curt Noll began writing it in
 
 What to do with data that isn't valid UTF-8 is discussed in [an issue](https://github.com/xexyl/jparse/issues/31) with more than a hundred comments. You can see how seriously they take it, and it is not settled yet. I only changed the parser and left alone what is still being discussed. I also fixed three other things: valid strings ending in a backslash were rejected, malformed surrogate pairs were accepted, and the length of a string included its quotes.
 
-Landon has looked at all four and approved three of them. Cody merged the one about surrogate pairs on the day it was sent, and the others are still waiting.
+Landon looked through all four changes and approved three. Cody merged the one about surrogate pairs first, then the other two. The one about counting the quotes is still open.
 
-Pull requests [#80](https://github.com/xexyl/jparse/pull/80) · [#81](https://github.com/xexyl/jparse/pull/81) · [#82](https://github.com/xexyl/jparse/pull/82) (merged) · [#83](https://github.com/xexyl/jparse/pull/83)<br>
+Pull requests [#80](https://github.com/xexyl/jparse/pull/80) (merged) · [#81](https://github.com/xexyl/jparse/pull/81) (merged) · [#82](https://github.com/xexyl/jparse/pull/82) (merged) · [#83](https://github.com/xexyl/jparse/pull/83)<br>
 <sub>The companion tool jstrencode was not changed, and jparse may reject some of its output.</sub>
 
 </details>
@@ -418,6 +485,23 @@ Pull request [#862](https://github.com/rlwhitcomb/utilities/pull/862)<br>
 
 </details>
 
+<details>
+<summary><b>celestine</b>, a Python desktop framework started by cyanochroite in 2019</summary>
+<br>
+
+<p><img src="assets/four-tests.svg" width="400" alt="Four green lights beside a sheet of paper with a single line on it"></p>
+
+On a fresh checkout Pylint had 7,844 complaints. Fortunately it was making the same complaint 7,844 times. Of the 130 Python files, 129 agreed on how to end a line. The tools wanted the other ending. I brought the tools into line with the 129. The one file that needed changing was one line long.
+
+Then I tried the four tests that came with the project. On Python 3.12 and 3.13 none even started. Python came across the name of a class a little before it came to the class itself. On 3.14 the tests ran, and one caught a little function called `ignore` carefully packing up everything it had been given and handing it back.
+
+I sent the two changes separately and kept the author’s four tests as they were.
+
+Pull requests [#25](https://github.com/cyanochroite/celestine/pull/25) · [#26](https://github.com/cyanochroite/celestine/pull/26)<br>
+<sub>All four tests passed on Linux with all three versions of Python. I haven’t tried the graphical interfaces or run it on Windows.</sub>
+
+</details>
+
 ## Please look twice at these
 
 A few changes touch dependencies, build settings, or code that deletes files, formats disks or starts other programs. Those are the places where mistakes matter most, so I have listed them here. If one of these is yours, please give it a little extra attention before merging.
@@ -434,6 +518,8 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 - [lzip-go #181](https://github.com/sorairolake/lzip-go/pull/181) changes when the original file is deleted. It now happens only after the new file has been written completely.
 - [prettierd #6](https://github.com/hyrious/prettierd/pull/6) changes how large files are handed to the Prettier command line tool. It used to read the file from the disk itself, and now it is given the text from the editor.
 - [bangumi-eprt #22](https://github.com/umajho/bangumi-eprt/pull/22) changes what happens on Ctrl+C. The log is written first, and the exit code is 130.
+- [novel-look-ts #4](https://github.com/ytx222/novel-look-ts/pull/4) writes new downloads to a temporary file first. For a replacement it checks the size and modification time again before writing. It can’t spot an edit that leaves both unchanged or happens between that check and the write.
+- [celestine #25](https://github.com/cyanochroite/celestine/pull/25) makes Git check out Python files with LF line endings. Windows batch files are unchanged.
 
 <details>
 <summary><b>The same fixes as a list</b></summary>
@@ -452,8 +538,12 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [Partonetrain/trains_tweaks](https://github.com/Partonetrain/trains_tweaks) | `/kill_non_players` missed some entities, and could occasionally freeze the server | [#14](https://github.com/Partonetrain/trains_tweaks/pull/14) |
 | [RJbalikian/wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) | The included data types could not hold 12-digit well numbers, so different wells ended up with the same number | [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) |
 |  | Passing in a dataframe failed, and a separate metadata table was ignored | [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) |
+| [Tai-Zhou/ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | Asking for the next page twice lost a story and left two buttons | [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13) |
+| [R-a-dio/valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | In a row of four DJs the last two photos sat too high | [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | Uploads failed for free accounts, and non-ASCII file names were garbled | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
 | [arcann/config_wrangler](https://github.com/arcann/config_wrangler) | Without a configuration file, settings could not be read from environment variables alone | [#8](https://github.com/arcann/config_wrangler/pull/8) |
+| [cyanochroite/celestine](https://github.com/cyanochroite/celestine) | The tools expected different line endings from nearly all the Python files | [#25](https://github.com/cyanochroite/celestine/pull/25) |
+|  | Tests failed to start on Python 3.12 and 3.13, and one failed on 3.14 | [#26](https://github.com/cyanochroite/celestine/pull/26) |
 | [dezeroku/homelab](https://github.com/dezeroku/homelab) | Setting up an encrypted disk had to be run twice | [#62](https://github.com/dezeroku/homelab/pull/62) |
 | [fujidana/vscode-igorpro](https://github.com/fujidana/vscode-igorpro) | Function declarations spanning several lines were not recognized | [#93](https://github.com/fujidana/vscode-igorpro/pull/93) |
 | [georgejkaye/transport-tracker](https://github.com/georgejkaye/transport-tracker) | After losing its database connection, the backend had to be restarted | [#371](https://github.com/georgejkaye/transport-tracker/pull/371) |
@@ -463,7 +553,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | `/ban` did not notice when the target was the bot itself | [#14](https://github.com/guard3/GreekBot/pull/14) |
 |  | Expired bans stayed in the database if the user had already been unbanned | [#15](https://github.com/guard3/GreekBot/pull/15) |
 | [hyrious/prettierd](https://github.com/hyrious/prettierd) | With a PORT environment variable set, the plugin could not connect to its background process | [#5](https://github.com/hyrious/prettierd/pull/5) (merged) |
-|  | Formatting a large file lost changes that had not been saved | [#6](https://github.com/hyrious/prettierd/pull/6) |
+|  | Formatting a large file lost changes that had not been saved | [#6](https://github.com/hyrious/prettierd/pull/6) (merged) |
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | The reported directory size was larger than the space actually used | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | Nodes cordoned by an administrator were made schedulable again | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | Some animations were not exported, plus several crashes during export | [#7](https://github.com/lifelandman/omUlette/pull/7) |
@@ -485,14 +575,19 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | Several cases where the original file was lost or an existing file was overwritten | [#181](https://github.com/sorairolake/lzip-go/pull/181) |
 |  | Reading into an empty buffer never returned | [#182](https://github.com/sorairolake/lzip-go/pull/182) |
 |  | The dictionary size in the header was wrong | [#183](https://github.com/sorairolake/lzip-go/pull/183) |
+| [sxs-collaboration/www_black-holes_org](https://github.com/sxs-collaboration/www_black-holes_org) | Part of the relativity animation fell outside a phone-sized screen | [#565](https://github.com/sxs-collaboration/www_black-holes_org/pull/565) |
 | [tzijnge/LotusRpc](https://github.com/tzijnge/LotusRpc) | Generated code did not compile when a parameter or return value had the same name as its function | [#328](https://github.com/tzijnge/LotusRpc/pull/328) |
+|  | Stream parameters named id, server or writer broke compilation | [#332](https://github.com/tzijnge/LotusRpc/pull/332) |
+|  | Writing named arguments in a different order sent the values in the wrong order | [#333](https://github.com/tzijnge/LotusRpc/pull/333) |
+|  | Counting characters instead of bytes cut strings short and misplaced the next field | [#334](https://github.com/tzijnge/LotusRpc/pull/334) |
 | [umajho/bangumi-eprt](https://github.com/umajho/bangumi-eprt) | The last few dozen log entries were not written when stopping with Ctrl+C | [#22](https://github.com/umajho/bangumi-eprt/pull/22) |
-| [xexyl/jparse](https://github.com/xexyl/jparse) | Valid strings ending in a backslash were rejected | [#80](https://github.com/xexyl/jparse/pull/80) |
-|  | Invalid UTF-8 was accepted | [#81](https://github.com/xexyl/jparse/pull/81) |
+| [xexyl/jparse](https://github.com/xexyl/jparse) | Valid strings ending in a backslash were rejected | [#80](https://github.com/xexyl/jparse/pull/80) (merged) |
+|  | Invalid UTF-8 was accepted | [#81](https://github.com/xexyl/jparse/pull/81) (merged) |
 |  | Malformed surrogate pairs were accepted | [#82](https://github.com/xexyl/jparse/pull/82) (merged) |
 |  | The stored string length included the quotes | [#83](https://github.com/xexyl/jparse/pull/83) |
 | [xseman/log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | A failed check at startup terminated the whole application | [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29) |
-| [ytx222/novel-look-ts](https://github.com/ytx222/novel-look-ts) | The type of a message could not be inferred, so the compiler missed mistakes | [#3](https://github.com/ytx222/novel-look-ts/pull/3) |
+| [ytx222/novel-look-ts](https://github.com/ytx222/novel-look-ts) | The type of a message could not be inferred, so the compiler missed mistakes | [#3](https://github.com/ytx222/novel-look-ts/pull/3) (merged) |
+|  | New chapters lost the bookmark, changing views moved it back and downloads could overwrite local changes | [#4](https://github.com/ytx222/novel-look-ts/pull/4) |
 
 </details>
 

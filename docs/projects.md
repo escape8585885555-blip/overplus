@@ -12,10 +12,10 @@ Everything below is as of December 30, 2026, and comes from public issues, publi
 
 ## Sent
 
-52 fixes in 29 projects, 2 of them merged so far. The story of each project is in [Fixes so far](../FIXES.md).
+61 pull requests in 33 projects, 6 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
 
 <details>
-<summary><b>Show the 29 projects</b></summary>
+<summary><b>Show the 33 projects</b></summary>
 <br>
 
 | Project | The problem |
@@ -31,14 +31,14 @@ Everything below is as of December 30, 2026, and comes from public issues, publi
 | [gofile-uploader](https://github.com/alexmi256/gofile-uploader) | Chinese and Japanese file names turn into symbols when uploaded [#17](https://github.com/alexmi256/gofile-uploader/issues/17)<br><sub>Pull request [#21](https://github.com/alexmi256/gofile-uploader/pull/21)</sub> |
 | [homelab](https://github.com/dezeroku/homelab) | Disk setup is skipped on the first run [#61](https://github.com/dezeroku/homelab/issues/61)<br><sub>Pull request [#62](https://github.com/dezeroku/homelab/pull/62)</sub> |
 | [bangumi-eprt](https://github.com/umajho/bangumi-eprt) | Log entries reach the file late [code comment](https://github.com/umajho/bangumi-eprt/blob/4d20dd76bf8fbfad348583444f1d89bdf1576ec1/app/main.ts#L39-L42)<br><sub>Pull request [#22](https://github.com/umajho/bangumi-eprt/pull/22)</sub> |
-| [novel-look-ts](https://github.com/ytx222/novel-look-ts) | One type cannot be inferred and is set to <code>never</code> for now [code comment](https://github.com/ytx222/novel-look-ts/blob/914800310c1362c8e548e8f206ade5021ba96a0f/src/webView.ts#L333)<br><sub>Pull request [#3](https://github.com/ytx222/novel-look-ts/pull/3)</sub> |
+| [novel-look-ts](https://github.com/ytx222/novel-look-ts) | One type cannot be inferred and is set to <code>never</code> for now [code comment](https://github.com/ytx222/novel-look-ts/blob/914800310c1362c8e548e8f206ade5021ba96a0f/src/webView.ts#L333)<br><sub>Pull requests [#3](https://github.com/ytx222/novel-look-ts/pull/3) (merged) · [#4](https://github.com/ytx222/novel-look-ts/pull/4)</sub> |
 | [omUlette](https://github.com/lifelandman/omUlette) | Some animations are missing from the export [#6](https://github.com/lifelandman/omUlette/issues/6)<br><sub>Pull request [#7](https://github.com/lifelandman/omUlette/pull/7)</sub> |
 | [trains_tweaks](https://github.com/Partonetrain/trains_tweaks) | The command that clears entities leaves some behind [#6](https://github.com/Partonetrain/trains_tweaks/issues/6)<br><sub>Pull request [#14](https://github.com/Partonetrain/trains_tweaks/pull/14)</sub> |
 | [getActualClientRect](https://github.com/serranocirrus/getActualClientRect) | Positions are slightly off when the page is scrolled to the bottom [#6](https://github.com/serranocirrus/getActualClientRect/issues/6)<br><sub>Pull request [#10](https://github.com/serranocirrus/getActualClientRect/pull/10)</sub> |
 | [arrowpack](https://github.com/redstarbird/arrowpack) | Crashes when the output directory does not exist [#117](https://github.com/redstarbird/arrowpack/issues/117)<br><sub>Pull request [#161](https://github.com/redstarbird/arrowpack/pull/161)</sub> |
-| [LotusRpc](https://github.com/tzijnge/LotusRpc) | Generated code does not compile when a parameter has the same name as its function [#310](https://github.com/tzijnge/LotusRpc/issues/310)<br><sub>Pull request [#328](https://github.com/tzijnge/LotusRpc/pull/328)</sub> |
+| [LotusRpc](https://github.com/tzijnge/LotusRpc) | Generated code does not compile when a parameter has the same name as its function [#310](https://github.com/tzijnge/LotusRpc/issues/310)<br><sub>Pull requests [#328](https://github.com/tzijnge/LotusRpc/pull/328) · [#332](https://github.com/tzijnge/LotusRpc/pull/332) · [#333](https://github.com/tzijnge/LotusRpc/pull/333) · [#334](https://github.com/tzijnge/LotusRpc/pull/334)</sub> |
 | [docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | Directory sizes come out too large [#123](https://github.com/jupyterhub/docker-image-cleaner/issues/123)<br><sub>Pull requests [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) · [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194)</sub> |
-| [jparse](https://github.com/xexyl/jparse) | Invalid UTF-8 is accepted without an error [#31](https://github.com/xexyl/jparse/issues/31)<br><sub>Pull requests [#80](https://github.com/xexyl/jparse/pull/80) · [#81](https://github.com/xexyl/jparse/pull/81) · [#82](https://github.com/xexyl/jparse/pull/82) (merged) · [#83](https://github.com/xexyl/jparse/pull/83)</sub> |
+| [jparse](https://github.com/xexyl/jparse) | Invalid UTF-8 is accepted without an error [#31](https://github.com/xexyl/jparse/issues/31)<br><sub>Pull requests [#80](https://github.com/xexyl/jparse/pull/80) (merged) · [#81](https://github.com/xexyl/jparse/pull/81) (merged) · [#82](https://github.com/xexyl/jparse/pull/82) (merged) · [#83](https://github.com/xexyl/jparse/pull/83)</sub> |
 | [rstcheck-core](https://github.com/rstcheck/rstcheck-core) | Link targets that are used get reported as unused [#4](https://github.com/rstcheck/rstcheck-core/issues/4)<br><sub>Pull requests [#127](https://github.com/rstcheck/rstcheck-core/pull/127) · [#128](https://github.com/rstcheck/rstcheck-core/pull/128)</sub> |
 | [whitespace-format](https://github.com/DavidPal/whitespace-format) | Exclude rules do not work on Windows [#74](https://github.com/DavidPal/whitespace-format/issues/74)<br><sub>Pull requests [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)</sub> |
 | [lzip-go](https://github.com/sorairolake/lzip-go) | Compressing an empty file gives a damaged file. Found while reading the code<br><sub>Pull requests [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](https://github.com/sorairolake/lzip-go/pull/181) · [#182](https://github.com/sorairolake/lzip-go/pull/182) · [#183](https://github.com/sorairolake/lzip-go/pull/183)</sub> |
@@ -47,10 +47,14 @@ Everything below is as of December 30, 2026, and comes from public issues, publi
 | [utilities](https://github.com/rlwhitcomb/utilities) | The first argument of <code>max</code> and <code>min</code> is evaluated twice [#648](https://github.com/rlwhitcomb/utilities/issues/648)<br><sub>Pull request [#862](https://github.com/rlwhitcomb/utilities/pull/862)</sub> |
 | [qt-ts-tools](https://github.com/mrtryhard/qt-ts-tools) | Line numbers no longer match after sorting [#340](https://github.com/mrtryhard/qt-ts-tools/issues/340)<br><sub>Pull request [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)</sub> |
 | [TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) | Dates are always one day off [#9](https://github.com/MichaelGoodeaux/TypedDataHandler/issues/9)<br><sub>Pull requests [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) · [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37)</sub> |
-| [prettierd](https://github.com/hyrious/prettierd) | The plugin cannot connect to its own background process [#3](https://github.com/hyrious/prettierd/issues/3)<br><sub>Pull requests [#5](https://github.com/hyrious/prettierd/pull/5) (merged) · [#6](https://github.com/hyrious/prettierd/pull/6)</sub> |
+| [prettierd](https://github.com/hyrious/prettierd) | The plugin cannot connect to its own background process [#3](https://github.com/hyrious/prettierd/issues/3)<br><sub>Pull requests [#5](https://github.com/hyrious/prettierd/pull/5) (merged) · [#6](https://github.com/hyrious/prettierd/pull/6) (merged)</sub> |
 | [config_wrangler](https://github.com/arcann/config_wrangler) | If one configuration source fails to load, the others are not used either [#1](https://github.com/arcann/config_wrangler/issues/1)<br><sub>Pull request [#8](https://github.com/arcann/config_wrangler/pull/8)</sub> |
+| [black-holes.org](https://github.com/sxs-collaboration/www_black-holes_org) | Part of the relativity animation fell outside a phone-sized screen<br><sub>Pull request [#565](https://github.com/sxs-collaboration/www_black-holes_org/pull/565)</sub> |
+| [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | Asking for the next page twice lost a story and left two buttons<br><sub>Pull request [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)</sub> |
+| [valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | In a row of four DJs the last two photos sat too high<br><sub>Pull request [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28)</sub> |
+| [celestine](https://github.com/cyanochroite/celestine) | Thousands of warnings about line endings, and trouble running the four tests<br><sub>Pull requests [#25](https://github.com/cyanochroite/celestine/pull/25) · [#26](https://github.com/cyanochroite/celestine/pull/26)</sub> |
 
-Where a project has more than one pull request, the others fix problems I came across while testing.
+Some problems turned up in testing, others in a reply from a maintainer. A pull request counts once, even when it fixes several things.
 
 </details>
 
@@ -60,7 +64,6 @@ These look like something I can test here. Being on the list is not a promise. W
 
 | Project | The problem and how far I got |
 | --- | --- |
-| [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome)<br><sub>A VS Code extension for the news site ITHome</sub> | The refresh command is sometimes handed a list item it did not ask for [code comment](https://github.com/Tai-Zhou/ITH2Ome/blob/52ca9b5a4744bba854be53634a8ecb3b4c67dcbb/src/extension.ts#L1270)<br><sub>From the VS Code source, it may be the item selected in the list. Not confirmed by running it. The author has already worked around it</sub> |
 | [nisardev](https://github.com/fastice/nisardev)<br><sub>Python tools for data from the NISAR satellite</sub> | An error when plotting glacier speed along a profile line [#1](https://github.com/fastice/nisardev/issues/1)<br><sub>Not tried yet</sub> |
 | [tm_data_types](https://github.com/tektronix/tm_data_types)<br><sub>A Python library for test and measurement data</sub> | When several files are written in parallel, the last one is missing [#23](https://github.com/tektronix/tm_data_types/issues/23)<br><sub>Not tried yet</sub> |
 

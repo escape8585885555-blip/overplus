@@ -12,10 +12,10 @@
 
 ## 已经提交的
 
-29 个项目，52 个修复，其中 2 个已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+33 个项目，61 份合并请求，其中 6 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
 
 <details>
-<summary><b>展开 29 个项目</b></summary>
+<summary><b>展开 33 个项目</b></summary>
 <br>
 
 | 项目 | 原来的问题 |
@@ -31,14 +31,14 @@
 | [gofile-uploader](https://github.com/alexmi256/gofile-uploader) | 中文、日文文件名传上去变成一串符号 [#17](https://github.com/alexmi256/gofile-uploader/issues/17)<br><sub>合并请求 [#21](https://github.com/alexmi256/gofile-uploader/pull/21)</sub> |
 | [homelab](https://github.com/dezeroku/homelab) | 第一次运行会跳过硬盘设置 [#61](https://github.com/dezeroku/homelab/issues/61)<br><sub>合并请求 [#62](https://github.com/dezeroku/homelab/pull/62)</sub> |
 | [bangumi-eprt](https://github.com/umajho/bangumi-eprt) | 日志写进文件有延迟 [代码注释](https://github.com/umajho/bangumi-eprt/blob/4d20dd76bf8fbfad348583444f1d89bdf1576ec1/app/main.ts#L39-L42)<br><sub>合并请求 [#22](https://github.com/umajho/bangumi-eprt/pull/22)</sub> |
-| [novel-look-ts](https://github.com/ytx222/novel-look-ts) | 有一处类型推断不出来，暂时写成了 <code>never</code> [代码注释](https://github.com/ytx222/novel-look-ts/blob/914800310c1362c8e548e8f206ade5021ba96a0f/src/webView.ts#L333)<br><sub>合并请求 [#3](https://github.com/ytx222/novel-look-ts/pull/3)</sub> |
+| [novel-look-ts](https://github.com/ytx222/novel-look-ts) | 有一处类型推断不出来，暂时写成了 <code>never</code> [代码注释](https://github.com/ytx222/novel-look-ts/blob/914800310c1362c8e548e8f206ade5021ba96a0f/src/webView.ts#L333)<br><sub>合并请求 [#3](https://github.com/ytx222/novel-look-ts/pull/3)（已合并） · [#4](https://github.com/ytx222/novel-look-ts/pull/4)</sub> |
 | [omUlette](https://github.com/lifelandman/omUlette) | 有些动画没有导出 [#6](https://github.com/lifelandman/omUlette/issues/6)<br><sub>合并请求 [#7](https://github.com/lifelandman/omUlette/pull/7)</sub> |
 | [trains_tweaks](https://github.com/Partonetrain/trains_tweaks) | 清除生物的命令清不干净 [#6](https://github.com/Partonetrain/trains_tweaks/issues/6)<br><sub>合并请求 [#14](https://github.com/Partonetrain/trains_tweaks/pull/14)</sub> |
 | [getActualClientRect](https://github.com/serranocirrus/getActualClientRect) | 页面滚到底部时，算出的位置有偏差 [#6](https://github.com/serranocirrus/getActualClientRect/issues/6)<br><sub>合并请求 [#10](https://github.com/serranocirrus/getActualClientRect/pull/10)</sub> |
 | [arrowpack](https://github.com/redstarbird/arrowpack) | 输出目录不存在时崩溃 [#117](https://github.com/redstarbird/arrowpack/issues/117)<br><sub>合并请求 [#161](https://github.com/redstarbird/arrowpack/pull/161)</sub> |
-| [LotusRpc](https://github.com/tzijnge/LotusRpc) | 参数和函数同名时，生成的代码编译不过 [#310](https://github.com/tzijnge/LotusRpc/issues/310)<br><sub>合并请求 [#328](https://github.com/tzijnge/LotusRpc/pull/328)</sub> |
+| [LotusRpc](https://github.com/tzijnge/LotusRpc) | 参数和函数同名时，生成的代码编译不过 [#310](https://github.com/tzijnge/LotusRpc/issues/310)<br><sub>合并请求 [#328](https://github.com/tzijnge/LotusRpc/pull/328) · [#332](https://github.com/tzijnge/LotusRpc/pull/332) · [#333](https://github.com/tzijnge/LotusRpc/pull/333) · [#334](https://github.com/tzijnge/LotusRpc/pull/334)</sub> |
 | [docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | 算出的目录大小偏大 [#123](https://github.com/jupyterhub/docker-image-cleaner/issues/123)<br><sub>合并请求 [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) · [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194)</sub> |
-| [jparse](https://github.com/xexyl/jparse) | 遇到不合法的 UTF-8 时没有报错 [#31](https://github.com/xexyl/jparse/issues/31)<br><sub>合并请求 [#80](https://github.com/xexyl/jparse/pull/80) · [#81](https://github.com/xexyl/jparse/pull/81) · [#82](https://github.com/xexyl/jparse/pull/82)（已合并） · [#83](https://github.com/xexyl/jparse/pull/83)</sub> |
+| [jparse](https://github.com/xexyl/jparse) | 遇到不合法的 UTF-8 时没有报错 [#31](https://github.com/xexyl/jparse/issues/31)<br><sub>合并请求 [#80](https://github.com/xexyl/jparse/pull/80)（已合并） · [#81](https://github.com/xexyl/jparse/pull/81)（已合并） · [#82](https://github.com/xexyl/jparse/pull/82)（已合并） · [#83](https://github.com/xexyl/jparse/pull/83)</sub> |
 | [rstcheck-core](https://github.com/rstcheck/rstcheck-core) | 用到了的链接目标被误报为没用到 [#4](https://github.com/rstcheck/rstcheck-core/issues/4)<br><sub>合并请求 [#127](https://github.com/rstcheck/rstcheck-core/pull/127) · [#128](https://github.com/rstcheck/rstcheck-core/pull/128)</sub> |
 | [whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上排除规则不起作用 [#74](https://github.com/DavidPal/whitespace-format/issues/74)<br><sub>合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)</sub> |
 | [lzip-go](https://github.com/sorairolake/lzip-go) | 压缩空文件会得到损坏的文件，读代码时发现的<br><sub>合并请求 [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](https://github.com/sorairolake/lzip-go/pull/181) · [#182](https://github.com/sorairolake/lzip-go/pull/182) · [#183](https://github.com/sorairolake/lzip-go/pull/183)</sub> |
@@ -47,10 +47,14 @@
 | [utilities](https://github.com/rlwhitcomb/utilities) | <code>max</code>、<code>min</code> 的第一个参数被多算一次 [#648](https://github.com/rlwhitcomb/utilities/issues/648)<br><sub>合并请求 [#862](https://github.com/rlwhitcomb/utilities/pull/862)</sub> |
 | [qt-ts-tools](https://github.com/mrtryhard/qt-ts-tools) | 排序后行号对不上 [#340](https://github.com/mrtryhard/qt-ts-tools/issues/340)<br><sub>合并请求 [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)</sub> |
 | [TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) | 日期总是差一天 [#9](https://github.com/MichaelGoodeaux/TypedDataHandler/issues/9)<br><sub>合并请求 [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) · [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37)</sub> |
-| [prettierd](https://github.com/hyrious/prettierd) | 启动后连不上自己的后台程序 [#3](https://github.com/hyrious/prettierd/issues/3)<br><sub>合并请求 [#5](https://github.com/hyrious/prettierd/pull/5)（已合并） · [#6](https://github.com/hyrious/prettierd/pull/6)</sub> |
+| [prettierd](https://github.com/hyrious/prettierd) | 启动后连不上自己的后台程序 [#3](https://github.com/hyrious/prettierd/issues/3)<br><sub>合并请求 [#5](https://github.com/hyrious/prettierd/pull/5)（已合并） · [#6](https://github.com/hyrious/prettierd/pull/6)（已合并）</sub> |
 | [config_wrangler](https://github.com/arcann/config_wrangler) | 几个配置来源里有一个读不出来，其他的也不读了 [#1](https://github.com/arcann/config_wrangler/issues/1)<br><sub>合并请求 [#8](https://github.com/arcann/config_wrangler/pull/8)</sub> |
+| [black-holes.org](https://github.com/sxs-collaboration/www_black-holes_org) | 手机上看相对论的演示，动画有一截在屏幕外<br><sub>合并请求 [#565](https://github.com/sxs-collaboration/www_black-holes_org/pull/565)</sub> |
+| [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | 连点两次“加载更多”，少一篇新闻，多一个按钮<br><sub>合并请求 [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)</sub> |
+| [valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | 电台的 DJ 照片排成四列时，第一排后两张偏高<br><sub>合并请求 [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28)</sub> |
+| [celestine](https://github.com/cyanochroite/celestine) | 换行引来七千多条警告，原来的四个测试也没能全部跑通<br><sub>合并请求 [#25](https://github.com/cyanochroite/celestine/pull/25) · [#26](https://github.com/cyanochroite/celestine/pull/26)</sub> |
 
-一个项目有几个合并请求的，其余几个是测试时顺手发现的问题。
+有些问题是测试时碰见的，有些是作者回信时提到的。一份合并请求有时会一起改几处，这里只算一份。
 
 </details>
 
@@ -60,7 +64,6 @@
 
 | 项目 | 问题和进度 |
 | --- | --- |
-| [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome)<br><sub>IT 之家的 VS Code 扩展</sub> | 点刷新时，偶尔会收到一个多余的列表项 [代码注释](https://github.com/Tai-Zhou/ITH2Ome/blob/52ca9b5a4744bba854be53634a8ecb3b4c67dcbb/src/extension.ts#L1270)<br><sub>读了 VS Code 的源码，可能和列表里选中的那一项有关，还没有运行验证。作者已经绕过去了</sub> |
 | [nisardev](https://github.com/fastice/nisardev)<br><sub>处理 NISAR 卫星数据的 Python 工具</sub> | 沿剖面线画冰川流速时出错 [#1](https://github.com/fastice/nisardev/issues/1)<br><sub>还没有试</sub> |
 | [tm_data_types](https://github.com/tektronix/tm_data_types)<br><sub>读写测试仪器数据的 Python 库</sub> | 同时写多个文件时，最后一个没有生成 [#23](https://github.com/tektronix/tm_data_types/issues/23)<br><sub>还没有试</sub> |
 
