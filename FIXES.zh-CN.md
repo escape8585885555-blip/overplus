@@ -2,15 +2,27 @@
 
 [English](FIXES.md) · [回到首页](README.zh-CN.md)
 
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/village-dark.svg">
+  <img src="assets/village-light.svg" width="100%" alt="山坡上许多小房子，都亮着灯，有个人提着灯从中间走过">
+</picture>
+</p>
+
 这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2013 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
 截至 2026 年 12 月 30 日，一共 24 个项目、46 个修复，都还在等作者查看，没有一个被合并。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+
+点开每个项目，可以看它的故事和我修了什么。
 
 [研究用的](#研究用的) · [社区、日常和家里用的](#社区日常和家里用的) · [游戏、网页和嵌入式开发](#游戏网页和嵌入式开发) · [命令行和开发工具](#命令行和开发工具) · [请多留意的几处](#请多留意的几处)
 
 ## 研究用的
 
-### FROG
+<p><img src="assets/research.svg" width="100%" alt="雪地、天文台和土星，还有一台光谱仪"></p>
+
+<details>
+<summary><b>FROG</b>：帝国理工学院的光谱仪软件，Alex Dewar 和同事写了四年</summary>
 
 帝国理工学院的光谱仪控制软件，测量脚本停住的问题写在[首页](README.zh-CN.md#frog)。
 
@@ -19,7 +31,10 @@
 合并请求 [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) · [#999](https://github.com/ImperialCollegeLondon/FROG/pull/999) · [#1000](https://github.com/ImperialCollegeLondon/FROG/pull/1000)<br>
 <sub>只用软件自带的模拟设备试过，没有接过真仪器。</sub>
 
-### wells4hydrogeology
+</details>
+
+<details>
+<summary><b>wells4hydrogeology</b>：伊利诺伊州的地下分层建模工具，RJ Balikian 写了快四年</summary>
 
 伊利诺伊州的地下分层建模工具，井编号的问题写在[首页](README.zh-CN.md#wells4hydrogeology)。
 
@@ -28,7 +43,10 @@
 合并请求 [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) · [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55)<br>
 <sub>只在 Linux 和一组软件版本上测过，全州范围的数据没有跑过。</sub>
 
-### vscode-igorpro
+</details>
+
+<details>
+<summary><b>vscode-igorpro</b>：fujidana 给 Igor Pro 写的编辑器扩展，写了四年多</summary>
 
 Igor Pro 是科研里用来分析数据和画图的软件。fujidana 给 VS Code 写了它的扩展，有语法高亮、自动补全和语法检查。扩展不是官方的，四年多来两百多次提交，几乎都是 fujidana 自己写的。
 
@@ -37,7 +55,10 @@ Igor Pro 是科研里用来分析数据和画图的软件。fujidana 给 VS Code
 合并请求 [#93](https://github.com/fujidana/vscode-igorpro/pull/93)<br>
 <sub>没有在运行中的 VS Code 里试过，也没有和 Igor Pro 本身对比过。</sub>
 
-### libtmpl
+</details>
+
+<details>
+<summary><b>libtmpl</b>：ryanmaguire 写了快六年的数学函数库</summary>
 
 C 语言的数学函数库，只要有 C 编译器就能用，没有别的依赖。最早是从处理卡西尼号无线电数据的工具里分出来的。ryanmaguire 写了快六年，三千六百多次提交，今年就有一千一百多次。
 
@@ -46,9 +67,14 @@ C 语言的数学函数库，只要有 C 编译器就能用，没有别的依赖
 合并请求 [#42](https://github.com/ryanmaguire/libtmpl/pull/42) · [#43](https://github.com/ryanmaguire/libtmpl/pull/43) · [#44](https://github.com/ryanmaguire/libtmpl/pull/44) · [#45](https://github.com/ryanmaguire/libtmpl/pull/45) · [#46](https://github.com/ryanmaguire/libtmpl/pull/46)<br>
 <sub>ARM 的部分是用模拟器测的，没有用真机。SPARC 没有测。</sub>
 
+</details>
+
 ## 社区、日常和家里用的
 
-### DonnerstagBot
+<p><img src="assets/community.svg" width="100%" alt="一条街上，有人在聊天，有电车经过，还有人家里放着服务器"></p>
+
+<details>
+<summary><b>DonnerstagBot</b>：两个人一起写的星期四机器人</summary>
 
 [首页](README.zh-CN.md)开头讲的那个机器人，是两个人一起写的，今年 11 月还更新过。
 
@@ -57,7 +83,10 @@ C 语言的数学函数库，只要有 C 编译器就能用，没有别的依赖
 合并请求 [#2](https://github.com/Diamomond/DonnerstagBot/pull/2)<br>
 <sub>用模拟的日期和消息测的，没有连过真正的 Discord。</sub>
 
-### GreekBot
+</details>
+
+<details>
+<summary><b>GreekBot</b>：希腊语学习社区的机器人，guard3 写了五年多</summary>
 
 一个希腊语学习社区的 Discord 机器人，成员来自世界各地，日常管理、分配身份、统计活跃度都用它。guard3 没有用现成的机器人库，从底层开始自己写，已经五年多了。
 
@@ -68,7 +97,10 @@ C 语言的数学函数库，只要有 C 编译器就能用，没有别的依赖
 合并请求 [#12](https://github.com/guard3/GreekBot/pull/12) · [#13](https://github.com/guard3/GreekBot/pull/13) · [#14](https://github.com/guard3/GreekBot/pull/14) · [#15](https://github.com/guard3/GreekBot/pull/15)<br>
 <sub>用模仿 Discord 的本地服务器测的，没有连过真正的 Discord。GCC 14 仍然编译不过。</sub>
 
-### transport-tracker
+</details>
+
+<details>
+<summary><b>transport-tracker</b>：记录公交和火车行程的网站，George Kaye 写了六年多</summary>
 
 记录公交和火车行程的网站，数据库断线的问题写在[首页](README.zh-CN.md#transport-tracker)。
 
@@ -77,7 +109,10 @@ C 语言的数学函数库，只要有 C 编译器就能用，没有别的依赖
 合并请求 [#371](https://github.com/georgejkaye/transport-tracker/pull/371) · [#372](https://github.com/georgejkaye/transport-tracker/pull/372)<br>
 <sub>没有测过 Docker 部署。数据库连不上的时候，一个请求最多会等十秒左右。</sub>
 
-### gofile-uploader
+</details>
+
+<details>
+<summary><b>gofile-uploader</b>：往 Gofile 传文件的工具，Alex Mihailescu 写了三年多</summary>
 
 Gofile 的命令行上传工具，文件名和网站改版的问题写在[首页](README.zh-CN.md#gofile-uploader)。
 
@@ -86,7 +121,10 @@ Gofile 的命令行上传工具，文件名和网站改版的问题写在[首页
 合并请求 [#21](https://github.com/alexmi256/gofile-uploader/pull/21)<br>
 <sub>真实网站上只用游客账号试过，付费账号没有试。</sub>
 
-### homelab
+</details>
+
+<details>
+<summary><b>homelab</b>：dezeroku 家里服务器的全部配置，写了三年多</summary>
 
 dezeroku 家里服务器的全部配置：一组跑日常服务，一组做备份，还有一台小机器让 USB 打印机可以无线打印。三年多，六百来次提交，都公开在这个仓库里。
 
@@ -95,16 +133,24 @@ dezeroku 家里服务器的全部配置：一组跑日常服务，一组做备�
 合并请求 [#62](https://github.com/dezeroku/homelab/pull/62)<br>
 <sub>只在虚拟机里测过，没有用过真硬盘，也没有跑过完整的擦除。</sub>
 
+</details>
+
 ## 游戏、网页和嵌入式开发
 
-### omUlette
+<p><img src="assets/play.svg" width="100%" alt="方块小猪、走路的鸡蛋、歪着的网页，还有开着莲花的芯片"></p>
+
+<details>
+<summary><b>omUlette</b>：从 Blender 导出到 Panda3D 的插件，lifelandman 写了三年多</summary>
 
 Blender 导出到 Panda3D 的插件，漏掉动画的问题写在[首页](README.zh-CN.md#omulette)。
 
 合并请求 [#7](https://github.com/lifelandman/omUlette/pull/7)<br>
 <sub>用脚本调用 Blender 测的，没有在界面上操作过。几副骨架共用一个动作时，仍然只导出第一副的。</sub>
 
-### trains_tweaks
+</details>
+
+<details>
+<summary><b>trains_tweaks</b>：Partonetrain 写了两年的 Minecraft 模组</summary>
 
 Minecraft 的模组，把许多原版里写死的规则变成可以自己调的，做整合包的人用得上。Partonetrain 写了两年，一百多次提交都是自己的。
 
@@ -113,7 +159,10 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 合并请求 [#14](https://github.com/Partonetrain/trains_tweaks/pull/14)<br>
 <sub>在真实的 NeoForge 服务器上测过，Fabric 版本只确认了能编译。这条命令现在也会清掉地上的掉落物。</sub>
 
-### getActualClientRect
+</details>
+
+<details>
+<summary><b>getActualClientRect</b>：serranocirrus 写的小库，算出网页元素真正的位置</summary>
 
 网页元素旋转、缩放以后，浏览器没有直接给出它的实际位置和形状，serranocirrus 在 2023 年写了这个库来算。README 里说开发已经暂停，不过今年 10 月还有提交。
 
@@ -122,7 +171,10 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 合并请求 [#10](https://github.com/serranocirrus/getActualClientRect/pull/10)<br>
 <sub>只在 Chrome 里测过，没有测 Firefox 和 Safari。少数不常见的布局结果会变差，合并请求里写了。</sub>
 
-### arrowpack
+</details>
+
+<details>
+<summary><b>arrowpack</b>：redstarbird 从 2022 年写起的网页打包工具</summary>
 
 网页打包工具，还在测试阶段。redstarbird 从 2022 年 4 月开始写，今年有一百八十多次提交。
 
@@ -131,7 +183,10 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 合并请求 [#161](https://github.com/redstarbird/arrowpack/pull/161)<br>
 <sub>在 Linux 上测过。没有构建 WebAssembly 版本，也没有加自动测试。</sub>
 
-### LotusRpc
+</details>
+
+<details>
+<summary><b>LotusRpc</b>：让电脑调用单片机里的函数，Timon Zijnge 写了四年</summary>
 
 让电脑上的程序直接调用单片机里的函数。接口写一次，两边的代码自动生成，不用动态内存。Timon Zijnge 从 2022 年 11 月开始写，每年都在更新。
 
@@ -140,7 +195,10 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 合并请求 [#328](https://github.com/tzijnge/LotusRpc/pull/328)<br>
 <sub>用 Clang 时有两个测试在我这里通不过，不改也一样。</sub>
 
-### qt-ts-tools
+</details>
+
+<details>
+<summary><b>qt-ts-tools</b>：处理 Qt 翻译文件的工具，Alexandre Leblanc 写了快三年</summary>
 
 处理 Qt 翻译文件的命令行工具，可以合并、排序、提取。Alexandre Leblanc 一个人写了快三年。
 
@@ -149,9 +207,14 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 合并请求 [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)<br>
 <sub>用 300 份随机生成的文件对比过，排序前后的位置一致。</sub>
 
+</details>
+
 ## 命令行和开发工具
 
-### whitespace-format
+<p><img src="assets/tools.svg" width="100%" alt="一张工作台，上面有终端、马灯、文档和工具"></p>
+
+<details>
+<summary><b>whitespace-format</b>：清理多余空格的工具，David Pal 写了快四年</summary>
 
 清理代码里多余空格和空行的工具。David Pal 写了快四年，341 次提交都是自己的。
 
@@ -160,7 +223,10 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)<br>
 <sub>没有在真正的 Windows 电脑上测过，#76 是用 Wine 测的。</sub>
 
-### rstcheck-core
+</details>
+
+<details>
+<summary><b>rstcheck-core</b>：检查文档的库，从 2013 年照看到现在</summary>
 
 检查 reStructuredText 文档的库，文档里嵌的代码也能检查。Steven Myint 2013 年开始写，2022 年起由 Christian Riedel 维护。
 
@@ -169,7 +235,10 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 合并请求 [#127](https://github.com/rstcheck/rstcheck-core/pull/127) · [#128](https://github.com/rstcheck/rstcheck-core/pull/128)<br>
 <sub>需要联网的那部分文档测试，在我这里跑不了。</sub>
 
-### docker-image-cleaner
+</details>
+
+<details>
+<summary><b>docker-image-cleaner</b>：JupyterHub 社区清理服务器磁盘的工具，2018 年就有了</summary>
 
 JupyterHub 社区的工具，服务器磁盘快满的时候自动清理旧镜像。2018 年 yuvipanda 写了第一版，后来 Erik Sundell、Min RK 等人接着维护。
 
@@ -178,7 +247,10 @@ JupyterHub 社区的工具，服务器磁盘快满的时候自动清理旧镜像
 合并请求 [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) · [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194)<br>
 <sub>没有在真正的集群上测过。维护者当时看到的差距比我重现的大，可能还有别的原因。</sub>
 
-### zserio-cpp17
+</details>
+
+<details>
+<summary><b>zserio-cpp17</b>：四个人写了两年多的 C++ 代码生成工具</summary>
 
 Zserio 是一种描述数据格式的语言，这个项目用它生成 C++17 代码，主要由四个人开发，两年多了。
 
@@ -187,7 +259,10 @@ Zserio 是一种描述数据格式的语言，这个项目用它生成 C++17 代
 合并请求 [#157](https://github.com/ndsev/zserio-cpp17/pull/157) · [#158](https://github.com/ndsev/zserio-cpp17/pull/158)<br>
 <sub>没有在语言测试那部分跑过检查，那里可能会出现以前没显示的警告。</sub>
 
-### jparse
+</details>
+
+<details>
+<summary><b>jparse</b>：Cody Boone Ferguson 和 Landon Curt Noll 写的 JSON 解析器</summary>
 
 C 语言写的 JSON 解析器。Cody Boone Ferguson 和 Landon Curt Noll 从 2022 年开始写，最初是给国际 C 语言混乱代码大赛（IOCCC）用的。
 
@@ -196,7 +271,10 @@ C 语言写的 JSON 解析器。Cody Boone Ferguson 和 Landon Curt Noll 从 202
 合并请求 [#80](https://github.com/xexyl/jparse/pull/80) · [#81](https://github.com/xexyl/jparse/pull/81) · [#82](https://github.com/xexyl/jparse/pull/82) · [#83](https://github.com/xexyl/jparse/pull/83)<br>
 <sub>配套的 jstrencode 没有改，它的输出有可能被 jparse 拒绝。</sub>
 
-### lzip-go
+</details>
+
+<details>
+<summary><b>lzip-go</b>：Shun Sakai 用 Go 语言写的 lzip 压缩</summary>
 
 lzip 压缩格式的 Go 语言实现，Shun Sakai 从 2024 年 4 月开始写。
 
@@ -205,7 +283,10 @@ lzip 压缩格式的 Go 语言实现，Shun Sakai 从 2024 年 4 月开始写。
 合并请求 [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](https://github.com/sorairolake/lzip-go/pull/181) · [#182](https://github.com/sorairolake/lzip-go/pull/182) · [#183](https://github.com/sorairolake/lzip-go/pull/183)<br>
 <sub>#181 有一处行为变化：解压没有 .lz 后缀的文件时，新文件名会加上 .out。</sub>
 
-### log4js-appender-cloudwatch
+</details>
+
+<details>
+<summary><b>log4js-appender-cloudwatch</b>：把日志送到 AWS 的插件，Filip Seman 写了快三年</summary>
 
 把 Node.js 程序的日志发到 AWS CloudWatch 的插件，Filip Seman 从 2024 年 1 月开始写，前几天刚发了 0.6.2。
 
@@ -214,7 +295,10 @@ lzip 压缩格式的 Go 语言实现，Shun Sakai 从 2024 年 4 月开始写。
 合并请求 [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)<br>
 <sub>用本地的模拟服务测的，没有连过真正的 AWS。</sub>
 
-### TypedDataHandler
+</details>
+
+<details>
+<summary><b>TypedDataHandler</b>：Michael Goodeaux 写的 TypeScript 工具库</summary>
 
 TypeScript 工具库，日期差一天的问题写在[首页](README.zh-CN.md#typeddatahandler)。
 
@@ -223,7 +307,10 @@ TypeScript 工具库，日期差一天的问题写在[首页](README.zh-CN.md#ty
 合并请求 [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) · [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37)<br>
 <sub>日期默认按世界标准时间算，这是照着原来的测试选的，Michael 也可以改成当地时间。</sub>
 
-### utilities
+</details>
+
+<details>
+<summary><b>utilities</b>：Roger Whitcomb 攒了十年的小工具</summary>
 
 Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提交，有 Windows 批处理，也有一个可以写程序的计算器。README 里说，大多是自己用得上才写的，也许别人也用得上。
 
@@ -231,6 +318,8 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 
 合并请求 [#862](https://github.com/rlwhitcomb/utilities/pull/862)<br>
 <sub>整套测试在我这里会停在一个和这次改动无关的步骤，分开跑都能通过。</sub>
+
+</details>
 
 ## 请多留意的几处
 

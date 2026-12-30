@@ -16,21 +16,29 @@
 
 <br>
 
+<img align="right" width="380" src="assets/robot.svg" alt="星期四到了，小机器人在日历前高兴地举起双手">
+
 有个聊天机器人叫 DonnerstagBot。Donnerstag 是德语里的“星期四”。到了星期四，它会在群里发图庆祝；其他日子有人提起，它就劝人家再等等。
 
 麻烦的是，它每天都要重启一次，才知道今天星期几。2023 年 8 月，作者[在问题列表里写道](https://github.com/Diamomond/DonnerstagBot/issues/1)，如果有人知道怎样让它自己看日期，“I would appreciate it!”
 
 这条留言放了三年多，一直没有人回复。最近我看到了，写了一份修改[交给作者](https://github.com/Diamomond/DonnerstagBot/pull/2)：机器人每收到一条消息，就自己看一眼柏林的日期，不用再重启。
 
-余力做的就是这样的小事。我有空的时候，会找一个作者还在照看的开源项目，挑一个能稳定重现的问题，用 AI 修好，检查过后交给作者。收不收下，由作者决定。
+余力做的就是这样的小事。我有空的时候，会找一个作者还在照看的开源项目，挑一个能稳定重现的问题，用 AI 修好，检查过后交给作者。收不收下，由作者决定。<br clear="all">
 
 > **余力还没有正式开始，也没有在招募志愿者。** 目前只有我一个人，有空才做，所以会比较慢，请多包涵。
 
 ## 写给作者们
 
-Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上的考虑，我能理解。可我始终觉得，这些模型能有今天，开源是绕不过去的一段路。那么多人把自己写的代码放到网上，谁都可以看，谁都可以用，一放就是很多年。
+Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上的考虑，我能理解。
 
-我绝对算不上一个好的工程师。靠着这些模型，我现在一个人能维护四五个企业级项目，从前我想都不敢想。夜里看着屏幕上一行行代码跑出来，我常常想起那些素不相识的人。这里面也许就有谁多年前写下的一小段，那时候他大概也是一个人坐在电脑前，改到很晚。
+可我始终觉得，这些模型能有今天，开源是绕不过去的一段路。那么多人把自己写的代码放到网上，谁都可以看，谁都可以用，一放就是很多年。
+
+我绝对算不上一个好的工程师。靠着这些模型，我现在一个人能维护四五个企业级项目，从前我想都不敢想。
+
+<p><img src="assets/desk.svg" width="100%" alt="夜里，村子大多睡了，一间屋子还亮着灯，有人坐在电脑前写代码，猫趴在旁边。"></p>
+
+夜里看着屏幕上一行行代码跑出来，我常常想起那些素不相识的人。这里面也许就有谁多年前写下的一小段，那时候他大概也是一个人坐在电脑前，改到很晚。
 
 我翻过很多这样的项目。只有几颗星，很少有人留言，作者还是一年一年地守着。像开头那样的求助，我见过好几次，写下来很久，也没有人回答。看到这样的话，我心里会难受一下。
 
@@ -42,53 +50,145 @@ Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上�
 
 截至 2026 年 12 月 30 日，我向 24 个项目提交了 46 个修复，都还在等作者查看，还没有一个被合并。下面挑六个项目说一说，其余的在[修复记录](FIXES.zh-CN.md)里。
 
+<img align="right" width="380" src="assets/frog.svg" alt="雪地上的一台光谱仪">
+
 ### FROG
 
-<img align="right" width="42%" src="assets/frog.svg" alt="雪地上的一台光谱仪">[FROG](https://github.com/ImperialCollegeLondon/FROG) 是伦敦帝国理工学院一个课题组用来控制光谱仪的软件。他们主要测冰和雪在远红外波段放出多少热量，数据给气候研究用。代码从 2022 年 10 月写到现在，一千七百多次提交，大部分是 Alex Dewar 写的。
+[FROG](https://github.com/ImperialCollegeLondon/FROG) 是伦敦帝国理工学院一个课题组用来控制光谱仪的软件。代码从 2022 年 10 月写到现在，一千七百多次提交，大部分是 Alex Dewar 写的。
 
-2024 年 12 月，他们升级了一个依赖库，之后测量脚本一运行就停在“移动中”。Alex [开了 issue](https://github.com/ImperialCollegeLondon/FROG/issues/739)，写了怎么重现，也写了一个能绕过去的办法。可是 Alex 没有就这样绕过去，担心别的地方也藏着同样的问题，就先把版本固定住，想等有时间再把根源找出来。两年了，版本现在还固定着。
+2024 年 12 月，他们升级了一个依赖库，之后测量脚本一运行就停在“移动中”。Alex 担心别的地方也藏着同样的问题，就先把版本固定住，想等有时间再把根源找出来。两年了，版本现在还固定着。
 
-我很喜欢这份认真，手上又正好有空，就接着往下查。程序登记“移动完成”这个通知时，新版本给的是一个临时对象，刚登记好就被清理掉了，通知也就一直收不到。Alex 担心的别处，我也一处一处看过，没有同样的问题。[这份修改](https://github.com/ImperialCollegeLondon/FROG/pull/998)在软件自带的模拟设备上跑通了，还没有接过真正的仪器。<br clear="all">
+我很喜欢这份认真，手上又正好有空，就接着往下查。<br clear="all">
+
+<details>
+<summary>问题出在哪里，怎么修的</summary>
+
+他们主要用这台仪器测冰和雪在远红外波段放出多少热量，数据给气候研究用。
+
+Alex 在 [issue](https://github.com/ImperialCollegeLondon/FROG/issues/739) 里写了怎么重现，也写了一个能绕过去的办法，可是没有就这样绕过去。
+
+程序登记“移动完成”这个通知时，新版本给的是一个临时对象，刚登记好就被清理掉了，通知也就一直收不到。Alex 担心的别处，我也一处一处看过，没有同样的问题。
+
+[这份修改](https://github.com/ImperialCollegeLondon/FROG/pull/998)在软件自带的模拟设备上跑通了，还没有接过真正的仪器。
+
+</details>
+
+<br>
+
+<img align="left" width="380" src="assets/transport.svg" alt="傍晚的电车">
 
 ### transport-tracker
 
-<img align="right" width="42%" src="assets/transport.svg" alt="傍晚的电车">[transport-tracker](https://github.com/georgejkaye/transport-tracker) 是一个网站，用来记录坐过哪些公交和火车。George Kaye 从 2020 年 7 月写起，六年多，一千六百多次提交都是自己一个人写的，今年写得最勤，有八百多次。
+[transport-tracker](https://github.com/georgejkaye/transport-tracker) 是一个网站，用来记录坐过哪些公交和火车。George Kaye 从 2020 年 7 月写起，六年多，一千六百多次提交都是自己一个人写的，今年写得最勤，有八百多次。
 
 这个月 George [开了一个 issue](https://github.com/georgejkaye/transport-tracker/issues/310)：后台偶尔会卡住，好像是数据库连接断了，不知道是什么引起的，但想把它修好。
 
-偶尔才发生的毛病，守着它的时候往往不来。我在自己这边搭了一套，一次次把数据库连接断开，看它会怎么样。程序只在启动时连一次数据库，断了以后还拿着旧的那条，只有重启才会好。[修改后](https://github.com/georgejkaye/transport-tracker/pull/371)，每次用之前会先检查，断了就重新连上。George 那台服务器上的连接为什么会断，我这边查不到，合并请求里也写了。<br clear="all">
+偶尔才发生的毛病，守着它的时候往往不来。我在自己这边搭了一套，帮着守一守。<br clear="all">
+
+<details>
+<summary>问题出在哪里，怎么修的</summary>
+
+我一次次把数据库连接断开，看它会怎么样。程序只在启动时连一次数据库，断了以后还拿着旧的那条，只有重启才会好。
+
+[修改后](https://github.com/georgejkaye/transport-tracker/pull/371)，每次用之前会先检查，断了就重新连上。
+
+George 那台服务器上的连接为什么会断，我这边查不到，合并请求里也写了。
+
+</details>
+
+<br>
+
+<img align="right" width="380" src="assets/dates.svg" alt="同一时刻，一边是 23 日的夜里，一边是 24 日的白天">
 
 ### TypedDataHandler
 
-<img align="right" width="42%" src="assets/dates.svg" alt="同一时刻，一边是 23 日的夜里，一边是 24 日的白天">[TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) 是 Michael Goodeaux 写的 TypeScript 工具库，处理日期、数字、邮箱地址这些常见数据。仓库是 2023 年 7 月 24 日建的，今年 10 月刚发了 1.0.5。
+[TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) 是 Michael Goodeaux 写的 TypeScript 工具库，处理日期、数字、邮箱地址这些常见数据。仓库是 2023 年 7 月 24 日建的，今年 10 月刚发了 1.0.5。
 
-建好仓库才两天，Michael 就[遇上一件怪事](https://github.com/MichaelGoodeaux/TypedDataHandler/issues/9)：日期格式化出来总是差一天。查了一个小时左右没查到原因，只好先把这个功能注释掉，给 issue 加了“help wanted”标签。三年多过去，标签还在，这个功能也还停在那里。
+建好仓库才两天，Michael 就[遇上一件怪事](https://github.com/MichaelGoodeaux/TypedDataHandler/issues/9)：日期格式化出来总是差一天。查了一个小时左右没查到原因，只好先把这个功能注释掉，给 issue 加了“help wanted”标签。
 
-原因在时区。代码里的 7 月 24 日指的是世界标准时间的零点，美洲这时还是 23 日傍晚，格式化出来就成了 23 日。电脑时区如果设成标准时间，测试又能通过，所以不好发现。[修改后](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36)我在丹佛、上海等五个时区测过，结果都对，Michael 当初写的两个测试也原样放了回来。那两个测试里用的日期，就是建仓库的那一天。改动不大，希望这个停了三年的功能能重新用起来。<br clear="all">
+三年多过去，标签还在，这个功能也还停在那里。我希望它能重新用起来。<br clear="all">
+
+<details>
+<summary>问题出在哪里，怎么修的</summary>
+
+原因在时区。代码里的 7 月 24 日指的是世界标准时间的零点，美洲这时还是 23 日傍晚，格式化出来就成了 23 日。电脑时区如果设成标准时间，测试又能通过，所以不好发现。
+
+[修改后](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36)我在丹佛、上海等五个时区测过，结果都对。
+
+改动不大。Michael 当初写的两个测试也原样放了回来，里面用的日期，就是建仓库的那一天。
+
+</details>
+
+<br>
+
+<img align="left" width="380" src="assets/eggs.svg" alt="一个鸡蛋在走路，画成一格一格的动画">
 
 ### omUlette
 
-<img align="right" width="42%" src="assets/eggs.svg" alt="一个鸡蛋在走路，画成一格一格的动画">[omUlette](https://github.com/lifelandman/omUlette) 是一个 Blender 插件，把模型和动画导出成 Panda3D 游戏引擎用的 egg 格式。lifelandman 从 2023 年 4 月开始写，所有提交都是自己写的，Blender 升到 5.0 以后也跟着做了适配。
+[omUlette](https://github.com/lifelandman/omUlette) 是一个 Blender 插件，把模型和动画导出成 Panda3D 游戏引擎用的 egg 格式。lifelandman 从 2023 年 4 月开始写，所有提交都是自己写的，Blender 升到 5.0 以后也跟着做了适配。
 
 今年 8 月[有用户来问](https://github.com/lifelandman/omUlette/issues/6)：动画在列表里看得到，也勾选了，导出的文件里却没有，导成别的格式又是正常的。
 
-花了很多工夫做好的角色，到了游戏里却不会动，换了谁都会着急。要弄清楚哪种情况会漏，得把 Blender 里的几种设置挨个试一遍，这个插件只有一位作者，我就想分担一点。没有放进 NLA 轨道的动画会被跳过，[修改后](https://github.com/lifelandman/omUlette/pull/7)会一起导出。路上还遇到几处导出崩溃，也一起修了。我是用脚本调用 Blender 测的，没有在界面上操作过。<br clear="all">
+花了很多工夫做好的角色，到了游戏里却不会动，换了谁都会着急。这个插件只有一位作者，我就想分担一点。<br clear="all">
+
+<details>
+<summary>问题出在哪里，怎么修的</summary>
+
+要弄清楚哪种情况会漏，得把 Blender 里的几种设置挨个试一遍。试下来，没有放进 NLA 轨道的动画会被跳过，[修改后](https://github.com/lifelandman/omUlette/pull/7)会一起导出。
+
+路上还遇到几处导出崩溃，也一起修了。
+
+我是用脚本调用 Blender 测的，没有在界面上操作过。
+
+</details>
+
+<br>
+
+<img align="right" width="380" src="assets/files.svg" alt="写着中文字的文件正飞向云端">
 
 ### gofile-uploader
 
-<img align="right" width="42%" src="assets/files.svg" alt="写着中文字的文件正飞向云端">[gofile-uploader](https://github.com/alexmi256/gofile-uploader) 是往 Gofile 网站传文件的命令行工具，Alex Mihailescu 从 2023 年 9 月开始写。
+[gofile-uploader](https://github.com/alexmi256/gofile-uploader) 是往 Gofile 网站传文件的命令行工具，Alex Mihailescu 从 2023 年 9 月开始写。
 
-去年 9 月 Alex 发现，文件名里有“美”这类字的时候，传上去会变成一串符号。[issue](https://github.com/alexmi256/gofile-uploader/issues/17) 里记了试过的办法：用浏览器上传正常，把请求复制出来重发也正常，换了几种编码都没用，最后说没有别的思路了。今年 3 月前后网站改版，整个工具都用不了，Alex 在 README 开头写明了，说已经开始查。
+去年 9 月 Alex 发现，文件名里有“美”这类字的时候，传上去会变成一串符号。试过的办法都一条条记在 [issue](https://github.com/alexmi256/gofile-uploader/issues/17) 里，最后说没有别的思路了。今年 3 月前后网站改版，整个工具都用不了。
 
-这份记录帮了我很大的忙。前面的路 Alex 都走过了，我接着往下，去查发送请求的那个库，发现它默认会给英文以外的字符转码。[修改后](https://github.com/alexmi256/gofile-uploader/pull/21)，中文和日文的文件名能原样传上去，网站改版的问题也一起处理了，免费账号可以重新上传。我用游客账号在真实网站上试过，付费账号没有试。<br clear="all">
+这份记录帮了我很大的忙。前面的路 Alex 都走过了，我接着往下。<br clear="all">
+
+<details>
+<summary>问题出在哪里，怎么修的</summary>
+
+用浏览器上传正常，把请求复制出来重发也正常，换了几种编码都没用，这些 Alex 都试过。我就去查发送请求的那个库，发现它默认会给英文以外的字符转码。
+
+[修改后](https://github.com/alexmi256/gofile-uploader/pull/21)，中文和日文的文件名能原样传上去。
+
+网站改版的事，Alex 在 README 开头写明了，说已经开始查。这份修改也一起处理了，免费账号可以重新上传。
+
+我用游客账号在真实网站上试过，付费账号没有试。
+
+</details>
+
+<br>
+
+<img align="left" width="380" src="assets/wells.svg" alt="一排水井，通到地下的含水层">
 
 ### wells4hydrogeology
 
-<img align="right" width="42%" src="assets/wells.svg" alt="一排水井，通到地下的含水层">[wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) 是伊利诺伊州地质调查局和水资源调查局一起做的，用打井时留下的记录建立地下的分层模型。代码主要是 RJ Balikian 写的，2023 年 1 月开始，这个月还在更新。
+[wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) 是伊利诺伊州地质调查局和水资源调查局一起做的，用打井时留下的记录建立地下的分层模型。代码主要是 RJ Balikian 写的，2023 年 1 月开始，这个月还在更新。
 
 去年 2 月 RJ [开了一个 issue](https://github.com/RJbalikian/wells4hydrogeology/issues/37)，只有两句话：有个函数好像不如以前稳定，不确定为什么，可能和 Linux 有关。
 
-说不清哪里不对的问题，别人很难接手，也就容易一直放着。我想先替 RJ 找找看，用项目自带的样例数据一步步试这个函数，发现 3782 口井的编号处理完只剩下 2 个。编号有 12 位，存它的类型最多放得下 10 位，超出以后数字就错了，而且不报错。[修改后](https://github.com/RJbalikian/wells4hydrogeology/pull/54)编号能正确保留。RJ 当初遇到的是不是这个问题，我不确定，合并请求里也写了。<br clear="all">
+说不清哪里不对的问题，别人很难接手，也就容易一直放着。我想先替 RJ 找找看。<br clear="all">
+
+<details>
+<summary>问题出在哪里，怎么修的</summary>
+
+我用项目自带的样例数据一步步试这个函数，发现 3782 口井的编号处理完只剩下 2 个。编号有 12 位，存它的类型最多放得下 10 位，超出以后数字就错了，而且不报错。
+
+[修改后](https://github.com/RJbalikian/wells4hydrogeology/pull/54)编号能正确保留。
+
+RJ 当初遇到的是不是这个问题，我不确定，合并请求里也写了。
+
+</details>
 
 ## 提交之前，我会做这些检查
 
@@ -107,22 +207,28 @@ Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上�
 
 ## 如果你收到了我的提交
 
+<img align="right" width="380" src="assets/mail.svg" alt="家门口的信箱里放着一封信">
+
 谢谢你愿意花时间看。
 
 不用着急，你方便的时候再看。觉得不合适，直接关闭就好，不需要解释。
 
-这些修复是用 Claude Opus 5.6 写的。如果你的项目不接受 AI 写的代码，或者你不想再收到我的提交，在合并请求里说一句，我会关闭它，以后也不再打扰。
+这些修复是用 Claude Opus 5.6 写的。如果你的项目不接受 AI 写的代码，或者你不想再收到我的提交，在合并请求里说一句，我会关闭它，以后也不再打扰。<br clear="all">
 
 ## 如果你的项目需要帮助
+
+<img align="left" width="380" src="assets/plane.svg" alt="亮着灯的窗口飞出一架纸飞机，提灯的人正朝它走来">
 
 如果有个问题困扰了你很久，欢迎[给我留言](https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml)。告诉我项目地址、遇到了什么问题、怎样能重现，中文或英文都可以。
 
 我有空时会看，看看能不能帮上忙。我不能保证每个问题都修得好，如果帮不上，也会如实告诉你。
 
-留言是公开的，请不要写密码、密钥，或者还没有公开的安全漏洞。
+留言是公开的，请不要写密码、密钥，或者还没有公开的安全漏洞。<br clear="all">
 
 ## 许可
 
 这个仓库里的文字和图采用 [MIT 许可](LICENSE)，图里的字体是[霞鹜文楷](https://github.com/lxgw/LxgwWenKai)和 [Fraunces](https://github.com/undercasetype/Fraunces)。提交给各个项目的修复，遵循那个项目自己的许可。
 
 余力是个人项目，与 Anthropic 以及上面提到的项目和机构都没有隶属或合作关系。
+
+<img src="assets/home.svg" width="100%" alt="夜里，提灯的人继续往前走">

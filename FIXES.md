@@ -2,15 +2,27 @@
 
 [中文](FIXES.zh-CN.md) · [Back to the front page](README.md)
 
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/village-dark.svg">
+  <img src="assets/village-light.svg" width="100%" alt="Many small houses on a hillside, all with their lights on, and someone walking between them with a lantern">
+</picture>
+</p>
+
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2013. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
 As of December 30, 2026, there are 46 fixes in 24 projects. All of them are still waiting for their maintainers, and none has been merged, so “with the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+
+Open a project to read its story and what I fixed.
 
 [For research](#for-research) · [For communities, everyday life and home](#for-communities-everyday-life-and-home) · [For games, web pages and small devices](#for-games-web-pages-and-small-devices) · [Command line and developer tools](#command-line-and-developer-tools) · [Please look twice at these](#please-look-twice-at-these)
 
 ## For research
 
-### FROG
+<p><img src="assets/research.svg" width="100%" alt="Snow, an observatory and Saturn, with a spectrometer in front"></p>
+
+<details>
+<summary><b>FROG</b>: spectrometer software from Imperial College London, four years of work by Alex Dewar and colleagues</summary>
 
 The spectrometer software from Imperial College London. The story of the measurement scripts that stopped is on the [front page](README.md#frog).
 
@@ -19,7 +31,10 @@ I met two more problems while testing. If a device failed to open once, the “R
 Pull requests [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) · [#999](https://github.com/ImperialCollegeLondon/FROG/pull/999) · [#1000](https://github.com/ImperialCollegeLondon/FROG/pull/1000)<br>
 <sub>Tested only with the simulated devices that come with the software, not with a real instrument.</sub>
 
-### wells4hydrogeology
+</details>
+
+<details>
+<summary><b>wells4hydrogeology</b>: a tool from Illinois for modelling layers underground, by RJ Balikian for almost four years</summary>
 
 The Illinois tool for modelling layers underground. The story of the well numbers is on the [front page](README.md#wells4hydrogeology).
 
@@ -28,7 +43,10 @@ The code was already meant to accept tables directly, but doing so gave an error
 Pull requests [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) · [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55)<br>
 <sub>Tested only on Linux with one set of package versions. The statewide data has not been run.</sub>
 
-### vscode-igorpro
+</details>
+
+<details>
+<summary><b>vscode-igorpro</b>: an editor extension for Igor Pro that fujidana has written for more than four years</summary>
 
 Igor Pro is software that scientists use to analyse data and draw graphs. fujidana wrote this extension for VS Code, with highlighting, completion and syntax checks. It is not an official product. In more than four years it has had over 200 commits, nearly all of them fujidana's own.
 
@@ -37,7 +55,10 @@ The extension didn't recognise functions whose parameters are spread over severa
 Pull request [#93](https://github.com/fujidana/vscode-igorpro/pull/93)<br>
 <sub>Not tried in a running VS Code, and not compared with Igor Pro itself.</sub>
 
-### libtmpl
+</details>
+
+<details>
+<summary><b>libtmpl</b>: a library of mathematical functions, by ryanmaguire for almost six years</summary>
 
 A library of mathematical functions in C that needs nothing but a C compiler. It grew out of tools for processing radio data from the Cassini spacecraft. ryanmaguire has worked on it for almost six years, with more than 3,600 commits, over 1,100 of them this year.
 
@@ -46,9 +67,14 @@ A library of mathematical functions in C that needs nothing but a C compiler. It
 Pull requests [#42](https://github.com/ryanmaguire/libtmpl/pull/42) · [#43](https://github.com/ryanmaguire/libtmpl/pull/43) · [#44](https://github.com/ryanmaguire/libtmpl/pull/44) · [#45](https://github.com/ryanmaguire/libtmpl/pull/45) · [#46](https://github.com/ryanmaguire/libtmpl/pull/46)<br>
 <sub>The ARM part was tested in an emulator, not on real hardware. SPARC has not been tested.</sub>
 
+</details>
+
 ## For communities, everyday life and home
 
-### DonnerstagBot
+<p><img src="assets/community.svg" width="100%" alt="A street with people chatting, a tram going by, and a house with servers inside"></p>
+
+<details>
+<summary><b>DonnerstagBot</b>: the Thursday bot, written by two people</summary>
 
 The bot from the top of the [front page](README.md). Two people wrote it, and it was last updated this November.
 
@@ -57,7 +83,10 @@ Besides the daily restart, I fixed three things. Slash commands only worked if t
 Pull request [#2](https://github.com/Diamomond/DonnerstagBot/pull/2)<br>
 <sub>Tested with simulated dates and messages, never connected to the real Discord.</sub>
 
-### GreekBot
+</details>
+
+<details>
+<summary><b>GreekBot</b>: the bot of a community learning Greek, by guard3 for more than five years</summary>
 
 The Discord bot of a community of people from all over the world who are learning Greek. It helps with moderation, roles and activity levels. guard3 has been writing it from scratch for more than five years, without a ready-made bot library.
 
@@ -68,7 +97,10 @@ While testing I found three more. The star count was sometimes one too high. Exp
 Pull requests [#12](https://github.com/guard3/GreekBot/pull/12) · [#13](https://github.com/guard3/GreekBot/pull/13) · [#14](https://github.com/guard3/GreekBot/pull/14) · [#15](https://github.com/guard3/GreekBot/pull/15)<br>
 <sub>Tested against a local server that imitates Discord, never connected to the real one. GCC 14 still can't compile it.</sub>
 
-### transport-tracker
+</details>
+
+<details>
+<summary><b>transport-tracker</b>: a website for keeping track of buses and trains, by George Kaye for more than six years</summary>
 
 The website for keeping track of buses and trains. The story of the lost database connection is on the [front page](README.md#transport-tracker).
 
@@ -77,7 +109,10 @@ The other fix is about verification emails. The first request worked, and every 
 Pull requests [#371](https://github.com/georgejkaye/transport-tracker/pull/371) · [#372](https://github.com/georgejkaye/transport-tracker/pull/372)<br>
 <sub>The Docker setup has not been tested. While the database is unreachable, a request can wait for about ten seconds.</sub>
 
-### gofile-uploader
+</details>
+
+<details>
+<summary><b>gofile-uploader</b>: a tool for uploading files to Gofile, by Alex Mihailescu for more than three years</summary>
 
 The command line tool for Gofile. The story of the file names and the change to the site is on the [front page](README.md#gofile-uploader).
 
@@ -86,7 +121,10 @@ The same pull request fixes a few smaller things: the retry setting had no effec
 Pull request [#21](https://github.com/alexmi256/gofile-uploader/pull/21)<br>
 <sub>On the real site it was only tried with guest accounts, not with a paid one.</sub>
 
-### homelab
+</details>
+
+<details>
+<summary><b>homelab</b>: everything behind dezeroku's servers at home, more than three years of it</summary>
 
 Everything behind dezeroku's servers at home: one group for everyday services, one for backups, and a small machine that lets a USB printer print over the network. After more than three years and about 600 commits, all of it is public in this repository.
 
@@ -95,16 +133,24 @@ Everything behind dezeroku's servers at home: one group for everyday services, o
 Pull request [#62](https://github.com/dezeroku/homelab/pull/62)<br>
 <sub>Tested only in a virtual machine, not with a real disk. The full wipe has not been run.</sub>
 
+</details>
+
 ## For games, web pages and small devices
 
-### omUlette
+<p><img src="assets/play.svg" width="100%" alt="Blocky pigs, an egg out walking, a tilted web page, and a chip with a lotus on it"></p>
+
+<details>
+<summary><b>omUlette</b>: an add-on that exports from Blender to Panda3D, by lifelandman for more than three years</summary>
 
 The add-on that exports from Blender to Panda3D. The story of the missing animations is on the [front page](README.md#omulette).
 
 Pull request [#7](https://github.com/lifelandman/omUlette/pull/7)<br>
 <sub>Tested by running Blender from scripts, not through its interface. If several armatures share one action, it is still exported only for the first.</sub>
 
-### trains_tweaks
+</details>
+
+<details>
+<summary><b>trains_tweaks</b>: a Minecraft mod that Partonetrain has worked on for two years</summary>
 
 A Minecraft mod that makes many hard-coded rules of the game adjustable, which is useful for people who build modpacks. Partonetrain has worked on it for two years, and all of its 100 or so commits are their own.
 
@@ -113,7 +159,10 @@ In April last year Partonetrain [opened an issue](https://github.com/Partonetrai
 Pull request [#14](https://github.com/Partonetrain/trains_tweaks/pull/14)<br>
 <sub>Tested on a real NeoForge server. The Fabric version compiles but was not run. The command now also removes items lying on the ground.</sub>
 
-### getActualClientRect
+</details>
+
+<details>
+<summary><b>getActualClientRect</b>: a small library by serranocirrus that works out where an element on a web page really is</summary>
 
 Once an element on a web page has been rotated or scaled, the browser has no direct way to tell you where it really is and what shape it has. serranocirrus wrote this small library in 2023 to work that out. The README says that development is paused, though there were still commits this October.
 
@@ -122,7 +171,10 @@ Once an element on a web page has been rotated or scaled, the browser has no dir
 Pull request [#10](https://github.com/serranocirrus/getActualClientRect/pull/10)<br>
 <sub>Tested only in Chrome, not in Firefox or Safari. A few unusual layouts give a worse result than before, as the pull request explains.</sub>
 
-### arrowpack
+</details>
+
+<details>
+<summary><b>arrowpack</b>: a bundler for websites that redstarbird started in 2022</summary>
 
 A bundler for websites, still in beta. redstarbird started it in April 2022 and has made more than 180 commits this year.
 
@@ -131,7 +183,10 @@ In August redstarbird [found](https://github.com/redstarbird/arrowpack/issues/11
 Pull request [#161](https://github.com/redstarbird/arrowpack/pull/161)<br>
 <sub>Tested on Linux. The WebAssembly version was not built, and there is no automated test.</sub>
 
-### LotusRpc
+</details>
+
+<details>
+<summary><b>LotusRpc</b>: lets a computer call functions on a microcontroller, by Timon Zijnge for four years</summary>
 
 It lets a program on a computer call functions on a microcontroller. You describe the interface once, and the code for both sides is generated, without dynamic memory. Timon Zijnge started it in November 2022 and has updated it every year since.
 
@@ -140,7 +195,10 @@ This November Timon [found](https://github.com/tzijnge/LotusRpc/issues/310) that
 Pull request [#328](https://github.com/tzijnge/LotusRpc/pull/328)<br>
 <sub>With Clang, two tests fail on my side, with or without this change.</sub>
 
-### qt-ts-tools
+</details>
+
+<details>
+<summary><b>qt-ts-tools</b>: a tool for Qt translation files, by Alexandre Leblanc for almost three years</summary>
 
 A command line tool for Qt translation files that can merge, sort and extract them. Alexandre Leblanc has been writing it alone for almost three years.
 
@@ -149,9 +207,14 @@ A command line tool for Qt translation files that can merge, sort and extract th
 Pull request [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)<br>
 <sub>Compared on 300 randomly generated files, where all places are the same before and after sorting.</sub>
 
+</details>
+
 ## Command line and developer tools
 
-### whitespace-format
+<p><img src="assets/tools.svg" width="100%" alt="A workbench with a terminal, a lantern, papers and tools"></p>
+
+<details>
+<summary><b>whitespace-format</b>: a tool that cleans up extra spaces, by David Pal for almost four years</summary>
 
 It cleans up extra spaces and empty lines in code. David Pal has worked on it for almost four years, and all 341 commits are David's own.
 
@@ -160,7 +223,10 @@ Both problems only happen on Windows. One was [reported by a user](https://githu
 Pull requests [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)<br>
 <sub>Not tested on a real Windows computer. #76 was tested with Wine.</sub>
 
-### rstcheck-core
+</details>
+
+<details>
+<summary><b>rstcheck-core</b>: a library that checks documents, looked after since 2013</summary>
 
 A library that checks reStructuredText documents, including the code inside them. Steven Myint started it in 2013, and Christian Riedel has maintained it since 2022.
 
@@ -169,7 +235,10 @@ One false alarm was [reported back in 2016](https://github.com/rstcheck/rstcheck
 Pull requests [#127](https://github.com/rstcheck/rstcheck-core/pull/127) · [#128](https://github.com/rstcheck/rstcheck-core/pull/128)<br>
 <sub>The documentation tests that need internet access can't run on my side.</sub>
 
-### docker-image-cleaner
+</details>
+
+<details>
+<summary><b>docker-image-cleaner</b>: a disk cleaning tool from the JupyterHub community, around since 2018</summary>
 
 A tool from the JupyterHub community that removes old images when a server's disk is nearly full. yuvipanda wrote the first version in 2018, and Erik Sundell, Min RK and others have looked after it since.
 
@@ -178,7 +247,10 @@ In June 2023 a maintainer [noticed](https://github.com/jupyterhub/docker-image-c
 Pull requests [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) · [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194)<br>
 <sub>Not tested on a real cluster. The difference the maintainer saw was larger than the one I could reproduce, so there may be other causes as well.</sub>
 
-### zserio-cpp17
+</details>
+
+<details>
+<summary><b>zserio-cpp17</b>: a C++ code generator that four people have written for more than two years</summary>
 
 Zserio is a language for describing data formats, and this project generates C++17 code from it. Four people have done most of the work, over more than two years.
 
@@ -187,7 +259,10 @@ Zserio is a language for describing data formats, and this project generates C++
 Pull requests [#157](https://github.com/ndsev/zserio-cpp17/pull/157) · [#158](https://github.com/ndsev/zserio-cpp17/pull/158)<br>
 <sub>The check was not run on the language tests. Warnings that were hidden before may show up there.</sub>
 
-### jparse
+</details>
+
+<details>
+<summary><b>jparse</b>: a JSON parser by Cody Boone Ferguson and Landon Curt Noll</summary>
 
 A JSON parser in C. Cody Boone Ferguson and Landon Curt Noll began writing it in 2022, originally for the International Obfuscated C Code Contest (IOCCC).
 
@@ -196,7 +271,10 @@ What to do with data that isn't valid UTF-8 is discussed in [an issue](https://g
 Pull requests [#80](https://github.com/xexyl/jparse/pull/80) · [#81](https://github.com/xexyl/jparse/pull/81) · [#82](https://github.com/xexyl/jparse/pull/82) · [#83](https://github.com/xexyl/jparse/pull/83)<br>
 <sub>The companion tool jstrencode was not changed, and jparse may reject some of its output.</sub>
 
-### lzip-go
+</details>
+
+<details>
+<summary><b>lzip-go</b>: lzip compression written in Go by Shun Sakai</summary>
 
 The lzip compression format written in Go. Shun Sakai started it in April 2024.
 
@@ -205,7 +283,10 @@ Nobody had reported these four problems. I came across them while comparing it w
 Pull requests [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](https://github.com/sorairolake/lzip-go/pull/181) · [#182](https://github.com/sorairolake/lzip-go/pull/182) · [#183](https://github.com/sorairolake/lzip-go/pull/183)<br>
 <sub>#181 changes one behaviour: when decompressing a file without the .lz extension, .out is added to the new name.</sub>
 
-### log4js-appender-cloudwatch
+</details>
+
+<details>
+<summary><b>log4js-appender-cloudwatch</b>: a plugin that sends logs to AWS, by Filip Seman for almost three years</summary>
 
 A plugin that sends the logs of Node.js programs to AWS CloudWatch. Filip Seman started it in January 2024 and released 0.6.2 a few days ago.
 
@@ -214,7 +295,10 @@ In November 2024 a user [first thanked the author](https://github.com/xseman/log
 Pull request [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)<br>
 <sub>Tested with a local imitation of the service, never connected to the real AWS.</sub>
 
-### TypedDataHandler
+</details>
+
+<details>
+<summary><b>TypedDataHandler</b>: a TypeScript library by Michael Goodeaux</summary>
 
 The TypeScript library. The story of the missing day is on the [front page](README.md#typeddatahandler).
 
@@ -223,7 +307,10 @@ The other fix is for importing it after installing from npm, which failed becaus
 Pull requests [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) · [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37)<br>
 <sub>Dates are read as UTC by default, following the original tests. Michael may prefer local time.</sub>
 
-### utilities
+</details>
+
+<details>
+<summary><b>utilities</b>: small tools that Roger Whitcomb has collected over ten years</summary>
 
 Tools that Roger Whitcomb wrote for personal use, collected over ten years and more than 2,100 commits. There are Windows batch files, and there is a calculator you can write programs in. The README says that most were made because Roger needed them, and that others may find them useful too.
 
@@ -231,6 +318,8 @@ In January 2024 Roger [found](https://github.com/rlwhitcomb/utilities/issues/648
 
 Pull request [#862](https://github.com/rlwhitcomb/utilities/pull/862)<br>
 <sub>On my side the full test run stops at a step unrelated to this change. Run separately, the tests pass.</sub>
+
+</details>
 
 ## Please look twice at these
 
