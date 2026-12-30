@@ -22,10 +22,20 @@ Open a project to read its story and what I fixed.
 <p><img src="assets/research.svg" width="100%" alt="Snow, an observatory and Saturn, with a spectrometer in front"></p>
 
 <details>
-<summary><b>FROG</b>: spectrometer software from Imperial College London, four years of work by Alex Dewar and colleagues</summary>
+<summary><a id="frog"></a><b>FROG</b>: spectrometer software from Imperial College London, four years of work by Alex Dewar and colleagues</summary>
 <br>
 
-The spectrometer software from Imperial College London. The story of the measurement scripts that stopped is on the [front page](README.md#frog).
+<p><img src="assets/frog.svg" width="400" alt="A spectrometer standing on the snow"></p>
+
+A research group at Imperial College London controls a spectrometer with it. In December 2024 they upgraded a dependency, and scripts began to stop at the “moving” step. Alex worried the same problem was hiding elsewhere and pinned the old version until there was time to look. It is still pinned.
+
+I liked that care, and I had the time, so I kept looking.
+
+The group mostly uses the instrument to measure how much heat ice and snow give off in the far infrared, for climate research. The software has more than 1,700 commits, most of them by Alex.
+
+In [the issue](https://github.com/ImperialCollegeLondon/FROG/issues/739), Alex describes how to reproduce the problem, along with a workaround, but didn't settle for the workaround.
+
+When the program signs up to be told that a move has finished, the new version hands over a temporary object, which is cleaned up right away, so the message never arrives. I also went through the other places Alex was worried about, and none of them has the same problem.
 
 I met two more problems while testing. If a device failed to open once, the “Run” button stayed grey until the program was restarted. Opening an empty script, or one in the wrong format, caused an error without any explanation.
 
@@ -35,10 +45,20 @@ Pull requests [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) · 
 </details>
 
 <details>
-<summary><b>wells4hydrogeology</b>: a tool from Illinois for modelling layers underground, by RJ Balikian for almost four years</summary>
+<summary><a id="wells4hydrogeology"></a><b>wells4hydrogeology</b>: a tool from Illinois for modelling layers underground, by RJ Balikian for almost four years</summary>
 <br>
 
-The Illinois tool for modelling layers underground. The story of the well numbers is on the [front page](README.md#wells4hydrogeology).
+<p><img src="assets/wells.svg" width="400" alt="A row of wells reaching down to the groundwater"></p>
+
+Two Illinois state surveys use the records kept when wells are drilled to model the layers underground. In February last year RJ [opened an issue](https://github.com/RJbalikian/wells4hydrogeology/issues/37) of just two sentences: a function no longer seemed as consistent as before, and the reason was unclear.
+
+When it is hard to say what is wrong, it is hard for anyone else to pick up. I wanted to have a first look for RJ.
+
+I went through the function step by step with the sample data that comes with the project. Of 3,782 wells, only 2 different numbers were left afterwards. The numbers have 12 digits, the type they were stored in holds 10 at most, and there was no error message.
+
+[With the change](https://github.com/RJbalikian/wells4hydrogeology/pull/54), the numbers stay as they are.
+
+I am not sure this is what RJ saw at the time, and the pull request says so.
 
 The code was already meant to accept tables directly, but doing so gave an error, and well locations supplied separately were ignored without a message. Both work with the change.
 
@@ -87,12 +107,20 @@ Pull request [#56](https://github.com/moritzshore/rswap/pull/56)<br>
 </details>
 
 <details>
-<summary><b>black-holes.org</b>: a site by scientists who study black holes, with a lesson from 2013</summary>
+<summary><a id="black-holes"></a><b>black-holes.org</b>: a site by scientists who study black holes, with a lesson from 2013</summary>
 <br>
 
 <p><img src="assets/mirror.svg" width="400" alt="An astronaut sends a flash of light to a mirror, and it comes back"></p>
 
-SXS is a group of scientists who simulate black holes and gravitational waves. Their site has lessons on relativity for everyone, and Leo C. Stein, Michael Boyle and others look after it, with 175 commits this year. Part of the animation in the lesson from 2013 could not be seen on a phone. That story is on the [front page](README.md#black-holes).
+SXS is a group of scientists who simulate black holes and gravitational waves. Their site has lessons on relativity for everyone, and Leo C. Stein, Michael Boyle and others look after it, with 175 commits this year.
+
+One of them, from 2013, has an animation made in Flash, which browsers no longer play. In February last year Leo added a player just to bring it back to life.
+
+In a window as narrow as a phone, part of the animation was out of sight. I wanted to help with that last bit.
+
+The lesson is about how “at the same time” can mean different things to different people. Readers press a button and watch one picture after another. An astronaut sends a flash of light to a mirror and it comes back, while a second astronaut flies past. For the first, the two of them pass each other just as the light reaches the mirror. For the second, one of these things happens before the other.
+
+The text on the page wraps to fit a phone, but the width and height of the animation were fixed. [With the change](https://github.com/sxs-collaboration/www_black-holes_org/pull/565), it shrinks with the screen and stays the same size on a computer.
 
 I first made only the outer frame smaller. The scrollbar went away, but the animation inside was as big as before. It fits now that the fixed width and height are gone from the player as well. It is still the player that Leo added.
 
@@ -134,10 +162,20 @@ Pull requests [#12](https://github.com/guard3/GreekBot/pull/12) · [#13](https:/
 </details>
 
 <details>
-<summary><b>transport-tracker</b>: a website for keeping track of buses and trains, by George Kaye for more than six years</summary>
+<summary><a id="transport-tracker"></a><b>transport-tracker</b>: a website for keeping track of buses and trains, by George Kaye for more than six years</summary>
 <br>
 
-The website for keeping track of buses and trains. The story of the lost database connection is on the [front page](README.md#transport-tracker).
+<p><img src="assets/transport.svg" width="400" alt="A tram in the evening"></p>
+
+A website for remembering the buses and trains you have taken. All 1,600 or so commits are George’s own. This month George [wrote](https://github.com/georgejkaye/transport-tracker/issues/310) that the backend sometimes stops, perhaps because the database connection closed, and that the reason was unclear.
+
+A problem like that rarely shows up while you watch. I set up a copy of my own to help keep watch.
+
+I cut the database connection again and again to see what would happen. The program connects only once, when it starts. After losing that connection it keeps holding on to the old one, and only a restart helps.
+
+[With the change](https://github.com/georgejkaye/transport-tracker/pull/371), it checks the connection before each use and reconnects if it has to.
+
+What closes the connection on George's server I can't tell from here, and the pull request says so.
 
 The other fix is about verification emails. The first request worked, and every request after that gave an error.
 
@@ -147,10 +185,20 @@ Pull requests [#371](https://github.com/georgejkaye/transport-tracker/pull/371) 
 </details>
 
 <details>
-<summary><b>gofile-uploader</b>: a tool for uploading files to Gofile, by Alex Mihailescu for more than three years</summary>
+<summary><a id="gofile-uploader"></a><b>gofile-uploader</b>: a tool for uploading files to Gofile, by Alex Mihailescu for more than three years</summary>
 <br>
 
-The command line tool for Gofile. The story of the file names and the change to the site is on the [front page](README.md#gofile-uploader).
+<p><img src="assets/files.svg" width="400" alt="Files with Chinese characters on them, flying up to a cloud"></p>
+
+A command line tool for uploading files to Gofile. In September last year Alex noticed that a character like 美 in a file name turned into a string of symbols. [The issue](https://github.com/alexmi256/gofile-uploader/issues/17) lists everything that was tried, until Alex was out of ideas.
+
+Those notes helped me a great deal. Alex had already covered the first part of the way, and I went on from there.
+
+Uploading from a browser worked, copying the browser's request and sending it again worked, and several encodings did not. Alex had tried all of that, so I looked at the library that sends the request, and found that it encodes non-English characters by default.
+
+[With the change](https://github.com/alexmi256/gofile-uploader/pull/21), Chinese and Japanese names arrive as they are.
+
+Around March this year the site changed and the whole tool stopped working. Alex had written about it at the top of the README, and had started looking into it. The same pull request deals with that too, so free accounts can upload again.
 
 The same pull request fixes a few smaller things: the retry setting had no effect, empty files caused an error, and leaving the log setting empty created a file called None.
 
@@ -188,12 +236,18 @@ Pull request [#22](https://github.com/umajho/bangumi-eprt/pull/22)<br>
 </details>
 
 <details>
-<summary><b>ITH2Ome</b>: a VS Code extension for reading ITHome, by Tai-Zhou for more than five years</summary>
+<summary><a id="ith2ome"></a><b>ITH2Ome</b>: a VS Code extension for reading ITHome, by Tai-Zhou for more than five years</summary>
 <br>
 
 <p><img src="assets/news.svg" width="400" alt="Four pages on a line, and a swallow bringing back number 30"></p>
 
-ITHome is a Chinese technology news site, and this extension opens it in VS Code. Besides the news it has rankings, comments and a calendar, and it even shows how many days you have signed in. Tai-Zhou started it in May 2021, has written all of its 80 or so commits, and updated it again this October. The story that went missing after one click too many is on the [front page](README.md#ith2ome).
+ITHome is a Chinese technology news site, and this extension opens it in VS Code. Its README calls it a special edition for slacking off. Besides the news it has rankings, comments and a calendar, and it even shows how many days you have signed in. Tai-Zhou started it in May 2021, has written all of its 80 or so commits, and updated it again this October.
+
+When the network is slow, it is hard not to click “Load more” again. When you did, a story went missing and a second button appeared. Slacking off is meant to be a rest, and I didn’t want something so small to spoil it.
+
+Each click first took the last item off the list, which was the “Load more” button. If you clicked again before the next page arrived, the last item was a story, so the story was taken off. The extension also remembered having shown it, and would not accept it when it came again.
+
+[With the change](https://github.com/Tai-Zhou/ITH2Ome/pull/13), a page is requested only once, and the button goes away when the page has arrived. Extra clicks while you wait do no harm.
 
 The same change tidies up a few other things. After a refresh, older results that arrive late no longer end up in the new list. An empty page ends the list normally. After a network error, you can click again to retry.
 
@@ -203,16 +257,18 @@ Pull request [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)<br>
 </details>
 
 <details>
-<summary><b>novel-look-ts</b>: an extension for reading novels in VS Code, by ytx222 for more than five years</summary>
+<summary><a id="novel-look-ts"></a><b>novel-look-ts</b>: an extension for reading novels in VS Code, by ytx222 for more than five years</summary>
 <br>
+
+<p><img src="assets/bookmark.svg" width="400" alt="New pages have been added to a book, and the red bookmark is still in its place"></p>
 
 An extension for reading novels in VS Code. It splits a book into chapters and remembers where you stopped. ytx222 started it in September 2021, more than five years ago, and updated it again a few days ago.
 
 In June 2023 ytx222 left [a note in the code](https://github.com/ytx222/novel-look-ts/blob/914800310c1362c8e548e8f206ade5021ba96a0f/src/webView.ts#L333): one type was too complicated for the compiler to work out, so it was set to never for the time being. Reading is not affected, but if someone changes this part later and passes the wrong data, the compiler won't say so. I found the question interesting too, and after a few attempts there was a way to write it that the compiler understands. ytx222 had also left a line there as an example of a mistake. The compiler now recognises it as one.
 
-<p><img src="assets/bookmark.svg" width="400" alt="New pages have been added to a book, and the red bookmark is still in its place"></p>
+ytx222 took that small change and [wrote back](https://github.com/ytx222/novel-look-ts/pull/3), not having expected an AI to take an interest in the project in 2026. Many thanks, and something more useful would be even better. I answered that there is a real person taking an interest, and that the AI is the helper I brought along.
 
-What ytx222 wrote back after merging it, and how I found the second problem, is on the [front page](README.md#novel-look-ts).
+I thought the reply was fair, so I went back and used the extension the way a reader would. When you follow a serial, the book keeps growing. I took one with two chapters, read to the middle of the second, and added a third to the end of the file. The new chapter was in the table of contents, but “next chapter” told me I had reached the last one. When I closed the book and opened it again, I was back at chapter one.
 
 There were two reasons for losing your place in a serial. The shelf already had the new copy, but the reader still had the old one open, so the new chapter could not be reached. And the number that identifies a book was worked out from all of its text, so it changed with every new chapter and no longer matched. Now the extension first checks whether the earlier text is the same. If it is, you stay where you were.
 
@@ -224,12 +280,20 @@ Pull requests [#3](https://github.com/ytx222/novel-look-ts/pull/3) (merged) · [
 </details>
 
 <details>
-<summary><b>valkyrie-themes</b>: the themes of R/a/dio, an internet radio station, looked after for almost three years</summary>
+<summary><a id="valkyrie-themes"></a><b>valkyrie-themes</b>: the themes of R/a/dio, an internet radio station, looked after for almost three years</summary>
 <br>
 
 <p><img src="assets/airwaves.svg" width="400" alt="Four DJs with headphones sit in a row behind a mixing desk"></p>
 
-Visitors to R/a/dio can choose a theme, light or dark, and there is one each for Christmas, New Year and Halloween. ixces, Wessie, Vin and others have worked on them since February 2024, with around 460 commits. The photos on the staff page that wouldn’t line up are on the [front page](README.md#valkyrie-themes).
+Visitors to R/a/dio can choose a theme, light or dark, and there is one each for Christmas, New Year and Halloween. ixces, Wessie, Vin and others have worked on them since February 2024, with around 460 commits.
+
+The staff page shows the DJs row by row. At some window widths, the two on the right of the first row stood higher than the two on the left.
+
+The last update was the day before I came by. I wanted to help straighten the pictures.
+
+One line of the style sheet moves the photos up, so that the rows are not too far apart. I first tried taking it out. The first row lined up, but the second dropped and the third dropped further. So the line was needed. It just started from the wrong photo.
+
+The page looks at the width of the column when it arranges the photos, but at the width of the whole window when it moves them up. [With the change](https://github.com/R-a-dio/valkyrie-themes/pull/28), it uses the same width for both. If four fit in a row, it starts from the fifth.
 
 In a window 1,280 pixels wide, the two on the right of the first row stood 24 pixels higher. Taking out that line of the style sheet moved the second row down by 24 pixels and the third by 48. With the change, the first row lines up and the other two are where they were.
 
@@ -258,10 +322,20 @@ Pull request [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49)<br>
 <p><img src="assets/play.svg" width="100%" alt="Blocky pigs, an egg out walking, a tilted web page, and a chip with a lotus on it"></p>
 
 <details>
-<summary><b>omUlette</b>: an add-on that exports from Blender to Panda3D, by lifelandman for more than three years</summary>
+<summary><a id="omulette"></a><b>omUlette</b>: an add-on that exports from Blender to Panda3D, by lifelandman for more than three years</summary>
 <br>
 
-The add-on that exports from Blender to Panda3D. The story of the missing animations is on the [front page](README.md#omulette).
+<p><img src="assets/eggs.svg" width="400" alt="An egg going for a walk, drawn frame by frame"></p>
+
+A Blender add-on that exports models and animations for the Panda3D game engine. This August [a user asked](https://github.com/lifelandman/omUlette/issues/6) why an animation that was ticked for export was missing from the file.
+
+When you have put a lot of work into a character and it won’t move in the game, anyone would be frustrated. The add-on has a single author, and I wanted to take on some of that.
+
+lifelandman has written every commit, including the work to keep up with Blender 5.0.
+
+Finding out which cases go wrong means trying one Blender setup after another. It turned out that animations that had not been placed on an NLA track were being skipped. [With the change](https://github.com/lifelandman/omUlette/pull/7), they are exported too.
+
+I also fixed a few crashes I met along the way.
 
 Pull request [#7](https://github.com/lifelandman/omUlette/pull/7)<br>
 <sub>Tested by running Blender from scripts, not through its interface. If several armatures share one action, it is still exported only for the first.</sub>
@@ -282,7 +356,7 @@ Pull request [#14](https://github.com/Partonetrain/trains_tweaks/pull/14)<br>
 </details>
 
 <details>
-<summary><b>getActualClientRect</b>: a small library by serranocirrus that works out where an element on a web page really is</summary>
+<summary><a id="getactualclientrect"></a><b>getActualClientRect</b>: a small library by serranocirrus that works out where an element on a web page really is</summary>
 <br>
 
 Once an element on a web page has been rotated or scaled, the browser has no direct way to tell you where it really is and what shape it has. serranocirrus wrote this small library in 2023 to work that out. The README says that development is paused, though there were still commits this October.
@@ -308,14 +382,22 @@ Pull request [#161](https://github.com/redstarbird/arrowpack/pull/161)<br>
 </details>
 
 <details>
-<summary><b>LotusRpc</b>: lets a computer call functions on a microcontroller, by Timon Zijnge for four years</summary>
+<summary><a id="lotusrpc"></a><b>LotusRpc</b>: lets a computer call functions on a microcontroller, by Timon Zijnge for four years</summary>
 <br>
 
-It lets a program on a computer call functions on a microcontroller. You describe the interface once, and the code for both sides is generated, without dynamic memory. Timon Zijnge started it in November 2022 and has updated it every year since.
+<p><img src="assets/lotus-letter.svg" width="400" alt="A paper boat carries a letter across a lotus pond"></p>
+
+It lets a program on a computer call functions on a microcontroller. You describe the interface once, and the code for both sides is generated, without dynamic memory. Timon Zijnge started it in November 2022 and has updated it every year since. There is a little flower next to its name 🌼.
 
 This November Timon [found](https://github.com/tzijnge/LotusRpc/issues/310) that the generated code doesn't compile when a parameter has the same name as its function. The cause, an example and the possible solutions were all in the issue, and only the time to do it was missing. I followed the first of them. The hard part was worked out by Timon.
 
-Timon wrote back and showed me how to run the checks on my own copy first, which I did for the next three changes. That story is on the [front page](README.md#lotusrpc). Besides id and writer, I found one more name that clashes, server, and fixed it too.
+Some checks failed on [my first change](https://github.com/tzijnge/LotusRpc/pull/328). Timon thanked me and showed me how to run them all on my own copy first. I did that for the next three.
+
+I mentioned two more names with the same trouble, and Timon asked me to file them separately. [The second change](https://github.com/tzijnge/LotusRpc/pull/332) takes care of them, and of one more I found later, server.
+
+I came across two more while using it. If you ask the chip for 5 minus 3 and write the 3 first, [it receives 3 minus 5](https://github.com/tzijnge/LotusRpc/pull/333), and neither side complains. If you send a word with an accent, such as “héllo”, [the last letter is lost](https://github.com/tzijnge/LotusRpc/pull/334) and what follows is read wrongly.
+
+Changes from outside always got stuck on one check that needs a secret key. Timon said the settings would be changed so that this stops happening.
 
 Pull requests [#328](https://github.com/tzijnge/LotusRpc/pull/328) · [#332](https://github.com/tzijnge/LotusRpc/pull/332) · [#333](https://github.com/tzijnge/LotusRpc/pull/333) · [#334](https://github.com/tzijnge/LotusRpc/pull/334)<br>
 <sub>For the first change two Clang tests failed with or without the patch. On Timon’s advice I ran the checks for the next three on my fork first. When I sent them the macOS jobs were still waiting and SonarQube lacked authorisation.</sub>
@@ -340,8 +422,10 @@ Pull request [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)<br>
 <p><img src="assets/tools.svg" width="100%" alt="A workbench with a terminal, a lantern, papers and tools"></p>
 
 <details>
-<summary><b>prettierd</b>: a code formatting plugin for Sublime Text, by hyrious for almost five years</summary>
+<summary><a id="prettierd"></a><b>prettierd</b>: a code formatting plugin for Sublime Text, by hyrious for almost five years</summary>
 <br>
+
+<p><img src="assets/two-lines.svg" width="400" alt="Two small houses side by side on a hill, each with a lit window, and someone walking up with a lantern"></p>
 
 A plugin that formats code with Prettier in Sublime Text. hyrious found the existing plugin too slow and wrote this one in February 2022, almost five years ago.
 
@@ -370,7 +454,7 @@ Pull request [#8](https://github.com/arcann/config_wrangler/pull/8)<br>
 </details>
 
 <details>
-<summary><b>whitespace-format</b>: a tool that cleans up extra spaces, by David Pal for almost four years</summary>
+<summary><a id="whitespace-format"></a><b>whitespace-format</b>: a tool that cleans up extra spaces, by David Pal for almost four years</summary>
 <br>
 
 It cleans up extra spaces and empty lines in code. David Pal has worked on it for almost four years, and all 341 commits are David's own.
@@ -422,7 +506,7 @@ Pull requests [#157](https://github.com/ndsev/zserio-cpp17/pull/157) · [#158](h
 </details>
 
 <details>
-<summary><b>jparse</b>: a JSON parser by Cody Boone Ferguson and Landon Curt Noll</summary>
+<summary><a id="jparse"></a><b>jparse</b>: a JSON parser by Cody Boone Ferguson and Landon Curt Noll</summary>
 <br>
 
 A JSON parser in C. Cody Boone Ferguson and Landon Curt Noll began writing it in 2022, originally for the International Obfuscated C Code Contest (IOCCC).
@@ -465,10 +549,20 @@ Pull request [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)
 </details>
 
 <details>
-<summary><b>TypedDataHandler</b>: a TypeScript library by Michael Goodeaux</summary>
+<summary><a id="typeddatahandler"></a><b>TypedDataHandler</b>: a TypeScript library by Michael Goodeaux</summary>
 <br>
 
-The TypeScript library. The story of the missing day is on the [front page](README.md#typeddatahandler).
+<p><img src="assets/dates.svg" width="400" alt="The same moment: the night of the 23rd on one side, the day of the 24th on the other"></p>
+
+A TypeScript library for dates, numbers and email addresses. Two days after starting it, Michael [ran into something odd](https://github.com/MichaelGoodeaux/TypedDataHandler/issues/9): formatted dates were always a day off. After about an hour without an answer, Michael commented the function out and added the label “help wanted”.
+
+Three years later the label is still there. I hope the function can be used again.
+
+The cause is the time zone. In the code, July 24 means midnight UTC, and in the Americas that is still the evening of the 23rd, so the 23rd is what comes out. On a computer set to UTC the tests pass, which makes it hard to notice.
+
+I checked [the change](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) in five time zones, including Denver and Shanghai, and the results are right.
+
+It is a small change. Michael's two original tests are back just as they were, and the date they use is the very day the repository was created.
 
 The other fix is for importing it after installing from npm, which failed because the path in package.json didn't match where the file is. People will be able to use it once Michael publishes a new version.
 

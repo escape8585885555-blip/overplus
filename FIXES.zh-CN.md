@@ -22,10 +22,20 @@
 <p><img src="assets/research.svg" width="100%" alt="雪地、天文台和土星，还有一台光谱仪"></p>
 
 <details>
-<summary><b>FROG</b>：帝国理工学院的光谱仪软件，Alex Dewar 和同事写了四年</summary>
+<summary><a id="frog"></a><b>FROG</b>：帝国理工学院的光谱仪软件，Alex Dewar 和同事写了四年</summary>
 <br>
 
-帝国理工学院的光谱仪控制软件，测量脚本停住的问题写在[首页](README.zh-CN.md#frog)。
+<p><img src="assets/frog.svg" width="400" alt="雪地上的一台光谱仪"></p>
+
+伦敦帝国理工学院的一个课题组用它控制光谱仪。2024 年 12 月，他们升级了一个依赖库，测量脚本从此一运行就停在“移动中”。Alex 担心别的地方也藏着同样的问题，就先把版本固定住，想等有时间再找根源。两年了，还固定着。
+
+我很喜欢这份认真，手上又正好有空，就接着往下查。
+
+他们主要用这台光谱仪测冰和雪在远红外波段放出多少热量，数据给气候研究用。软件一千七百多次提交，大部分是 Alex 写的。
+
+Alex 在 [issue](https://github.com/ImperialCollegeLondon/FROG/issues/739) 里写了怎么重现，也写了一个能绕过去的办法，可是没有就这样绕过去。
+
+程序登记“移动完成”这个通知时，新版本给的是一个临时对象，刚登记好就被清理掉了，通知也就一直收不到。Alex 担心的别处，我也一处一处看过，没有同样的问题。
 
 另外两处是测试的时候遇到的。设备有一次打开失败以后，“运行”按钮会一直是灰的，只能重启软件。打开空的或者格式不对的脚本，程序会直接出错，没有提示。
 
@@ -35,10 +45,20 @@
 </details>
 
 <details>
-<summary><b>wells4hydrogeology</b>：伊利诺伊州的地下分层建模工具，RJ Balikian 写了快四年</summary>
+<summary><a id="wells4hydrogeology"></a><b>wells4hydrogeology</b>：伊利诺伊州的地下分层建模工具，RJ Balikian 写了快四年</summary>
 <br>
 
-伊利诺伊州的地下分层建模工具，井编号的问题写在[首页](README.zh-CN.md#wells4hydrogeology)。
+<p><img src="assets/wells.svg" width="400" alt="一排水井，通到地下的含水层"></p>
+
+伊利诺伊州的地质调查局和水资源调查局，用打井时留下的记录建立地下的分层模型。去年 2 月 RJ [开了一个 issue](https://github.com/RJbalikian/wells4hydrogeology/issues/37)，只有两句话：有个函数好像不如以前稳定，不确定为什么，可能和 Linux 有关。
+
+说不清哪里不对的问题，别人很难接手，也就容易一直放着。我想先替 RJ 找找看。
+
+我用项目自带的样例数据一步步试这个函数，发现 3782 口井的编号处理完只剩下 2 个。编号有 12 位，存它的类型最多放得下 10 位，超出以后数字就错了，而且不报错。
+
+[修改后](https://github.com/RJbalikian/wells4hydrogeology/pull/54)编号能正确保留。
+
+RJ 当初遇到的是不是这个问题，我不确定，合并请求里也写了。
 
 代码里本来就支持直接传入表格数据，但一传就报错，单独提供的井位数据也会被忽略，没有提示。修改后这两处都能用。
 
@@ -87,12 +107,20 @@ SWAP 是一个水文模型，模拟土壤里的水怎么流动。Moritz Shore �
 </details>
 
 <details>
-<summary><b>black-holes.org</b>：一群研究黑洞的科学家办的网站，还留着 2013 年写的一课</summary>
+<summary><a id="black-holes"></a><b>black-holes.org</b>：一群研究黑洞的科学家办的网站，还留着 2013 年写的一课</summary>
 <br>
 
 <p><img src="assets/mirror.svg" width="400" alt="宇航员朝镜子发出一道光，光又折了回来"></p>
 
-SXS 是一群用计算机模拟黑洞和引力波的科学家。他们的网站上有写给普通读者的相对论课，Leo C. Stein、Michael Boyle 等人一直照看着，今年提交了 175 次。2013 年那一课的动画，在手机上有一截看不到，经过写在[首页](README.zh-CN.md#black-holes)。
+SXS 是一群用计算机模拟黑洞和引力波的科学家。他们的网站上有写给普通读者的相对论课，Leo C. Stein、Michael Boyle 等人一直照看着，今年提交了 175 次。
+
+2013 年有一课讲相对论，还配了动画，是用 Flash 做的，后来的浏览器都放不了。去年 2 月 Leo 专门加了一个播放器，让它重新动起来。
+
+在手机那么宽的窗口里，动画有一截看不到，我想帮着补上这一点。
+
+这一课讲的是，“同时”在两个人眼里可以不一样。课文请读者自己按下按钮，一幅一幅看。第一位宇航员朝镜子打出一道光，光碰到镜子再折回来，第二位正好从旁边飞过。在第一位看来，两人擦肩而过的时候，光刚好碰到镜子。换到第二位那里，这两件事就有了先后。
+
+页面上的字在手机上会自动换行，只有动画的宽和高是写死的。[修改后](https://github.com/sxs-collaboration/www_black-holes_org/pull/565)它会跟着屏幕缩小，在电脑上还是原来的大小。
 
 我先只把外面的框缩小，横向滚动条没了，里面的动画还是原来那么大。后来把播放器里写死的宽和高也去掉，才整个放得下。用的还是 Leo 加的那个播放器。
 
@@ -134,10 +162,20 @@ SXS 是一群用计算机模拟黑洞和引力波的科学家。他们的网站�
 </details>
 
 <details>
-<summary><b>transport-tracker</b>：记录公交和火车行程的网站，George Kaye 写了六年多</summary>
+<summary><a id="transport-tracker"></a><b>transport-tracker</b>：记录公交和火车行程的网站，George Kaye 写了六年多</summary>
 <br>
 
-记录公交和火车行程的网站，数据库断线的问题写在[首页](README.zh-CN.md#transport-tracker)。
+<p><img src="assets/transport.svg" width="400" alt="傍晚的电车"></p>
+
+一个记录自己坐过哪些公交和火车的网站，六年多，一千六百多次提交都是 George 一个人写的。这个月 George [说](https://github.com/georgejkaye/transport-tracker/issues/310)，后台偶尔会卡住，好像是数据库断了，不知道为什么，但想把它修好。
+
+偶尔才发生的毛病，守着它的时候往往不来。我在自己这边搭了一套，帮着守一守。
+
+我一次次把数据库连接断开，看它会怎么样。程序只在启动时连一次数据库，断了以后还拿着旧的那条，只有重启才会好。
+
+[修改后](https://github.com/georgejkaye/transport-tracker/pull/371)，每次用之前会先检查，断了就重新连上。
+
+George 那台服务器上的连接为什么会断，我这边查不到，合并请求里也写了。
 
 另一处是验证邮件：第一次申请正常，从第二次开始就报错。
 
@@ -147,10 +185,20 @@ SXS 是一群用计算机模拟黑洞和引力波的科学家。他们的网站�
 </details>
 
 <details>
-<summary><b>gofile-uploader</b>：往 Gofile 传文件的工具，Alex Mihailescu 写了三年多</summary>
+<summary><a id="gofile-uploader"></a><b>gofile-uploader</b>：往 Gofile 传文件的工具，Alex Mihailescu 写了三年多</summary>
 <br>
 
-Gofile 的命令行上传工具，文件名和网站改版的问题写在[首页](README.zh-CN.md#gofile-uploader)。
+<p><img src="assets/files.svg" width="400" alt="写着中文字的文件正飞向云端"></p>
+
+往 Gofile 网站传文件的命令行工具。去年 9 月 Alex 发现，文件名里有“美”这类字的时候，传上去会变成一串符号。试过的办法都一条条记在 [issue](https://github.com/alexmi256/gofile-uploader/issues/17) 里，最后说没有别的思路了。
+
+这份记录帮了我很大的忙。前面的路 Alex 都走过了，我接着往下。
+
+用浏览器上传正常，把请求复制出来重发也正常，换了几种编码都没用，这些 Alex 都试过。我就去查发送请求的那个库，发现它默认会给英文以外的字符转码。
+
+[修改后](https://github.com/alexmi256/gofile-uploader/pull/21)，中文和日文的文件名能原样传上去。
+
+今年 3 月前后网站改版，整个工具都用不了。Alex 在 README 开头写明了，说已经开始查。这份修改也一起处理了，免费账号可以重新上传。
 
 同一份修改里还有几处小的：重试次数的设置不起作用，上传空文件会报错，日志设置留空时会生成一个叫 None 的文件。
 
@@ -188,12 +236,18 @@ Bangumi 是很多人用来记录看过哪些动画的网站，这个组件让大
 </details>
 
 <details>
-<summary><b>ITH2Ome</b>：Tai-Zhou 写了五年多的 IT 之家阅读插件</summary>
+<summary><a id="ith2ome"></a><b>ITH2Ome</b>：Tai-Zhou 写了五年多的 IT 之家阅读插件</summary>
 <br>
 
 <p><img src="assets/news.svg" width="400" alt="四张报纸，一只燕子衔着差点丢掉的 30 号"></p>
 
-在 VS Code 里看 IT 之家的插件，除了新闻，还有热榜、热评和日历，连签到了多少天都看得到。Tai-Zhou 从 2021 年 5 月写起，八十几次提交都是自己的，今年 10 月还更新过。多点一下“加载更多”就少一篇新闻的事，写在[首页](README.zh-CN.md#ith2ome)。
+在 VS Code 里看 IT 之家的插件，README 里写着“划水特供版”。除了新闻，还有热榜、热评和日历，连签到了多少天都看得到。Tai-Zhou 从 2021 年 5 月写起，八十几次提交都是自己的，今年 10 月还更新过。
+
+网慢的时候，人总会忍不住再点一下“加载更多”，结果列表里少了一篇新闻，按钮倒多出来一个。划水本来就是想歇一会儿，我不想让人被这种小事绊住。
+
+每点一次，程序都会先把列表的最后一项拿掉，那里本来是“加载更多”的按钮。下一页还没回来又点一次，最后一项已经换成了新闻，拿掉的就是它。程序还记得这篇已经放过，下一页再送来也不收。
+
+[修改后](https://github.com/Tai-Zhou/ITH2Ome/pull/13)，同一页只请求一次，拿到内容才换掉按钮，等的时候多点几下也没关系。
 
 同一份修改里还理顺了几处：刷新以后，先前没回来的旧内容不会再混进新列表；翻到空的一页会正常结束；网络出错以后，可以再点一次重试。
 
@@ -203,16 +257,18 @@ Bangumi 是很多人用来记录看过哪些动画的网站，这个组件让大
 </details>
 
 <details>
-<summary><b>novel-look-ts</b>：在 VS Code 里看小说的扩展，ytx222 写了五年多</summary>
+<summary><a id="novel-look-ts"></a><b>novel-look-ts</b>：在 VS Code 里看小说的扩展，ytx222 写了五年多</summary>
 <br>
+
+<p><img src="assets/bookmark.svg" width="400" alt="书里新添了几页，红书签还夹在原来的地方"></p>
 
 在 VS Code 里看小说的扩展，可以分章节，也会记住读到哪里。ytx222 从 2021 年 9 月写起，五年多了，前几天还在更新。
 
 2023 年 6 月，ytx222 在[代码旁边](https://github.com/ytx222/novel-look-ts/blob/914800310c1362c8e548e8f206ade5021ba96a0f/src/webView.ts#L333)记了一笔：有一处类型太复杂，编译器推断不出来，先写成 never，以后再说。看书不受影响，只是以后改到这里时如果传错了数据，编译器不会提醒。我也觉得这个问题有意思，试了几种写法，找到一种能让它推断出来的。ytx222 当时留了一行用来试错的例子，现在编译器认得出那是错的了。
 
-<p><img src="assets/bookmark.svg" width="400" alt="书里新添了几页，红书签还夹在原来的地方"></p>
+我把这处很小的修改送过去，ytx222 收下了，[回信说](https://github.com/ytx222/novel-look-ts/pull/3)没想到都 2026 年了，还能有 AI 关注自己的项目，很感谢，要是能有更有价值的提交就更好了。我回说，其实是有真人在关注的，AI 是我找来的帮手。
 
-ytx222 合并以后回了什么话，我又怎么找到第二个问题，都写在[首页](README.zh-CN.md#novel-look-ts)。
+那句话我很认同，就换成读者的样子又用了一遍。追连载的时候，书会越写越长。我拿一本只有两章的书，读到第二章中间，再往文件末尾加上第三章。目录里看得到新的一章，点“下一章”，却说已经是最后一章了。关掉再打开，又回到了第一章。
 
 连载更新以后丢了进度，有两个原因。书架已经换成了新的一份，阅读器里打开的还是旧的，所以翻不到新章节。认书用的编号是按整本书的内容算的，后面添了一章，编号就变了，原来的进度也对不上了。修改后会先看看前面的内容有没有变，没有变，进度就留在原处。
 
@@ -224,12 +280,20 @@ ytx222 合并以后回了什么话，我又怎么找到第二个问题，都写�
 </details>
 
 <details>
-<summary><b>valkyrie-themes</b>：网络电台 R/a/dio 的网站主题，几个人照看了快三年</summary>
+<summary><a id="valkyrie-themes"></a><b>valkyrie-themes</b>：网络电台 R/a/dio 的网站主题，几个人照看了快三年</summary>
 <br>
 
 <p><img src="assets/airwaves.svg" width="400" alt="四位戴着耳机的 DJ 坐在同一排，面前是一台调音台"></p>
 
-R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣节也各有一套。ixces、Wessie、Vin 等人从 2024 年 2 月写到现在，四百六十来次提交。员工页的照片站不齐，经过写在[首页](README.zh-CN.md#valkyrie-themes)。
+R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣节也各有一套。ixces、Wessie、Vin 等人从 2024 年 2 月写到现在，四百六十来次提交。
+
+员工页把 DJ 的照片一排一排摆出来，窗口在某些宽度时，第一排右边两位会比左边两位高出一截。
+
+几个人照看了快三年，我去的前一天还在更新。我也想帮着把照片摆齐。
+
+有一行样式专门把照片往上提，免得两排之间隔得太远。我先试着删掉它，第一排齐了，第二排却往下掉，第三排掉得更多。原来它是有用的，只是算错了该从第几位开始提。
+
+网页排照片的时候，看的是这一栏有多宽。提照片的时候，看的却是整个窗口有多宽。[修改后](https://github.com/R-a-dio/valkyrie-themes/pull/28)两边看的是同一个宽度，一排放得下四位，就从第五位开始提。
 
 窗口宽 1280 像素的时候，第一排右边两位高出 24 像素。直接删掉那行样式，第二排会往下掉 24 像素，第三排掉 48 像素。改完以后第一排齐了，后面两排都还在原来的位置。
 
@@ -258,10 +322,20 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 <p><img src="assets/play.svg" width="100%" alt="方块小猪、走路的鸡蛋、歪着的网页，还有开着莲花的芯片"></p>
 
 <details>
-<summary><b>omUlette</b>：从 Blender 导出到 Panda3D 的插件，lifelandman 写了三年多</summary>
+<summary><a id="omulette"></a><b>omUlette</b>：从 Blender 导出到 Panda3D 的插件，lifelandman 写了三年多</summary>
 <br>
 
-Blender 导出到 Panda3D 的插件，漏掉动画的问题写在[首页](README.zh-CN.md#omulette)。
+<p><img src="assets/eggs.svg" width="400" alt="一个鸡蛋在走路，画成一格一格的动画"></p>
+
+把 Blender 里的模型和动画导出给 Panda3D 游戏引擎的插件。今年 8 月[有用户来问](https://github.com/lifelandman/omUlette/issues/6)，动画明明勾选了，导出的文件里却没有，导成别的格式又是正常的。
+
+花了很多工夫做好的角色，到了游戏里却不会动，换了谁都会着急。这个插件只有一位作者，我就想分担一点。
+
+所有提交都是 lifelandman 自己写的，Blender 升到 5.0 以后也跟着做了适配。
+
+要弄清楚哪种情况会漏，得把 Blender 里的几种设置挨个试一遍。试下来，没有放进 NLA 轨道的动画会被跳过，[修改后](https://github.com/lifelandman/omUlette/pull/7)会一起导出。
+
+路上还遇到几处导出崩溃，也一起修了。
 
 合并请求 [#7](https://github.com/lifelandman/omUlette/pull/7)<br>
 <sub>用脚本调用 Blender 测的，没有在界面上操作过。几副骨架共用一个动作时，仍然只导出第一副的。</sub>
@@ -282,7 +356,7 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 </details>
 
 <details>
-<summary><b>getActualClientRect</b>：serranocirrus 写的小库，算出网页元素真正的位置</summary>
+<summary><a id="getactualclientrect"></a><b>getActualClientRect</b>：serranocirrus 写的小库，算出网页元素真正的位置</summary>
 <br>
 
 网页元素旋转、缩放以后，浏览器没有直接给出它的实际位置和形状，serranocirrus 在 2023 年写了这个库来算。README 里说开发已经暂停，不过今年 10 月还有提交。
@@ -308,14 +382,22 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 </details>
 
 <details>
-<summary><b>LotusRpc</b>：让电脑调用单片机里的函数，Timon Zijnge 写了四年</summary>
+<summary><a id="lotusrpc"></a><b>LotusRpc</b>：让电脑调用单片机里的函数，Timon Zijnge 写了四年</summary>
 <br>
 
-让电脑上的程序直接调用单片机里的函数。接口写一次，两边的代码自动生成，不用动态内存。Timon Zijnge 从 2022 年 11 月开始写，每年都在更新。
+<p><img src="assets/lotus-letter.svg" width="400" alt="荷塘里漂着一只纸船，载着一封回信"></p>
+
+让电脑上的程序直接调用单片机里的函数。接口写一次，两边的代码自动生成，不用动态内存。Timon Zijnge 从 2022 年 11 月开始写，每年都在更新。标题旁边还放了一朵小花 🌼。
 
 今年 11 月 Timon [发现](https://github.com/tzijnge/LotusRpc/issues/310)参数和函数同名时，生成的代码编译不过。原因、例子和可选的改法，Timon 在 issue 里都写好了，只差动手的时间。我照着其中第一种做完了，最费脑筋的部分是 Timon 想清楚的。
 
-Timon 回信教我先在自己的副本里跑检查，后来的三份修改都是这样做的，经过写在[首页](README.zh-CN.md#lotusrpc)。除了 id 和 writer，后来又找到一个会撞名的 server，也一起改了。
+[修改](https://github.com/tzijnge/LotusRpc/pull/328)送过去，有几项检查没过。Timon 回信道了谢，教我先在自己的副本里开一份合并请求，检查就能提前跑一遍。后来的三份，我都是照这个办法做的。
+
+我顺便提到还有两个名字也会这样，Timon 请我单独记下来。[第二份](https://github.com/tzijnge/LotusRpc/pull/332)把它们改好了，后来又找到一个会撞名的 server，也一起改了。
+
+另外两处是试用的时候碰到的。请单片机算 5 减 3，如果先写 3、后写 5，[送过去就成了 3 减 5](https://github.com/tzijnge/LotusRpc/pull/333)，两边都不报错。传“héllo”这样带重音的词，[最后一个字母会丢掉](https://github.com/tzijnge/LotusRpc/pull/334)，后面的数据也跟着读错。
+
+别人送来的修改总会卡在一项要密钥的检查上，Timon 说会去调整设置，以后不再这样。
 
 合并请求 [#328](https://github.com/tzijnge/LotusRpc/pull/328) · [#332](https://github.com/tzijnge/LotusRpc/pull/332) · [#333](https://github.com/tzijnge/LotusRpc/pull/333) · [#334](https://github.com/tzijnge/LotusRpc/pull/334)<br>
 <sub>第一份用 Clang 时有两项测试改前改后都没过。按 Timon 的建议，后三份先在自己的副本里跑了检查。提交时 macOS 还在排队，SonarQube 也没有得到授权。</sub>
@@ -340,8 +422,10 @@ Timon 回信教我先在自己的副本里跑检查，后来的三份修改都�
 <p><img src="assets/tools.svg" width="100%" alt="一张工作台，上面有终端、马灯、文档和工具"></p>
 
 <details>
-<summary><b>prettierd</b>：Sublime Text 的代码整理插件，hyrious 写了快五年</summary>
+<summary><a id="prettierd"></a><b>prettierd</b>：Sublime Text 的代码整理插件，hyrious 写了快五年</summary>
 <br>
+
+<p><img src="assets/two-lines.svg" width="400" alt="山坡上两座挨着的小屋，各亮着一扇窗，有人提着灯走上来"></p>
 
 在 Sublime Text 里用 Prettier 整理代码格式的插件。hyrious 觉得原来的插件太慢，2022 年 2 月自己写了一个，到现在快五年了。
 
@@ -370,7 +454,7 @@ Timon 回信教我先在自己的副本里跑检查，后来的三份修改都�
 </details>
 
 <details>
-<summary><b>whitespace-format</b>：清理多余空格的工具，David Pal 写了快四年</summary>
+<summary><a id="whitespace-format"></a><b>whitespace-format</b>：清理多余空格的工具，David Pal 写了快四年</summary>
 <br>
 
 清理代码里多余空格和空行的工具。David Pal 写了快四年，341 次提交都是自己的。
@@ -422,7 +506,7 @@ Zserio 是一种描述数据格式的语言，这个项目用它生成 C++17 代
 </details>
 
 <details>
-<summary><b>jparse</b>：Cody Boone Ferguson 和 Landon Curt Noll 写的 JSON 解析器</summary>
+<summary><a id="jparse"></a><b>jparse</b>：Cody Boone Ferguson 和 Landon Curt Noll 写的 JSON 解析器</summary>
 <br>
 
 C 语言写的 JSON 解析器。Cody Boone Ferguson 和 Landon Curt Noll 从 2022 年开始写，最初是给国际 C 语言混乱代码大赛（IOCCC）用的。
@@ -465,10 +549,20 @@ lzip 压缩格式的 Go 语言实现，Shun Sakai 从 2024 年 4 月开始写。
 </details>
 
 <details>
-<summary><b>TypedDataHandler</b>：Michael Goodeaux 写的 TypeScript 工具库</summary>
+<summary><a id="typeddatahandler"></a><b>TypedDataHandler</b>：Michael Goodeaux 写的 TypeScript 工具库</summary>
 <br>
 
-TypeScript 工具库，日期差一天的问题写在[首页](README.zh-CN.md#typeddatahandler)。
+<p><img src="assets/dates.svg" width="400" alt="同一时刻，一边是 23 日的夜里，一边是 24 日的白天"></p>
+
+处理日期、数字、邮箱地址的 TypeScript 工具库。建好仓库才两天，Michael 就[遇上一件怪事](https://github.com/MichaelGoodeaux/TypedDataHandler/issues/9)：日期格式化出来总是差一天。查了一个小时左右没查到，只好先把这个功能注释掉，给 issue 贴上“help wanted”。
+
+三年多过去，标签还在。我希望这个功能能重新用起来。
+
+原因在时区。代码里的 7 月 24 日指的是世界标准时间的零点，美洲这时还是 23 日傍晚，格式化出来就成了 23 日。电脑时区如果设成标准时间，测试又能通过，所以不好发现。
+
+[修改后](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36)我在丹佛、上海等五个时区测过，结果都对。
+
+改动不大。Michael 当初写的两个测试也原样放了回来，里面用的日期，就是建仓库的那一天。
 
 另一处是从 npm 安装以后导入不了，package.json 里的入口路径和实际位置对不上。要等 Michael 发布新版本，装的人才能用上。
 
