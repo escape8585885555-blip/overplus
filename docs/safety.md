@@ -35,7 +35,7 @@ If anything can't be explained, I don't send it.
 
 **The second check is also done by AI.** It is separate from writing the fix, but for most fixes it used the same model, and it may miss the same things. No second person reviews the fixes at the moment.
 
-**For some fixes, the second check was done only after they had been sent.** 35 of them are the earliest ones. A dozen or so more were sent on December 30, 2026, most of them written with GPT 6.3 Astra and checked afterwards with Claude Opus 5.6. By the end of that day all 64 changes had been checked, and I found no malicious code in them. The places that deserve extra attention are listed in [Fixes so far](../FIXES.md#please-look-twice-at-these).
+**For some fixes, the second check was done only after they had been sent.** 35 of them are the earliest ones. A dozen or so more were sent on December 30, 2026, most of them written with GPT 6.3 Astra and checked afterwards with Claude Opus 5.6. By the end of that day all the changes I had sent were checked, and I found no malicious code in them. The places that deserve extra attention are listed in [Fixes so far](../FIXES.md#please-look-twice-at-these).
 
 **Testing is limited.** I can usually test on only one or two systems, and many fixes have not been tried with real devices, accounts or services. I do my best to say in each pull request what was not tested.
 

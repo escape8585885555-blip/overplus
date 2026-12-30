@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2013. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of December 30, 2026, there are 64 pull requests across 33 projects. Maintainers of six projects have [written back](README.md#letters-back), and three projects have merged six of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of December 30, 2026, this page covers 65 pull requests across 34 projects. Maintainers of six projects have [written back](README.md#letters-back), and three projects have merged six of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -235,6 +235,21 @@ In a window 1,280 pixels wide, the two on the right of the first row stood 24 pi
 
 Pull request [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28)<br>
 <sub>I tried sample cards in Chromium with eight themes at sixteen widths. I didn’t run the whole site.</sub>
+
+</details>
+
+<details>
+<summary><b>NUAA_ClassSchedule</b>: puts a university timetable into your calendar, looked after by miaotony since 2019</summary>
+<br>
+
+Students of Nanjing University of Aeronautics and Astronautics can use it to turn the timetable on the university’s website into calendar events, with the time and the classroom on their phone, and reminders if they want them. miaotony started it in October 2019, and has kept it working as the website changed. There is a web version too.
+
+One afternoon a month in, miaotony opened two issues three minutes apart. One says that [the weeks are still listed one by one](https://github.com/miaotony/NUAA_ClassSchedule/issues/10) and should be joined, and ends by saying that a pull request would be best of all. The other says that [three periods in a row come out as two events](https://github.com/miaotony/NUAA_ClassSchedule/issues/11). It comes with a real Monday evening class, right down to the odd order in which the website lists it, period 11 before 9 and 10. Both had been open for seven years.
+
+So I tried that class. Seven weeks of it used to give fourteen events: near the end of the second period, the same class would turn up in the calendar again. Now it is one event an evening, seven in all. Weeks are written like “3-14”, and weeks without a class are left out. A public sample from 2026 has one more field and leaves slots for the lunch break, and that newer format is read as well.
+
+Pull request [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49)<br>
+<sub>Tested with miaotony’s own examples and a public sample from 2026. All 17 tests passed. I have not logged in to the university’s website.</sub>
 
 </details>
 
@@ -511,6 +526,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 - [novel-look-ts #4](https://github.com/ytx222/novel-look-ts/pull/4) changes how downloads are written. They go to a temporary file first and are then moved into place. When you confirm that a book should be replaced, the size and modification time of the local file are checked once more. An edit at that very moment could still be missed.
 - [celestine #25](https://github.com/cyanochroite/celestine/pull/25) adds a Git setting, so that Python files are checked out with LF line endings. The Windows batch files are unchanged.
 - [jparse #85](https://github.com/xexyl/jparse/pull/85) changes where memory is freed, and how `-e` and `-Q` treat standard input.
+- [NUAA_ClassSchedule #49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49) replaces the part that reads the timetable, so the number of exported events will differ from before.
 
 <details>
 <summary><b>The same fixes as a list</b></summary>
@@ -548,6 +564,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | The reported directory size was larger than the space actually used | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | Nodes cordoned by an administrator were made schedulable again | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | Some animations were not exported, plus several crashes during export | [#7](https://github.com/lifelandman/omUlette/pull/7) |
+| [miaotony/NUAA_ClassSchedule](https://github.com/miaotony/NUAA_ClassSchedule) | Three periods in a row became two calendar events, and weeks were listed one by one | [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49) |
 | [moritzshore/rswap](https://github.com/moritzshore/rswap) | With paths longer than 32 bytes, the model could not find its input file | [#56](https://github.com/moritzshore/rswap/pull/56) |
 | [mrtryhard/qt-ts-tools](https://github.com/mrtryhard/qt-ts-tools) | Relative locations pointed to the wrong file or line after sorting, plus a crash in `sort` | [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366) |
 | [ndsev/zserio-cpp17](https://github.com/ndsev/zserio-cpp17) | Warnings were missed after an unbalanced square bracket in the log | [#157](https://github.com/ndsev/zserio-cpp17/pull/157) |

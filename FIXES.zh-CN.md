@@ -11,7 +11,7 @@
 
 这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2013 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-截至 2026 年 12 月 30 日，一共 33 个项目、64 份合并请求。六个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，三个项目合并了六份修改。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+截至 2026 年 12 月 30 日，这里记着 34 个项目、65 份合并请求。六个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，三个项目合并了六份修改。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
 
 点开每个项目，可以看它的故事和我修了什么。
 
@@ -235,6 +235,21 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 
 合并请求 [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28)<br>
 <sub>用样例照片在 Chromium 里试了八套主题、十六种窗口宽度。没有把整个网站跑起来。</sub>
+
+</details>
+
+<details>
+<summary><b>NUAA_ClassSchedule</b>：把南航课表导进日历的工具，miaotony 从 2019 年照看到现在</summary>
+<br>
+
+南京航空航天大学的同学可以用它把教务系统里的课表导成日历，几点上课、在哪间教室，手机上就能看到，也可以自己设提醒。miaotony 从 2019 年 10 月写起，教务系统的页面改过几次，后来都跟上了，还有一个网页版。
+
+开工一个月后的下午，miaotony 隔了三分钟给自己开了两个 issue。一个说[周次还是一个一个列出来的](https://github.com/miaotony/NUAA_ClassSchedule/issues/10)，想合在一起，末尾写着“最好再提个PR呀！”。另一个说[连着上三节的课会被拆成两条](https://github.com/miaotony/NUAA_ClassSchedule/issues/11)，还贴了周一晚上一门课的例子，连教务系统先给第 11 节、再给第 9、10 节的顺序都留着。两个都开了七年。
+
+我就拿这门课来试。原来七周会导出十四条日程，坐在教室里快上完两节了，日历上又冒出同一门课。修改后一晚一条，一共七条。周次也写成了“第3-14周”这样，中间停课的几周不会算进去。2026 年公开的课表样本多了一项内容，午休也占了格子，这种新格式也一起认得了。
+
+合并请求 [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49)<br>
+<sub>用 miaotony 贴的例子和一份 2026 年的公开样本测的，17 项测试都通过了。没有登录过教务系统。</sub>
 
 </details>
 
@@ -511,6 +526,7 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 - [novel-look-ts #4](https://github.com/ytx222/novel-look-ts/pull/4)：改了从网盘下载时写文件的方式。先写进临时文件，再放到书的位置。确认要覆盖以后，写入前会再核对一次本地文件的大小和修改时间，正好在这一瞬间发生的改动还是有可能漏掉。
 - [celestine #25](https://github.com/cyanochroite/celestine/pull/25)：加了一条 Git 设置，取下来的 Python 文件都用 LF 换行。Windows 的批处理文件没有动。
 - [jparse #85](https://github.com/xexyl/jparse/pull/85)：改了释放内存的地方，也改了 `-e` 和 `-Q` 对标准输入的处理。
+- [NUAA_ClassSchedule #49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49)：解析课表的部分换成了新写的，导出的日程条数会和以前不同。
 
 <details>
 <summary><b>按条目列出的清单</b></summary>
@@ -548,6 +564,7 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | 算出的目录大小比实际占用的大 | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | 管理员停用的节点会被程序重新启用 | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | 部分动画没有导出，另修几处导出时的崩溃 | [#7](https://github.com/lifelandman/omUlette/pull/7) |
+| [miaotony/NUAA_ClassSchedule](https://github.com/miaotony/NUAA_ClassSchedule) | 连着上三节的课，在日历里变成两条；周次一个一个列出来 | [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49) |
 | [moritzshore/rswap](https://github.com/moritzshore/rswap) | 路径超过 32 个字节时，模型找不到输入文件 | [#56](https://github.com/moritzshore/rswap/pull/56) |
 | [mrtryhard/qt-ts-tools](https://github.com/mrtryhard/qt-ts-tools) | 排序后，相对位置指向错误的文件或行号；另修排序时的崩溃 | [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366) |
 | [ndsev/zserio-cpp17](https://github.com/ndsev/zserio-cpp17) | 日志里有不成对的方括号时，后面的警告被漏掉 | [#157](https://github.com/ndsev/zserio-cpp17/pull/157) |

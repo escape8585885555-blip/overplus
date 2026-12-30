@@ -158,7 +158,7 @@ David Pal of [whitespace-format](FIXES.md#command-line-and-developer-tools) will
 
 ## Some of the bugs
 
-As of December 30, 2026, I have sent 64 pull requests to 33 projects. Here are nine more of them. The rest are in [Fixes so far](FIXES.md).
+As of December 30, 2026, [Fixes so far](FIXES.md) covers 65 pull requests to 34 projects. Here are nine more of them.
 
 <a id="frog"></a>
 
@@ -463,7 +463,7 @@ Thank you for taking the time to look at it.
 
 There is no hurry. Look at it whenever it suits you. If it isn't right for your project, please just close it. You don't owe me an explanation.
 
-Most of these fixes were written with Claude Opus 5.6, and GPT 6.3 Astra had a part in 15 of them. If your project does not accept code written by AI, or if you would rather not hear from me again, a short note on the pull request is enough. I will close it and won't send any more.<br clear="all">
+Most of these fixes were written with Claude Opus 5.6, and GPT 6.3 Astra had a part in 16 of them. If your project does not accept code written by AI, or if you would rather not hear from me again, a short note on the pull request is enough. I will close it and won't send any more.<br clear="all">
 
 ## If your project needs help
 

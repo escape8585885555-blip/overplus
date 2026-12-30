@@ -12,10 +12,10 @@
 
 ## 已经提交的
 
-33 个项目，64 份合并请求，其中 6 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+34 个项目，65 份合并请求，其中 6 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
 
 <details>
-<summary><b>展开 33 个项目</b></summary>
+<summary><b>展开 34 个项目</b></summary>
 <br>
 
 | 项目 | 原来的问题 |
@@ -53,6 +53,7 @@
 | [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | 连点两次“加载更多”，会少一篇新闻，多一个按钮<br><sub>合并请求 [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)</sub> |
 | [valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | 员工页的 DJ 照片一排四张时，后两张会偏高<br><sub>合并请求 [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28)</sub> |
 | [celestine](https://github.com/cyanochroite/celestine) | 换行的设置和文件对不上，自带的四个测试在部分 Python 版本上跑不起来<br><sub>合并请求 [#25](https://github.com/cyanochroite/celestine/pull/25) · [#26](https://github.com/cyanochroite/celestine/pull/26)</sub> |
+| [NUAA_ClassSchedule](https://github.com/miaotony/NUAA_ClassSchedule) | 连着上三节的课，导进日历会变成两条 [#11](https://github.com/miaotony/NUAA_ClassSchedule/issues/11)<br><sub>合并请求 [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49)</sub> |
 
 有些问题是测试时碰见的，有些是作者回信时提到的。一份合并请求有时会一起改几处，这里只算一份。
 
