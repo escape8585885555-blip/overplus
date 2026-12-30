@@ -193,7 +193,7 @@ Bangumi 是很多人用来记录看过哪些动画的网站，这个组件让大
 <summary><b>ITH2Ome</b>，Tai-Zhou 写的 IT 之家阅读插件</summary>
 <br>
 
-<p><img src="assets/news.svg" width="400" alt="四张新闻卡片依次排好，最后一张旁边有一个翻页按钮"></p>
+<p><img src="assets/news.svg" width="400" alt="四张报纸，一只燕子衔着差点丢掉的 30 号"></p>
 
 我给“最新”一栏准备了两篇新闻，编号 40 和 30。往下翻，还有 20 和 10。趁下一页没回来，我连点了两下“加载更多”。
 

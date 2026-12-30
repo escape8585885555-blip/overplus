@@ -193,7 +193,7 @@ Pull request [#22](https://github.com/umajho/bangumi-eprt/pull/22)<br>
 <summary><b>ITH2Ome</b>, a VS Code extension by Tai-Zhou for reading IT news</summary>
 <br>
 
-<p><img src="assets/news.svg" width="400" alt="Four stories in order, with one button for the next page"></p>
+<p><img src="assets/news.svg" width="400" alt="Four numbered pages, with a swallow carrying the missing page 30"></p>
 
 I gave the news list two stories, numbered 40 and 30, with 20 and 10 on the next page. While I was waiting for that page I asked for more twice.
 

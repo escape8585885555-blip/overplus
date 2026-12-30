@@ -1,22 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="190" viewBox="0 0 400 190" role="img" aria-label="四篇新闻和一个翻页按钮">
-<defs>
-  <clipPath id="panel"><rect width="400" height="190" rx="10"/></clipPath>
-  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f7e3c6"/><stop offset="1" stop-color="#efc898"/></linearGradient>
-</defs>
-<g clip-path="url(#panel)" stroke-linecap="round" stroke-linejoin="round">
-<rect width="400" height="190" fill="url(#sky)"/>
-<rect x="0" y="148" width="400" height="42" rx="0" fill="#ce9264"/><rect x="0" y="153" width="400" height="37" rx="0" fill="#ad6841"/><ellipse cx="192" cy="164" rx="164" ry="5" fill="#713f32" opacity=".45"/><rect x="19" y="31" width="362" height="127" rx="12" fill="#1d383c"/><rect x="26" y="38" width="348" height="113" rx="7" fill="#407e79"/><circle cx="39" cy="48" r="3" fill="#ef8a63"/><circle cx="50" cy="48" r="3" fill="#ffd77e"/><circle cx="61" cy="48" r="3" fill="#84c5ad"/><rect x="163" y="46" width="76" height="4" rx="2" fill="#92c7b8"/>
-<g transform="translate(36 59)">
-<rect x="2" y="3" width="64" height="82" rx="4" fill="#285c58"/><rect x="0" y="0" width="64" height="82" rx="4" fill="#fff9ee"/><rect x="6" y="6" width="52" height="39" rx="2" fill="#e4a365"/><circle cx="19" cy="18" r="7" fill="#fff1ae"/><path d="M6 39L20 25 30 35 42 19 58 36V45H6Z" fill="#bb5039" stroke="none" stroke-width="1"/><rect x="7" y="52" width="48" height="4" rx="2" fill="#1d383c"/><rect x="7" y="61" width="42" height="3" rx="1" fill="#d5b88b"/><rect x="7" y="69" width="29" height="3" rx="1" fill="#d5b88b"/>
-</g>
-<g transform="translate(109 59)">
-<rect x="2" y="3" width="64" height="82" rx="4" fill="#285c58"/><rect x="0" y="0" width="64" height="82" rx="4" fill="#fff9ee"/><rect x="6" y="6" width="52" height="39" rx="2" fill="#94c9bf"/><circle cx="25" cy="18" r="7" fill="#fff1ae"/><path d="M6 39L20 25 30 35 42 19 58 36V45H6Z" fill="#287174" stroke="none" stroke-width="1"/><rect x="7" y="52" width="48" height="4" rx="2" fill="#1d383c"/><rect x="7" y="61" width="42" height="3" rx="1" fill="#d5b88b"/><rect x="7" y="69" width="29" height="3" rx="1" fill="#d5b88b"/>
-</g>
-<g transform="translate(182 59)">
-<rect x="2" y="3" width="64" height="82" rx="4" fill="#285c58"/><rect x="0" y="0" width="64" height="82" rx="4" fill="#fff9ee"/><rect x="6" y="6" width="52" height="39" rx="2" fill="#80aebd"/><circle cx="31" cy="18" r="7" fill="#fff1ae"/><path d="M6 39L20 25 30 35 42 19 58 36V45H6Z" fill="#36576b" stroke="none" stroke-width="1"/><rect x="7" y="52" width="48" height="4" rx="2" fill="#1d383c"/><rect x="7" y="61" width="42" height="3" rx="1" fill="#d5b88b"/><rect x="7" y="69" width="29" height="3" rx="1" fill="#d5b88b"/>
-</g>
-<g transform="translate(255 59)">
-<rect x="2" y="3" width="64" height="82" rx="4" fill="#285c58"/><rect x="0" y="0" width="64" height="82" rx="4" fill="#fff9ee"/><rect x="6" y="6" width="52" height="39" rx="2" fill="#e8c88c"/><circle cx="37" cy="18" r="7" fill="#fff1ae"/><path d="M6 39L20 25 30 35 42 19 58 36V45H6Z" fill="#587f67" stroke="none" stroke-width="1"/><rect x="7" y="52" width="48" height="4" rx="2" fill="#1d383c"/><rect x="7" y="61" width="42" height="3" rx="1" fill="#d5b88b"/><rect x="7" y="69" width="29" height="3" rx="1" fill="#d5b88b"/>
-</g><circle cx="346" cy="99" r="15" fill="#ffd77e"/><path d="M343 93l6 6 -6 6" fill="none" stroke="#1d383c" stroke-width="3"/><path d="M346 111l5 28 5 -9 10 14 5 -4 -10 -13 10 -2Z" fill="#fff9ee" stroke="#1d383c" stroke-width="2"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="190" viewBox="0 0 400 190" role="img" aria-label="四张报纸，一只燕子衔着差点丢掉的 30 号">
+  <defs>
+    <clipPath id="panel"><rect width="400" height="190" rx="10"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#7eb7b2"/><stop offset="1" stop-color="#e0e3c3"/>
+    </linearGradient>
+    <g id="paper" stroke="none">
+      <rect x="-30" width="60" height="59" rx="2" fill="#fff9e9"/>
+      <path d="M-20 44H20M-20 50H7" fill="none" stroke="#d5bf95" stroke-width="2.5" stroke-linecap="round"/>
+      <rect x="-3" y="-7" width="6" height="15" rx="1.8" fill="#bc573b"/>
+      <ellipse cx="10" cy="25" rx="7" ry="11" fill="none" stroke="#1d383c" stroke-width="4"/>
+    </g>
+  </defs>
+  <g clip-path="url(#panel)" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="400" height="190" fill="url(#sky)"/>
+    <path d="M0 156Q52 127 166 163T400 136V190H0Z" fill="#619386"/>
+    <path d="M0 165Q80 190 192 164T400 157V190H0Z" fill="#346e69"/>
+    <path fill="#fae4be" d="M26 161h45v29H26zM307 166h42v24h-42zM363 174h26v16h-26z"/>
+    <path fill="#38585a" d="M59 144h5v15h-5zM336 149h5v15h-5z"/>
+    <path fill="#b95138" d="M18 162l30 -19 31 19zM300 167l28 -18 28 18zM358 175l18 -12 18 12z"/>
+    <path fill="#88543e" d="M42 174h10v16H42zM323 177h9v13h-9z"/>
+    <g fill="none">
+      <path stroke="#28494b" stroke-width="2.5" d="M-8 42Q195 116 408 42"/>
+      <path stroke="#eff1d7" stroke-width="2.4" d="M7 94q11 2 20 -3M9 102q11 2 20 -3M352 29q17 2 32 -6M359 36q16 2 24 -2"/>
+    </g>
+    <g fill="none" stroke="#1d383c" stroke-width="4">
+      <g transform="translate(68 64) rotate(11)">
+        <use xlink:href="#paper"/>
+        <path d="M-7 36V14L-20 29H-3"/>
+      </g>
+      <g transform="translate(154 47) rotate(-13)">
+        <use xlink:href="#paper"/>
+        <path d="M-17 16C-6 9 -1 21 -13 24C0 23 -5 42 -18 34"/>
+      </g>
+      <g transform="translate(243 78) rotate(-3)">
+        <use xlink:href="#paper"/>
+        <path d="M-18 19C-14 9 -1 15 -7 24Q-10 28 -19 36H-5"/>
+      </g>
+      <g transform="translate(333 64) rotate(-10)">
+        <use xlink:href="#paper"/>
+        <path d="M-16 19L-10 14V36M-16 36H-5"/>
+      </g>
+    </g>
+    <g transform="translate(151 39)">
+      <path fill="#1d383c" d="M-4 -3Q-7 -11 -13 -10Q-15 -27 -47 -33Q-31 -21 -30 -13L-68 -22 -42 -5 -69 -1Q-41 10 -20 1Q-8 5 -4 -3Z"/>
+      <path fill="#fff3d6" d="M-6 -2Q-12 8 -30 3Q-16 2 -14 -3Z"/>
+      <circle cx="-10" cy="-6" r="1.4" fill="#fff3d6"/>
+      <path fill="#e6aa53" d="M-6 -5L5 2 -7 -1Z"/>
+    </g>
+  </g>
 </svg>

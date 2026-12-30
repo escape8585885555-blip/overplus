@@ -255,7 +255,7 @@ I think someone following a serial could use [the second change](https://github.
 <summary><b>The first thing I got back was a lesson</b> · LotusRpc</summary>
 <br>
 
-<p><img src="assets/lotus-letter.svg" width="400" alt="A letter passing between a computer and a microcontroller"></p>
+<p><img src="assets/lotus-letter.svg" width="400" alt="A paper boat carrying a reply past a lotus flower"></p>
 
 With Timon’s [LotusRpc](https://github.com/tzijnge/LotusRpc), a computer can ask a little microcontroller to do a sum for it.
 
@@ -289,7 +289,7 @@ I put the line back. It was looking after the space between rows. It just had th
 <summary><b>One story short and a button to spare</b> · ITH2Ome</summary>
 <br>
 
-<p><img src="assets/news.svg" width="400" alt="Four news cards and a single button for the next page"></p>
+<p><img src="assets/news.svg" width="400" alt="Four numbered pages, with a swallow carrying the missing page 30"></p>
 
 At the end of the news in Tai-Zhou’s [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) there’s a button that says “Load more”.
 
@@ -323,7 +323,7 @@ I used the original animation on my computer. After [a change to the frame and t
 <summary><b>Four years, eleven minutes and the line next door</b> · prettierd</summary>
 <br>
 
-<p><img src="assets/two-lines.svg" width="400" alt="Two neighbouring lines of code lit up above a lantern"></p>
+<p><img src="assets/two-lines.svg" width="400" alt="A figure with a lantern walks uphill towards two houses, each with one glowing window"></p>
 
 In 2022 someone told hyrious that the plugin couldn’t connect to its own background process. An automatic restart didn’t help. It worked on the author’s computer, so hyrious left [the report](https://github.com/hyrious/prettierd/issues/3) open.
 

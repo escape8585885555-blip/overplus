@@ -253,7 +253,7 @@ ytx222 写了五年多的 [novel-look-ts](https://github.com/ytx222/novel-look-t
 <summary><b>我去帮忙，先跟作者学了一招</b> · LotusRpc</summary>
 <br>
 
-<p><img src="assets/lotus-letter.svg" width="400" alt="电脑和一块单片机之间有一封回信"></p>
+<p><img src="assets/lotus-letter.svg" width="400" alt="一只纸船载着回信，经过一朵荷花"></p>
 
 Timon 写的 [LotusRpc](https://github.com/tzijnge/LotusRpc) 能让电脑请一块小小的单片机替它算一道题。
 
@@ -287,7 +287,7 @@ Timon 写的 [LotusRpc](https://github.com/tzijnge/LotusRpc) 能让电脑请一�
 <summary><b>少了一篇新闻，多了一个按钮</b> · ITH2Ome</summary>
 <br>
 
-<p><img src="assets/news.svg" width="400" alt="四张新闻卡片，旁边只留了一个翻页按钮"></p>
+<p><img src="assets/news.svg" width="400" alt="四张报纸，一只燕子衔着差点丢掉的 30 号"></p>
 
 在 Tai-Zhou 写的 [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) 里，新闻读到底，有个“加载更多”。
 
@@ -321,7 +321,7 @@ Timon 写的 [LotusRpc](https://github.com/tzijnge/LotusRpc) 能让电脑请一�
 <summary><b>四年多，十一分钟，还有旁边那一行</b> · prettierd</summary>
 <br>
 
-<p><img src="assets/two-lines.svg" width="400" alt="提灯的人抬头看着一同亮起的两行代码"></p>
+<p><img src="assets/two-lines.svg" width="400" alt="提灯的人走上山坡，两座相邻的小屋各亮着一扇窗"></p>
 
 2022 年，有人告诉 hyrious，整理代码的插件连不上它自己的后台程序。hyrious 加了自动重启，没管用。自己这里又碰不到，就把[这条留言](https://github.com/hyrious/prettierd/issues/3)留着。
 

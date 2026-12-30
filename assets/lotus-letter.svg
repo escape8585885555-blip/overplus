@@ -1,13 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="190" viewBox="0 0 400 190" role="img" aria-label="电脑和单片机之间，有一封回信">
-<defs>
-  <clipPath id="panel"><rect width="400" height="190" rx="10"/></clipPath>
-  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f7e3c6"/><stop offset="1" stop-color="#efc99d"/></linearGradient>
-</defs>
-<g clip-path="url(#panel)" stroke-linecap="round" stroke-linejoin="round">
-<rect width="400" height="190" fill="url(#sky)"/>
-<rect x="0" y="151" width="400" height="39" rx="0" fill="#ce9264"/><rect x="0" y="156" width="400" height="34" rx="0" fill="#ad6841"/><ellipse cx="97" cy="163" rx="77" ry="5" fill="#713f32" opacity=".45"/><ellipse cx="316" cy="158" rx="67" ry="5" fill="#713f32" opacity=".45"/><rect x="68" y="132" width="54" height="23" rx="0" fill="#1d383c"/><rect x="44" y="153" width="102" height="8" rx="3" fill="#1d383c"/><rect x="18" y="52" width="154" height="89" rx="8" fill="#1d383c"/><rect x="25" y="59" width="140" height="74" rx="3" fill="#2a5553"/><path d="M39 76l7 6 -7 6M57 82h24M90 82h31M39 101l7 6 -7 6M57 107h43M109 107h39" fill="none" stroke="#84c5ad" stroke-width="4"/><path d="M58 92h58M58 118h73" fill="none" stroke="#ffd77e" stroke-width="3"/><path d="M165 122C228 121 172 165 220 164S225 117 259 117" fill="none" stroke="#1d383c" stroke-width="6"/><rect x="250" y="76" width="124" height="75" rx="6" fill="#287174"/><rect x="244" y="106" width="21" height="23" rx="3" fill="#b6c0ac"/><rect x="284" y="94" width="45" height="39" rx="3" fill="#1d383c"/><circle cx="260" cy="84" r="2.7" fill="#ffd77e"/><circle cx="260" cy="143" r="2.7" fill="#ffd77e"/><circle cx="272" cy="84" r="2.7" fill="#ffd77e"/><circle cx="272" cy="143" r="2.7" fill="#ffd77e"/><circle cx="284" cy="84" r="2.7" fill="#ffd77e"/><circle cx="284" cy="143" r="2.7" fill="#ffd77e"/><circle cx="296" cy="84" r="2.7" fill="#ffd77e"/><circle cx="296" cy="143" r="2.7" fill="#ffd77e"/><circle cx="308" cy="84" r="2.7" fill="#ffd77e"/><circle cx="308" cy="143" r="2.7" fill="#ffd77e"/><circle cx="320" cy="84" r="2.7" fill="#ffd77e"/><circle cx="320" cy="143" r="2.7" fill="#ffd77e"/><circle cx="332" cy="84" r="2.7" fill="#ffd77e"/><circle cx="332" cy="143" r="2.7" fill="#ffd77e"/><circle cx="344" cy="84" r="2.7" fill="#ffd77e"/><circle cx="344" cy="143" r="2.7" fill="#ffd77e"/><circle cx="356" cy="84" r="2.7" fill="#ffd77e"/><circle cx="356" cy="143" r="2.7" fill="#ffd77e"/><circle cx="368" cy="84" r="2.7" fill="#ffd77e"/><circle cx="368" cy="143" r="2.7" fill="#ffd77e"/><path d="M289 92v4m0 35v4" fill="none" stroke="#fff9ee" stroke-width="3"/><path d="M298 92v4m0 35v4" fill="none" stroke="#fff9ee" stroke-width="3"/><path d="M307 92v4m0 35v4" fill="none" stroke="#fff9ee" stroke-width="3"/><path d="M316 92v4m0 35v4" fill="none" stroke="#fff9ee" stroke-width="3"/><path d="M325 92v4m0 35v4" fill="none" stroke="#fff9ee" stroke-width="3"/><circle cx="349" cy="103" r="6" fill="#84c5ad"/><circle cx="349" cy="123" r="6" fill="#ffd77e"/><path stroke-dasharray="4 6" d="M257 45Q294 31 320 63M176 42Q164 23 131 41" fill="none" stroke="#bb5039" stroke-width="2"/>
-<g transform="translate(179 23) rotate(-9 36 23)">
-<rect x="0" y="0" width="70" height="48" rx="5" fill="#bb5039"/><path d="M1 4L35 29 69 4" fill="#f5dfbd" stroke="#fff9ee" stroke-width="3"/><circle cx="35" cy="27" r="6" fill="#df974e"/>
-</g><path d="M286 116q19 -2 21 12Q291 128 286 116M327 116q-19 -2 -20 12Q323 128 327 116" fill="#95c7a1" stroke="none" stroke-width="1"/><path d="M307 99q-13 13 0 28Q320 112 307 99" fill="#f4ac93" stroke="none" stroke-width="1"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="190" viewBox="0 0 400 190" role="img" aria-label="一只纸船载着回信，经过一朵荷花">
+  <defs>
+    <clipPath id="panel"><rect width="400" height="190" rx="10"/></clipPath>
+    <linearGradient id="dawn" x2="0" y2="1">
+      <stop stop-color="#efa37c"/><stop offset="1" stop-color="#fae5c5"/>
+    </linearGradient>
+    <g id="boat">
+      <path fill="#fff9e7" d="M-48 -8 -13 -52 23 -7Z"/>
+      <path fill="#e4c7a1" d="M-13 -52 19 -17 -6 -12Z"/>
+      <g transform="translate(11 -34) rotate(-12)">
+        <rect x="-28" y="-19" width="56" height="38" rx="3" fill="#b64f37"/>
+        <path fill="#ce6446" d="M-28 -17Q-28 -19 -25 -19H25Q28 -19 28 -17L0 2Z"/>
+        <path d="M-27 -17 0 2 27 -17" fill="none" stroke="#f9e7bf" stroke-width="2.5"/>
+        <circle cy="1" r="5" fill="#ffd47e"/>
+      </g>
+      <path fill="#ecd7b2" d="M-62 -32 4 -15 45 0H-44Z"/>
+      <path fill="#fff0d3" d="M-44 0 62 -32 44 0Z"/>
+    </g>
+    <g id="lotus">
+      <path fill="#d57858" d="M0 -44Q-26 -18 0 0Q26 -18 0 -44"/>
+      <path fill="#ffc5a6" d="M0 0Q-37 0 -40 -33Q-6 -32 0 0M0 0Q37 0 40 -33Q6 -32 0 0"/>
+      <path fill="#ed9776" d="M0 0Q-26 -8 -17 -40Q6 -26 0 0"/>
+      <path fill="#ffb091" d="M0 0Q26 -8 17 -40Q-6 -26 0 0"/>
+      <path fill="#d97353" d="M0 0Q-13 -9 0 -26Q13 -9 0 0"/>
+    </g>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="400" height="102" fill="url(#dawn)"/>
+    <circle cx="305" cy="50" r="23" fill="#fff3d6"/>
+    <path fill="#9fb5a0" d="M0 84Q73 36 162 70T311 73Q370 54 400 71V97H0Z"/>
+    <path fill="#649589" d="M0 76Q67 53 152 84T298 85Q360 65 400 74V99H0Z"/>
+    <path fill="#316b69" d="M0 94H400V190H0Z"/>
+    <use xlink:href="#boat" transform="translate(219 132) scale(1 -.76)" opacity=".19"/>
+    <use xlink:href="#lotus" transform="translate(71 144) scale(1 -.72)" opacity=".2"/>
+    <path d="M382 132A35 9 0 1 1 386 128L363 128Z" fill="#244f52" opacity=".65"/>
+    <path d="M382 126A35 9 0 1 1 386 122L363 122Z" fill="#88b296"/>
+    <g stroke="#91b6a0" stroke-width="2.8" stroke-linecap="round" opacity=".76">
+      <path d="M6 116h20m-7 -7h13m59 21h29m-13 -7h21m-8 36h50m59 -12h24m26 7h37m-18 8h37m-50 -60h18"/>
+    </g>
+    <use xlink:href="#lotus" x="71" y="142"/>
+    <use xlink:href="#boat" x="219" y="130"/>
+  </g>
 </svg>
