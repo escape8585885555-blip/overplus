@@ -21,7 +21,7 @@
 
 <p><img src="assets/research.svg" width="100%" alt="雪地、天文台和土星，还有一台光谱仪"></p>
 
-<details>
+<details open>
 <summary><a id="frog"></a><b>FROG</b>：帝国理工学院的光谱仪软件，Alex Dewar 和同事写了四年</summary>
 <br>
 
@@ -321,7 +321,7 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 
 <p><img src="assets/play.svg" width="100%" alt="方块小猪、走路的鸡蛋、歪着的网页，还有开着莲花的芯片"></p>
 
-<details>
+<details open>
 <summary><a id="omulette"></a><b>omUlette</b>：从 Blender 导出到 Panda3D 的插件，lifelandman 写了三年多</summary>
 <br>
 
@@ -548,7 +548,7 @@ lzip 压缩格式的 Go 语言实现，Shun Sakai 从 2024 年 4 月开始写。
 
 </details>
 
-<details>
+<details open>
 <summary><a id="typeddatahandler"></a><b>TypedDataHandler</b>：Michael Goodeaux 写的 TypeScript 工具库</summary>
 <br>
 

@@ -21,7 +21,7 @@ Open a project to read its story and what I fixed.
 
 <p><img src="assets/research.svg" width="100%" alt="Snow, an observatory and Saturn, with a spectrometer in front"></p>
 
-<details>
+<details open>
 <summary><a id="frog"></a><b>FROG</b>: spectrometer software from Imperial College London, four years of work by Alex Dewar and colleagues</summary>
 <br>
 
@@ -321,7 +321,7 @@ Pull request [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49)<br>
 
 <p><img src="assets/play.svg" width="100%" alt="Blocky pigs, an egg out walking, a tilted web page, and a chip with a lotus on it"></p>
 
-<details>
+<details open>
 <summary><a id="omulette"></a><b>omUlette</b>: an add-on that exports from Blender to Panda3D, by lifelandman for more than three years</summary>
 <br>
 
@@ -548,7 +548,7 @@ Pull request [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)
 
 </details>
 
-<details>
+<details open>
 <summary><a id="typeddatahandler"></a><b>TypedDataHandler</b>: a TypeScript library by Michael Goodeaux</summary>
 <br>
 
