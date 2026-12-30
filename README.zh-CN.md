@@ -12,6 +12,7 @@
   <a href="FIXES.zh-CN.md">修复记录</a> &nbsp;·&nbsp;
   <a href="docs/projects.zh-CN.md">项目清单</a> &nbsp;·&nbsp;
   <a href="docs/finding.zh-CN.md">怎么找项目</a> &nbsp;·&nbsp;
+  <a href="docs/handoff.zh-CN.md">交给你的 AI</a> &nbsp;·&nbsp;
   <a href="docs/safety.zh-CN.md">安全检查</a> &nbsp;·&nbsp;
   <a href="https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml">给我留言</a>
 </p>
@@ -240,7 +241,9 @@ RJ 当初遇到的是不是这个问题，我不确定，合并请求里也写�
 
 有几个问题要用到 Arduino、NVIDIA 显卡或者 NetBSD 才能验证，我测试的环境里没有。如果你手边正好有，也许能帮上那位作者。
 
-这些项目是一个一个翻出来的。搜什么话，怎么看作者还在不在，怎么重现，都写在[怎么找到这些项目](docs/finding.zh-CN.md)里，想找找看的话可以照着做。<br clear="all">
+这些项目是一个一个翻出来的。搜什么话，怎么看作者还在不在，怎么重现，都写在[怎么找到这些项目](docs/finding.zh-CN.md)里，想找找看的话可以照着做。
+
+想让自己的 AI 帮忙的话，[交接说明和提示词](docs/handoff.zh-CN.md)也准备好了，从找问题到提交都有，复制过去就能用。<br clear="all">
 
 ## 提交之前，我会做这些检查
 

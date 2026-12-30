@@ -99,7 +99,9 @@ gh api -X GET search/commits \
   <img align="left" width="380" src="../assets/mail.svg" alt="家门口的信箱里放着一封信">
 </picture>
 
-[给我留言](https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml)，写上项目地址、issue 链接和重现的步骤。没有重现出来的也可以写，注明一下就好。余力还没有正式开始，我有空才看，回复可能会慢。
+想自己修的话，可以把[交接说明和提示词](handoff.zh-CN.md)交给你的 AI。
+
+也可以[给我留言](https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml)，写上项目地址、issue 链接和重现的步骤。没有重现出来的也可以写，注明一下就好。余力还没有正式开始，我有空才看，回复可能会慢。
 
 如果发现的是安全问题，比如能看到别人的密码或者资料，请不要公开写出来，也不要写在给我的留言里。那个项目的 Security 页面如果开了私密报告，就在那里告诉作者，没有开的话，先想办法私下联系上作者。<br clear="all">
 

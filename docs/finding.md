@@ -99,7 +99,9 @@ These go on [the list](projects.md#looked-at-and-left) as well, with the reason.
   <img align="left" width="380" src="../assets/mail.svg" alt="A letter in the mailbox outside a house">
 </picture>
 
-[Leave me a message](https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml) with a link to the project, a link to the issue, and the steps to reproduce it. If you could not reproduce it, you can still write. Just mention it. Overplus has not formally started and I read messages in my spare time, so a reply may take a while.
+If you would like to fix it yourself, there is [a handoff with prompts](handoff.md) for your AI.
+
+You can also [leave me a message](https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml) with a link to the project, a link to the issue, and the steps to reproduce it. If you could not reproduce it, you can still write. Just mention it. Overplus has not formally started and I read messages in my spare time, so a reply may take a while.
 
 If what you find is a security problem, for example a way to see other people's passwords or data, please don't describe it in public, and don't put it in a message to me either. If the project accepts private reports on its Security page, tell the author there. If not, try to reach the author privately first.<br clear="all">
 

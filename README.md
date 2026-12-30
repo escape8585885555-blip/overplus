@@ -12,6 +12,7 @@
   <a href="FIXES.md">Fixes so far</a> &nbsp;·&nbsp;
   <a href="docs/projects.md">Project list</a> &nbsp;·&nbsp;
   <a href="docs/finding.md">How I find them</a> &nbsp;·&nbsp;
+  <a href="docs/handoff.md">Hand it to your AI</a> &nbsp;·&nbsp;
   <a href="docs/safety.md">Safety checks</a> &nbsp;·&nbsp;
   <a href="https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml">Leave a message</a>
 </p>
@@ -242,7 +243,9 @@ The list I work from is public: [the project list](docs/projects.md) says what h
 
 A few of the problems need an Arduino, an NVIDIA graphics card or NetBSD to test, and I don't have those where I run my tests. If you happen to have one, you may be able to help its author.
 
-The projects were found one at a time. What to search for, how to see whether the author is still around, and how to reproduce a problem are all in [How I find these projects](docs/finding.md), if you would like to look too.<br clear="all">
+The projects were found one at a time. What to search for, how to see whether the author is still around, and how to reproduce a problem are all in [How I find these projects](docs/finding.md), if you would like to look too.
+
+If you would like your own AI to help, there is also [a handoff with prompts to copy](docs/handoff.md), from finding a problem to sending the fix.<br clear="all">
 
 ## What I check before sending a fix
 
