@@ -28,7 +28,7 @@ jobs:
           required_label: 待修复
           assigned_label: 已认领
           pin_label: 续期
-          days_until_unassign: 4
+          days_until_unassign: 1
           enable_reminder: false
           enable_auto_suggestion: false
           assigned_text: &assigned |
