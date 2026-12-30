@@ -2,6 +2,8 @@
 
 [English](safety.md) · [回到首页](../README.zh-CN.md)
 
+<p><img src="../assets/inspect.svg" width="100%" alt="提灯的人在看一大张代码，放大镜照着改动的地方"></p>
+
 这一页写给收到我提交的作者：每个修复做过哪些检查，还有哪些没做到。
 
 ## 动手之前

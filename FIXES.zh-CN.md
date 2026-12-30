@@ -23,6 +23,7 @@
 
 <details>
 <summary><b>FROG</b>：帝国理工学院的光谱仪软件，Alex Dewar 和同事写了四年</summary>
+<br>
 
 帝国理工学院的光谱仪控制软件，测量脚本停住的问题写在[首页](README.zh-CN.md#frog)。
 
@@ -35,6 +36,7 @@
 
 <details>
 <summary><b>wells4hydrogeology</b>：伊利诺伊州的地下分层建模工具，RJ Balikian 写了快四年</summary>
+<br>
 
 伊利诺伊州的地下分层建模工具，井编号的问题写在[首页](README.zh-CN.md#wells4hydrogeology)。
 
@@ -47,6 +49,7 @@
 
 <details>
 <summary><b>vscode-igorpro</b>：fujidana 给 Igor Pro 写的编辑器扩展，写了四年多</summary>
+<br>
 
 Igor Pro 是科研里用来分析数据和画图的软件。fujidana 给 VS Code 写了它的扩展，有语法高亮、自动补全和语法检查。扩展不是官方的，四年多来两百多次提交，几乎都是 fujidana 自己写的。
 
@@ -59,6 +62,7 @@ Igor Pro 是科研里用来分析数据和画图的软件。fujidana 给 VS Code
 
 <details>
 <summary><b>libtmpl</b>：ryanmaguire 写了快六年的数学函数库</summary>
+<br>
 
 C 语言的数学函数库，只要有 C 编译器就能用，没有别的依赖。最早是从处理卡西尼号无线电数据的工具里分出来的。ryanmaguire 写了快六年，三千六百多次提交，今年就有一千一百多次。
 
@@ -75,6 +79,7 @@ C 语言的数学函数库，只要有 C 编译器就能用，没有别的依赖
 
 <details>
 <summary><b>DonnerstagBot</b>：两个人一起写的星期四机器人</summary>
+<br>
 
 [首页](README.zh-CN.md)开头讲的那个机器人，是两个人一起写的，今年 11 月还更新过。
 
@@ -87,6 +92,7 @@ C 语言的数学函数库，只要有 C 编译器就能用，没有别的依赖
 
 <details>
 <summary><b>GreekBot</b>：希腊语学习社区的机器人，guard3 写了五年多</summary>
+<br>
 
 一个希腊语学习社区的 Discord 机器人，成员来自世界各地，日常管理、分配身份、统计活跃度都用它。guard3 没有用现成的机器人库，从底层开始自己写，已经五年多了。
 
@@ -101,6 +107,7 @@ C 语言的数学函数库，只要有 C 编译器就能用，没有别的依赖
 
 <details>
 <summary><b>transport-tracker</b>：记录公交和火车行程的网站，George Kaye 写了六年多</summary>
+<br>
 
 记录公交和火车行程的网站，数据库断线的问题写在[首页](README.zh-CN.md#transport-tracker)。
 
@@ -113,6 +120,7 @@ C 语言的数学函数库，只要有 C 编译器就能用，没有别的依赖
 
 <details>
 <summary><b>gofile-uploader</b>：往 Gofile 传文件的工具，Alex Mihailescu 写了三年多</summary>
+<br>
 
 Gofile 的命令行上传工具，文件名和网站改版的问题写在[首页](README.zh-CN.md#gofile-uploader)。
 
@@ -125,6 +133,7 @@ Gofile 的命令行上传工具，文件名和网站改版的问题写在[首页
 
 <details>
 <summary><b>homelab</b>：dezeroku 家里服务器的全部配置，写了三年多</summary>
+<br>
 
 dezeroku 家里服务器的全部配置：一组跑日常服务，一组做备份，还有一台小机器让 USB 打印机可以无线打印。三年多，六百来次提交，都公开在这个仓库里。
 
@@ -141,6 +150,7 @@ dezeroku 家里服务器的全部配置：一组跑日常服务，一组做备�
 
 <details>
 <summary><b>omUlette</b>：从 Blender 导出到 Panda3D 的插件，lifelandman 写了三年多</summary>
+<br>
 
 Blender 导出到 Panda3D 的插件，漏掉动画的问题写在[首页](README.zh-CN.md#omulette)。
 
@@ -151,6 +161,7 @@ Blender 导出到 Panda3D 的插件，漏掉动画的问题写在[首页](README
 
 <details>
 <summary><b>trains_tweaks</b>：Partonetrain 写了两年的 Minecraft 模组</summary>
+<br>
 
 Minecraft 的模组，把许多原版里写死的规则变成可以自己调的，做整合包的人用得上。Partonetrain 写了两年，一百多次提交都是自己的。
 
@@ -163,6 +174,7 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 
 <details>
 <summary><b>getActualClientRect</b>：serranocirrus 写的小库，算出网页元素真正的位置</summary>
+<br>
 
 网页元素旋转、缩放以后，浏览器没有直接给出它的实际位置和形状，serranocirrus 在 2023 年写了这个库来算。README 里说开发已经暂停，不过今年 10 月还有提交。
 
@@ -175,6 +187,7 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 
 <details>
 <summary><b>arrowpack</b>：redstarbird 从 2022 年写起的网页打包工具</summary>
+<br>
 
 网页打包工具，还在测试阶段。redstarbird 从 2022 年 4 月开始写，今年有一百八十多次提交。
 
@@ -187,6 +200,7 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 
 <details>
 <summary><b>LotusRpc</b>：让电脑调用单片机里的函数，Timon Zijnge 写了四年</summary>
+<br>
 
 让电脑上的程序直接调用单片机里的函数。接口写一次，两边的代码自动生成，不用动态内存。Timon Zijnge 从 2022 年 11 月开始写，每年都在更新。
 
@@ -199,6 +213,7 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 
 <details>
 <summary><b>qt-ts-tools</b>：处理 Qt 翻译文件的工具，Alexandre Leblanc 写了快三年</summary>
+<br>
 
 处理 Qt 翻译文件的命令行工具，可以合并、排序、提取。Alexandre Leblanc 一个人写了快三年。
 
@@ -215,6 +230,7 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 
 <details>
 <summary><b>whitespace-format</b>：清理多余空格的工具，David Pal 写了快四年</summary>
+<br>
 
 清理代码里多余空格和空行的工具。David Pal 写了快四年，341 次提交都是自己的。
 
@@ -227,6 +243,7 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 
 <details>
 <summary><b>rstcheck-core</b>：检查文档的库，从 2013 年照看到现在</summary>
+<br>
 
 检查 reStructuredText 文档的库，文档里嵌的代码也能检查。Steven Myint 2013 年开始写，2022 年起由 Christian Riedel 维护。
 
@@ -239,6 +256,7 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 
 <details>
 <summary><b>docker-image-cleaner</b>：JupyterHub 社区清理服务器磁盘的工具，2018 年就有了</summary>
+<br>
 
 JupyterHub 社区的工具，服务器磁盘快满的时候自动清理旧镜像。2018 年 yuvipanda 写了第一版，后来 Erik Sundell、Min RK 等人接着维护。
 
@@ -251,6 +269,7 @@ JupyterHub 社区的工具，服务器磁盘快满的时候自动清理旧镜像
 
 <details>
 <summary><b>zserio-cpp17</b>：四个人写了两年多的 C++ 代码生成工具</summary>
+<br>
 
 Zserio 是一种描述数据格式的语言，这个项目用它生成 C++17 代码，主要由四个人开发，两年多了。
 
@@ -263,6 +282,7 @@ Zserio 是一种描述数据格式的语言，这个项目用它生成 C++17 代
 
 <details>
 <summary><b>jparse</b>：Cody Boone Ferguson 和 Landon Curt Noll 写的 JSON 解析器</summary>
+<br>
 
 C 语言写的 JSON 解析器。Cody Boone Ferguson 和 Landon Curt Noll 从 2022 年开始写，最初是给国际 C 语言混乱代码大赛（IOCCC）用的。
 
@@ -275,6 +295,7 @@ C 语言写的 JSON 解析器。Cody Boone Ferguson 和 Landon Curt Noll 从 202
 
 <details>
 <summary><b>lzip-go</b>：Shun Sakai 用 Go 语言写的 lzip 压缩</summary>
+<br>
 
 lzip 压缩格式的 Go 语言实现，Shun Sakai 从 2024 年 4 月开始写。
 
@@ -287,6 +308,7 @@ lzip 压缩格式的 Go 语言实现，Shun Sakai 从 2024 年 4 月开始写。
 
 <details>
 <summary><b>log4js-appender-cloudwatch</b>：把日志送到 AWS 的插件，Filip Seman 写了快三年</summary>
+<br>
 
 把 Node.js 程序的日志发到 AWS CloudWatch 的插件，Filip Seman 从 2024 年 1 月开始写，前几天刚发了 0.6.2。
 
@@ -299,6 +321,7 @@ lzip 压缩格式的 Go 语言实现，Shun Sakai 从 2024 年 4 月开始写。
 
 <details>
 <summary><b>TypedDataHandler</b>：Michael Goodeaux 写的 TypeScript 工具库</summary>
+<br>
 
 TypeScript 工具库，日期差一天的问题写在[首页](README.zh-CN.md#typeddatahandler)。
 
@@ -311,6 +334,7 @@ TypeScript 工具库，日期差一天的问题写在[首页](README.zh-CN.md#ty
 
 <details>
 <summary><b>utilities</b>：Roger Whitcomb 攒了十年的小工具</summary>
+<br>
 
 Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提交，有 Windows 批处理，也有一个可以写程序的计算器。README 里说，大多是自己用得上才写的，也许别人也用得上。
 
@@ -338,6 +362,7 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 
 <details>
 <summary><b>按条目列出的清单</b></summary>
+<br>
 
 | 项目 | 修了什么 | 合并请求 |
 | --- | --- | --- |

@@ -23,6 +23,7 @@ Open a project to read its story and what I fixed.
 
 <details>
 <summary><b>FROG</b>: spectrometer software from Imperial College London, four years of work by Alex Dewar and colleagues</summary>
+<br>
 
 The spectrometer software from Imperial College London. The story of the measurement scripts that stopped is on the [front page](README.md#frog).
 
@@ -35,6 +36,7 @@ Pull requests [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) · 
 
 <details>
 <summary><b>wells4hydrogeology</b>: a tool from Illinois for modelling layers underground, by RJ Balikian for almost four years</summary>
+<br>
 
 The Illinois tool for modelling layers underground. The story of the well numbers is on the [front page](README.md#wells4hydrogeology).
 
@@ -47,6 +49,7 @@ Pull requests [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) ·
 
 <details>
 <summary><b>vscode-igorpro</b>: an editor extension for Igor Pro that fujidana has written for more than four years</summary>
+<br>
 
 Igor Pro is software that scientists use to analyse data and draw graphs. fujidana wrote this extension for VS Code, with highlighting, completion and syntax checks. It is not an official product. In more than four years it has had over 200 commits, nearly all of them fujidana's own.
 
@@ -59,6 +62,7 @@ Pull request [#93](https://github.com/fujidana/vscode-igorpro/pull/93)<br>
 
 <details>
 <summary><b>libtmpl</b>: a library of mathematical functions, by ryanmaguire for almost six years</summary>
+<br>
 
 A library of mathematical functions in C that needs nothing but a C compiler. It grew out of tools for processing radio data from the Cassini spacecraft. ryanmaguire has worked on it for almost six years, with more than 3,600 commits, over 1,100 of them this year.
 
@@ -75,6 +79,7 @@ Pull requests [#42](https://github.com/ryanmaguire/libtmpl/pull/42) · [#43](htt
 
 <details>
 <summary><b>DonnerstagBot</b>: the Thursday bot, written by two people</summary>
+<br>
 
 The bot from the top of the [front page](README.md). Two people wrote it, and it was last updated this November.
 
@@ -87,6 +92,7 @@ Pull request [#2](https://github.com/Diamomond/DonnerstagBot/pull/2)<br>
 
 <details>
 <summary><b>GreekBot</b>: the bot of a community learning Greek, by guard3 for more than five years</summary>
+<br>
 
 The Discord bot of a community of people from all over the world who are learning Greek. It helps with moderation, roles and activity levels. guard3 has been writing it from scratch for more than five years, without a ready-made bot library.
 
@@ -101,6 +107,7 @@ Pull requests [#12](https://github.com/guard3/GreekBot/pull/12) · [#13](https:/
 
 <details>
 <summary><b>transport-tracker</b>: a website for keeping track of buses and trains, by George Kaye for more than six years</summary>
+<br>
 
 The website for keeping track of buses and trains. The story of the lost database connection is on the [front page](README.md#transport-tracker).
 
@@ -113,6 +120,7 @@ Pull requests [#371](https://github.com/georgejkaye/transport-tracker/pull/371) 
 
 <details>
 <summary><b>gofile-uploader</b>: a tool for uploading files to Gofile, by Alex Mihailescu for more than three years</summary>
+<br>
 
 The command line tool for Gofile. The story of the file names and the change to the site is on the [front page](README.md#gofile-uploader).
 
@@ -125,6 +133,7 @@ Pull request [#21](https://github.com/alexmi256/gofile-uploader/pull/21)<br>
 
 <details>
 <summary><b>homelab</b>: everything behind dezeroku's servers at home, more than three years of it</summary>
+<br>
 
 Everything behind dezeroku's servers at home: one group for everyday services, one for backups, and a small machine that lets a USB printer print over the network. After more than three years and about 600 commits, all of it is public in this repository.
 
@@ -141,6 +150,7 @@ Pull request [#62](https://github.com/dezeroku/homelab/pull/62)<br>
 
 <details>
 <summary><b>omUlette</b>: an add-on that exports from Blender to Panda3D, by lifelandman for more than three years</summary>
+<br>
 
 The add-on that exports from Blender to Panda3D. The story of the missing animations is on the [front page](README.md#omulette).
 
@@ -151,6 +161,7 @@ Pull request [#7](https://github.com/lifelandman/omUlette/pull/7)<br>
 
 <details>
 <summary><b>trains_tweaks</b>: a Minecraft mod that Partonetrain has worked on for two years</summary>
+<br>
 
 A Minecraft mod that makes many hard-coded rules of the game adjustable, which is useful for people who build modpacks. Partonetrain has worked on it for two years, and all of its 100 or so commits are their own.
 
@@ -163,6 +174,7 @@ Pull request [#14](https://github.com/Partonetrain/trains_tweaks/pull/14)<br>
 
 <details>
 <summary><b>getActualClientRect</b>: a small library by serranocirrus that works out where an element on a web page really is</summary>
+<br>
 
 Once an element on a web page has been rotated or scaled, the browser has no direct way to tell you where it really is and what shape it has. serranocirrus wrote this small library in 2023 to work that out. The README says that development is paused, though there were still commits this October.
 
@@ -175,6 +187,7 @@ Pull request [#10](https://github.com/serranocirrus/getActualClientRect/pull/10)
 
 <details>
 <summary><b>arrowpack</b>: a bundler for websites that redstarbird started in 2022</summary>
+<br>
 
 A bundler for websites, still in beta. redstarbird started it in April 2022 and has made more than 180 commits this year.
 
@@ -187,6 +200,7 @@ Pull request [#161](https://github.com/redstarbird/arrowpack/pull/161)<br>
 
 <details>
 <summary><b>LotusRpc</b>: lets a computer call functions on a microcontroller, by Timon Zijnge for four years</summary>
+<br>
 
 It lets a program on a computer call functions on a microcontroller. You describe the interface once, and the code for both sides is generated, without dynamic memory. Timon Zijnge started it in November 2022 and has updated it every year since.
 
@@ -199,6 +213,7 @@ Pull request [#328](https://github.com/tzijnge/LotusRpc/pull/328)<br>
 
 <details>
 <summary><b>qt-ts-tools</b>: a tool for Qt translation files, by Alexandre Leblanc for almost three years</summary>
+<br>
 
 A command line tool for Qt translation files that can merge, sort and extract them. Alexandre Leblanc has been writing it alone for almost three years.
 
@@ -215,6 +230,7 @@ Pull request [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)<br>
 
 <details>
 <summary><b>whitespace-format</b>: a tool that cleans up extra spaces, by David Pal for almost four years</summary>
+<br>
 
 It cleans up extra spaces and empty lines in code. David Pal has worked on it for almost four years, and all 341 commits are David's own.
 
@@ -227,6 +243,7 @@ Pull requests [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#
 
 <details>
 <summary><b>rstcheck-core</b>: a library that checks documents, looked after since 2013</summary>
+<br>
 
 A library that checks reStructuredText documents, including the code inside them. Steven Myint started it in 2013, and Christian Riedel has maintained it since 2022.
 
@@ -239,6 +256,7 @@ Pull requests [#127](https://github.com/rstcheck/rstcheck-core/pull/127) · [#12
 
 <details>
 <summary><b>docker-image-cleaner</b>: a disk cleaning tool from the JupyterHub community, around since 2018</summary>
+<br>
 
 A tool from the JupyterHub community that removes old images when a server's disk is nearly full. yuvipanda wrote the first version in 2018, and Erik Sundell, Min RK and others have looked after it since.
 
@@ -251,6 +269,7 @@ Pull requests [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193
 
 <details>
 <summary><b>zserio-cpp17</b>: a C++ code generator that four people have written for more than two years</summary>
+<br>
 
 Zserio is a language for describing data formats, and this project generates C++17 code from it. Four people have done most of the work, over more than two years.
 
@@ -263,6 +282,7 @@ Pull requests [#157](https://github.com/ndsev/zserio-cpp17/pull/157) · [#158](h
 
 <details>
 <summary><b>jparse</b>: a JSON parser by Cody Boone Ferguson and Landon Curt Noll</summary>
+<br>
 
 A JSON parser in C. Cody Boone Ferguson and Landon Curt Noll began writing it in 2022, originally for the International Obfuscated C Code Contest (IOCCC).
 
@@ -275,6 +295,7 @@ Pull requests [#80](https://github.com/xexyl/jparse/pull/80) · [#81](https://gi
 
 <details>
 <summary><b>lzip-go</b>: lzip compression written in Go by Shun Sakai</summary>
+<br>
 
 The lzip compression format written in Go. Shun Sakai started it in April 2024.
 
@@ -287,6 +308,7 @@ Pull requests [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](
 
 <details>
 <summary><b>log4js-appender-cloudwatch</b>: a plugin that sends logs to AWS, by Filip Seman for almost three years</summary>
+<br>
 
 A plugin that sends the logs of Node.js programs to AWS CloudWatch. Filip Seman started it in January 2024 and released 0.6.2 a few days ago.
 
@@ -299,6 +321,7 @@ Pull request [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)
 
 <details>
 <summary><b>TypedDataHandler</b>: a TypeScript library by Michael Goodeaux</summary>
+<br>
 
 The TypeScript library. The story of the missing day is on the [front page](README.md#typeddatahandler).
 
@@ -311,6 +334,7 @@ Pull requests [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36)
 
 <details>
 <summary><b>utilities</b>: small tools that Roger Whitcomb has collected over ten years</summary>
+<br>
 
 Tools that Roger Whitcomb wrote for personal use, collected over ten years and more than 2,100 commits. There are Windows batch files, and there is a calculator you can write programs in. The README says that most were made because Roger needed them, and that others may find them useful too.
 
@@ -338,6 +362,7 @@ A few changes touch dependencies, build settings, or code that deletes files or 
 
 <details>
 <summary><b>The same fixes as a list</b></summary>
+<br>
 
 | Project | What was fixed | Pull request |
 | --- | --- | --- |

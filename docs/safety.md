@@ -2,6 +2,8 @@
 
 [中文](safety.zh-CN.md) · [Back to the front page](../README.md)
 
+<p><img src="../assets/inspect.svg" width="100%" alt="Someone with a lantern reads a large sheet of code, with a magnifying glass over the changes"></p>
+
 This page is for maintainers who received a pull request from me. It explains how each fix is checked, and what is still missing.
 
 ## Before I start

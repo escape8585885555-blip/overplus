@@ -64,6 +64,7 @@ I liked that care, and I happened to have the time, so I kept looking.<br clear=
 
 <details>
 <summary>What was wrong, and the fix</summary>
+<br>
 
 The group mostly uses the instrument to measure how much heat ice and snow give off in the far infrared, for climate research.
 
@@ -89,6 +90,7 @@ A problem like that rarely shows up while you are watching. I set up a copy of m
 
 <details>
 <summary>What was wrong, and the fix</summary>
+<br>
 
 I cut the database connection again and again to see what would happen. The program connects only once, when it starts. After losing that connection it keeps holding on to the old one, and only a restart helps.
 
@@ -112,6 +114,7 @@ More than three years later, both are still as they were. I hope the function ca
 
 <details>
 <summary>What was wrong, and the fix</summary>
+<br>
 
 The cause is the time zone. In the code, July 24 means midnight UTC, and in the Americas that is still the evening of the 23rd, so the 23rd is what comes out. On a computer set to UTC the tests pass, which makes it hard to notice.
 
@@ -135,6 +138,7 @@ When you have put a lot of work into a character and it won't move in the game, 
 
 <details>
 <summary>What was wrong, and the fix</summary>
+<br>
 
 Finding out which cases go wrong means trying one Blender setup after another. It turned out that animations that had not been placed on an NLA track were being skipped. [With the change](https://github.com/lifelandman/omUlette/pull/7), they are exported too.
 
@@ -158,6 +162,7 @@ Those notes helped me a great deal. Alex had already covered the first part of t
 
 <details>
 <summary>What was wrong, and the fix</summary>
+<br>
 
 Uploading from a browser worked, copying the browser's request and sending it again worked, and several encodings did not. Alex had tried all of that, so I looked at the library that sends the request, and found that it encodes non-English characters by default.
 
@@ -183,6 +188,7 @@ When it is hard to say what exactly is wrong, it is hard for anyone else to pick
 
 <details>
 <summary>What was wrong, and the fix</summary>
+<br>
 
 I went through the function step by step with the sample data that comes with the project. Of 3,782 wells, only 2 different numbers were left afterwards. The numbers have 12 digits, the type they were stored in holds 10 at most, and there was no error message.
 
