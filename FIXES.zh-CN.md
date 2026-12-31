@@ -21,7 +21,7 @@
 
 <p><img src="assets/research.svg" width="100%" alt="雪地、天文台和土星，还有一台光谱仪"></p>
 
-<details open>
+<details>
 <summary><a id="frog"></a><b>FROG</b>：帝国理工学院的光谱仪软件，Alex Dewar 和同事写了四年</summary>
 <br>
 
@@ -267,7 +267,7 @@ Bangumi 是很多人用来记录看过哪些动画的网站，这个组件让大
 
 </details>
 
-<details>
+<details open>
 <summary><a id="ith2ome"></a><b>ITH2Ome</b>：Tai-Zhou 写了五年多的 IT 之家阅读插件</summary>
 <br>
 
@@ -334,9 +334,11 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 
 </details>
 
-<details>
-<summary><b>NUAA_ClassSchedule</b>：把南航课表导进日历的工具，miaotony 从 2019 年照看到现在</summary>
+<details open>
+<summary><a id="nuaa-classschedule"></a><b>NUAA_ClassSchedule</b>：把南航课表导进日历的工具，miaotony 从 2019 年照看到现在</summary>
 <br>
+
+<p><img src="assets/timetable.svg" width="400" alt="一张课表，连着上的三节合成了一格，旁边贴着便条"></p>
 
 南京航空航天大学的同学可以用它把教务系统里的课表导成日历，几点上课、在哪间教室，手机上就能看到，也可以自己设提醒。miaotony 从 2019 年 10 月写起，教务系统的页面改过几次，后来都跟上了，还有一个网页版。
 
@@ -349,9 +351,11 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 
 </details>
 
-<details>
-<summary><b>board-score-hub</b>：桌游的记分网页，cophilot 写了两年多</summary>
+<details open>
+<summary><a id="board-score-hub"></a><b>board-score-hub</b>：桌游的记分网页，cophilot 写了两年多</summary>
 <br>
+
+<p><img src="assets/score-sheet.svg" width="400" alt="跨年夜的桌子上，一张计分表空了一格，窗外放着烟花"></p>
 
 玩桌游总要有人记分。cophilot 把一款款桌游的计分表做成了网页，现在有六十多款，最近一款是平安夜那天加的。想玩的游戏还没有，可以开个 issue 说一声。
 
@@ -383,9 +387,11 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 
 </details>
 
-<details>
-<summary><b>syno-photo-frame</b>：用树莓派做的家庭电子相框，Piotr Karasiński 写了三年多</summary>
+<details open>
+<summary><a id="syno-photo-frame"></a><b>syno-photo-frame</b>：用树莓派做的家庭电子相框，Piotr Karasiński 写了三年多</summary>
 <br>
+
+<p><img src="assets/album.svg" width="400" alt="架子上的相框里，孩子牵着风筝跑，小狗跟在后面"></p>
 
 给树莓派接上一块屏幕，它就是一个电子相框，轮着放家里 NAS 相册里的照片。Piotr Karasiński（Caleb9）最早是给自己做的，因为 Synology 的网页三四秒就换一张，太快了。从 2023 年写到现在，换图的效果、拍照的日期和地点，都有了。
 
@@ -398,9 +404,11 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 
 </details>
 
-<details>
-<summary><b>t10-novel-reader</b>：在词典笔上看小说的阅读器，123wzx515 在 2026 年 12 月公开的</summary>
+<details open>
+<summary><a id="t10-novel-reader"></a><b>t10-novel-reader</b>：在词典笔上看小说的阅读器，123wzx515 在 2026 年 12 月公开的</summary>
 <br>
+
+<p><img src="assets/pen.svg" width="400" alt="夜里，一支词典笔亮着窄窄的屏幕，猫趴在上面睡着了"></p>
 
 阿尔法蛋 T10 是一支查单词用的词典笔，屏幕是窄窄的一条。123wzx515 给它写了一个阅读器，把自己的 TXT 小说传进去，横过来就能看，读到哪里也都记得。项目 12 月 19 日才公开。维护说明里给自己列了一张十分钟的清单，写着做不完就停下，不必有负罪感。
 
@@ -432,7 +440,7 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 
 <p><img src="assets/play.svg" width="100%" alt="方块小猪、走路的鸡蛋、歪着的网页，还有开着莲花的芯片"></p>
 
-<details open>
+<details>
 <summary><a id="omulette"></a><b>omUlette</b>：从 Blender 导出到 Panda3D 的插件，lifelandman 写了三年多</summary>
 <br>
 
@@ -453,13 +461,19 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 
 </details>
 
-<details>
-<summary><b>trains_tweaks</b>：Partonetrain 写了两年的 Minecraft 模组</summary>
+<details open>
+<summary><a id="trains-tweaks"></a><b>trains_tweaks</b>：Partonetrain 写了两年的 Minecraft 模组</summary>
 <br>
 
-Minecraft 的模组，把许多原版里写死的规则变成可以自己调的，做整合包的人用得上。Partonetrain 写了两年，一百多次提交都是自己的。
+<p><img src="assets/pigs.svg" width="400" alt="方块小猪排着队点名，有一只躲在树后面"></p>
 
-去年 4 月 Partonetrain [开了 issue](https://github.com/Partonetrain/trains_tweaks/issues/6)，说 `/kill_non_players` 这条命令时灵时不灵，有时多达一半的次数会漏掉一些。代码本来就很简单，作者说，不知道还能怎么写得更好。毛病出在一边点名一边删，名单在变，就会跳过几个。我改成先抄一份名单，再照着删，然后在服务器上放了 100 只猪，改之前和改之后各试 20 次。改之前每次都有剩下的，改之后一只也不剩。
+Minecraft 里有许多写死的规则，这个模组把它们变成可以自己调的，做整合包的人用得上。Partonetrain 写了两年，一百多次提交都是自己的。
+
+去年 4 月，Partonetrain [给自己开了一个 issue](https://github.com/Partonetrain/trains_tweaks/issues/6)。模组里有一条命令，本来该把玩家以外的东西全部清掉，却时灵时不灵，有时多达一半的次数会漏掉一些。Partonetrain 说，代码已经很简单了，不知道还能怎么写得更好。
+
+我开了一台服务器，放了 100 只猪，一只一只来数。命令试了 20 次，每次都有猪留下来。原来程序是一边照着名单点名，一边把点过的划掉，名单跟着变，就会跳过几只。
+
+现在先把名单抄一份，再照着抄好的点。还是 100 只猪，又试了 20 次，一只也没有漏掉。
 
 合并请求 [#14](https://github.com/Partonetrain/trains_tweaks/pull/14)<br>
 <sub>在真实的 NeoForge 服务器上测过，Fabric 版本只确认了能编译。这条命令现在也会清掉地上的掉落物。</sub>
@@ -689,7 +703,7 @@ lzip 压缩格式的 Go 语言实现，Shun Sakai 从 2024 年 4 月开始写。
 
 </details>
 
-<details open>
+<details>
 <summary><a id="typeddatahandler"></a><b>TypedDataHandler</b>：Michael Goodeaux 写的 TypeScript 工具库</summary>
 <br>
 

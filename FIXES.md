@@ -21,7 +21,7 @@ Open a project to read its story and what I fixed.
 
 <p><img src="assets/research.svg" width="100%" alt="Snow, an observatory and Saturn, with a spectrometer in front"></p>
 
-<details open>
+<details>
 <summary><a id="frog"></a><b>FROG</b>: spectrometer software from Imperial College London, four years of work by Alex Dewar and colleagues</summary>
 <br>
 
@@ -267,7 +267,7 @@ Pull request [#22](https://github.com/umajho/bangumi-eprt/pull/22)<br>
 
 </details>
 
-<details>
+<details open>
 <summary><a id="ith2ome"></a><b>ITH2Ome</b>: a VS Code extension for reading ITHome, by Tai-Zhou for more than five years</summary>
 <br>
 
@@ -334,9 +334,11 @@ Pull request [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28)<br>
 
 </details>
 
-<details>
-<summary><b>NUAA_ClassSchedule</b>: puts a university timetable into your calendar, looked after by miaotony since 2019</summary>
+<details open>
+<summary><a id="nuaa-classschedule"></a><b>NUAA_ClassSchedule</b>: puts a university timetable into your calendar, looked after by miaotony since 2019</summary>
 <br>
+
+<p><img src="assets/timetable.svg" width="400" alt="A timetable with three periods joined into one, and a note stuck beside it"></p>
 
 Students of Nanjing University of Aeronautics and Astronautics can use it to turn the timetable on the university’s website into calendar events, with the time and the classroom on their phone, and reminders if they want them. miaotony started it in October 2019, and has kept it working as the website changed. There is a web version too.
 
@@ -349,9 +351,11 @@ Pull request [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49)<br>
 
 </details>
 
-<details>
-<summary><b>board-score-hub</b>: score sheets for board games, by cophilot for more than two years</summary>
+<details open>
+<summary><a id="board-score-hub"></a><b>board-score-hub</b>: score sheets for board games, by cophilot for more than two years</summary>
 <br>
+
+<p><img src="assets/score-sheet.svg" width="400" alt="A score sheet on New Year’s Eve with one empty box, and fireworks outside"></p>
 
 Every board game needs someone to keep score. cophilot has been turning the score sheets of one game after another into web pages. There are more than sixty now, and the latest was added on Christmas Eve. If a game is missing, you can open an issue and ask for it.
 
@@ -383,9 +387,11 @@ Pull request [#41](https://github.com/An7ar35/ctune/pull/41)<br>
 
 </details>
 
-<details>
-<summary><b>syno-photo-frame</b>: a digital photo frame made with a Raspberry Pi, by Piotr Karasiński for more than three years</summary>
+<details open>
+<summary><a id="syno-photo-frame"></a><b>syno-photo-frame</b>: a digital photo frame made with a Raspberry Pi, by Piotr Karasiński for more than three years</summary>
 <br>
+
+<p><img src="assets/album.svg" width="400" alt="A photo frame on a shelf, where a child runs with a kite and a small dog keeps up"></p>
 
 Connect a Raspberry Pi to a screen and it becomes a photo frame that goes through the album on your home NAS. Piotr Karasiński (Caleb9) first made it for a frame at home, because Synology’s own web page moved on every three or four seconds, which was too fast. Piotr has worked on it since 2023, and it now has transitions and can show when and where a photo was taken.
 
@@ -398,9 +404,11 @@ Pull request [#44](https://github.com/Caleb9/syno-photo-frame/pull/44)<br>
 
 </details>
 
-<details>
-<summary><b>t10-novel-reader</b>: reads novels on a dictionary pen, published by 123wzx515 in December 2026</summary>
+<details open>
+<summary><a id="t10-novel-reader"></a><b>t10-novel-reader</b>: reads novels on a dictionary pen, published by 123wzx515 in December 2026</summary>
 <br>
+
+<p><img src="assets/pen.svg" width="400" alt="At night, a dictionary pen with its narrow screen lit, and a cat asleep on top"></p>
 
 The Alpha Egg T10 is a pen for looking up words, with a long, narrow screen. 123wzx515 wrote a reader for it. You copy your own text files over, turn the pen sideways and read, and it remembers where you were. It has been public only since December 19. The maintenance notes include a ten-minute checklist, and say to stop when time runs out and not to feel guilty about it.
 
@@ -432,7 +440,7 @@ Pull request [#58](https://github.com/Well2333/bilichat-request/pull/58)<br>
 
 <p><img src="assets/play.svg" width="100%" alt="Blocky pigs, an egg out walking, a tilted web page, and a chip with a lotus on it"></p>
 
-<details open>
+<details>
 <summary><a id="omulette"></a><b>omUlette</b>: an add-on that exports from Blender to Panda3D, by lifelandman for more than three years</summary>
 <br>
 
@@ -453,13 +461,19 @@ Pull request [#7](https://github.com/lifelandman/omUlette/pull/7)<br>
 
 </details>
 
-<details>
-<summary><b>trains_tweaks</b>: a Minecraft mod that Partonetrain has worked on for two years</summary>
+<details open>
+<summary><a id="trains-tweaks"></a><b>trains_tweaks</b>: a Minecraft mod that Partonetrain has worked on for two years</summary>
 <br>
 
-A Minecraft mod that makes many hard-coded rules of the game adjustable, which is useful for people who build modpacks. Partonetrain has worked on it for two years, and all of its 100 or so commits are their own.
+<p><img src="assets/pigs.svg" width="400" alt="Blocky pigs lined up for a roll call, with one behind a tree"></p>
 
-In April last year Partonetrain [opened an issue](https://github.com/Partonetrain/trains_tweaks/issues/6): the `/kill_non_players` command was unreliable, and up to half the time it left something behind. The code was already simple, and Partonetrain didn't know how to do it any better. The command was going down a list and removing from it at the same time, so some entries were skipped. The change makes a copy of the list first. I put 100 pigs on a server and ran the command 20 times with each version. The old one left some behind every time, and the new one left none.
+Many rules in Minecraft are fixed, and this mod lets you adjust them, which is useful for people who build modpacks. Partonetrain has worked on it for two years, and all of its 100 or so commits are their own.
+
+In April last year Partonetrain [opened an issue](https://github.com/Partonetrain/trains_tweaks/issues/6) about one of the mod’s commands. It should clear away everything except the players, but up to half the time it left something behind. The code was already simple, Partonetrain wrote, and it was hard to see how to do any better.
+
+So I started a server, put 100 pigs on it and counted. I ran the command 20 times, and there were pigs left every time. It was reading names off a list and crossing them out as it went, and as the list changed, a few were skipped.
+
+Now it copies the list first and reads from the copy. I tried 100 pigs another 20 times, and not one was missed.
 
 Pull request [#14](https://github.com/Partonetrain/trains_tweaks/pull/14)<br>
 <sub>Tested on a real NeoForge server. The Fabric version compiles but was not run. The command now also removes items lying on the ground.</sub>
@@ -689,7 +703,7 @@ Pull request [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)
 
 </details>
 
-<details open>
+<details>
 <summary><a id="typeddatahandler"></a><b>TypedDataHandler</b>: a TypeScript library by Michael Goodeaux</summary>
 <br>
 
