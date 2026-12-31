@@ -472,7 +472,7 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 
 网页元素旋转、缩放以后，浏览器没有直接给出它的实际位置和形状，serranocirrus 在 2023 年写了这个库来算。README 里说开发已经暂停，不过今年 10 月还有提交。
 
-2024 年 3 月的 [issue](https://github.com/serranocirrus/getActualClientRect/issues/6) 说，页面滚动到最底部时，结果会往下偏一点，不知道为什么，也不急。我查到的原因是，测量时要先关掉变形，页面高度变小，浏览器就自动改了滚动位置。
+2024 年 3 月的 [issue](https://github.com/serranocirrus/getActualClientRect/issues/6) 说，页面滚动到最底部时，结果会往下偏一点，不知道为什么，也不急。我查到的原因是，测量时要先关掉变形，页面高度变小，浏览器就自动改了滚动位置。serranocirrus 回信道了谢，说要过几个星期才有空看。
 
 合并请求 [#10](https://github.com/serranocirrus/getActualClientRect/pull/10)<br>
 <sub>只在 Chrome 里测过，没有测 Firefox 和 Safari。少数不常见的布局结果会变差，合并请求里写了。</sub>
@@ -570,7 +570,7 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 
 清理代码里多余空格和空行的工具。David Pal 写了快四年，341 次提交都是自己的。
 
-两个问题都只在 Windows 上有。一个是用户[这几天报告的](https://github.com/DavidPal/whitespace-format/issues/74)，用 `--exclude` 指定跳过的文件夹没有跳过。另一个是把输出存到文件时，程序会崩溃。
+两个问题都只在 Windows 上有。一个是用户[这几天报告的](https://github.com/DavidPal/whitespace-format/issues/74)，用 `--exclude` 指定跳过的文件夹没有跳过。另一个是把输出存到文件时，程序会崩溃。David 回信说，这周晚些时候会看。
 
 合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)<br>
 <sub>没有在真正的 Windows 电脑上测过，#76 是用 Wine 测的。</sub>

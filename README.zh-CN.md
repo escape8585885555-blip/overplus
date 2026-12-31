@@ -1,3 +1,5 @@
+<p align="right"><a href="README.md">English</a></p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
@@ -8,10 +10,9 @@
 <h3 align="center">有空的时候，去帮开源作者修一个搁了很久的问题。</h3>
 
 <p align="center">
-  <a href="README.md">English</a> &nbsp;·&nbsp;
-  <a href="FIXES.zh-CN.md">修复记录</a> &nbsp;·&nbsp;
-  <a href="docs/projects.zh-CN.md">项目清单</a> &nbsp;·&nbsp;
-  <a href="docs/safety.zh-CN.md">安全检查</a> &nbsp;·&nbsp;
+  <a href="FIXES.zh-CN.md">修复记录</a>&nbsp;·
+  <a href="docs/projects.zh-CN.md">项目清单</a>&nbsp;·
+  <a href="docs/safety.zh-CN.md">安全检查</a>&nbsp;·
   <a href="https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml">给我留言</a>
 </p>
 
@@ -59,27 +60,19 @@ Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上�
 
 <p><img src="assets/letters.svg" width="100%" alt="傍晚，两座小屋之间拉着一根绳子，晾着六封信，提灯的人站在下面抬头看"></p>
 
-到 2026 年 12 月 30 日，有六个项目的作者给我回了话，其中三个项目合并了六份修改。愿意花时间看一个陌生人写的代码，还认真地回上几句，我很感激。
+有六个项目的作者给我回了话，其中三个项目合并了六份修改。愿意花时间看一个陌生人写的代码，还认真地回上几句，我很感激。
 
 [novel-look-ts](FIXES.zh-CN.md#novel-look-ts) 是在 VS Code 里看小说的插件，ytx222 写了五年多。我先送去一处很小的修改，ytx222 收下了，[回信说](https://github.com/ytx222/novel-look-ts/pull/3)没想到都 2026 年了，还能有 AI 关注自己的项目，很感谢，要是能有更有价值的提交就更好了。我回说，其实是有真人在关注的，AI 是我找来的帮手。
 
-- [LotusRpc](FIXES.zh-CN.md#lotusrpc) 的 Timon 教我先在自己的副本里开一份合并请求，检查就能提前跑一遍。后来的三份，我都是照这个办法做的。
-- [prettierd](FIXES.zh-CN.md#prettierd) 的 hyrious 十一分钟就合并了，还顺手改好了旁边那一行。
-- [jparse](FIXES.zh-CN.md#jparse) 的 Landon 和 Cody 当天就看了我最早的四份修改，合并了三份。
-- [whitespace-format](FIXES.zh-CN.md#whitespace-format) 的 David Pal 说这周晚些时候会看。
-- [getActualClientRect](FIXES.zh-CN.md#getactualclientrect) 的 serranocirrus 说谢谢，要过几个星期才有空。
-
-都不着急，慢慢来就好。
+[LotusRpc](FIXES.zh-CN.md#lotusrpc)、[prettierd](FIXES.zh-CN.md#prettierd)、[jparse](FIXES.zh-CN.md#jparse)、[whitespace-format](FIXES.zh-CN.md#whitespace-format) 和 [getActualClientRect](FIXES.zh-CN.md#getactualclientrect) 的作者也回了信。有的教我怎样提前把检查跑一遍，有的当天就合并了，有的说要过几个星期才有空。都不着急，慢慢来就好。
 
 <br>
 
 ## 修过的一些问题
 
-<p align="center"><a href="FIXES.zh-CN.md#frog"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-frog-zh-dark.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-frog-zh-light.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-frog-zh-dark.svg"><img src="assets/story-frog-zh-light.svg" width="33%" alt="停在“移动中”的测量脚本。大学里的一台光谱仪，升级以后就不肯往下走了。"></picture></a><a href="FIXES.zh-CN.md#typeddatahandler"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-dates-zh-dark.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-dates-zh-light.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-dates-zh-dark.svg"><img src="assets/story-dates-zh-light.svg" width="33%" alt="总是差一天的日期。Michael 查了一个小时，留下的标签贴了三年多。"></picture></a><a href="FIXES.zh-CN.md#omulette"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-eggs-zh-dark.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-eggs-zh-light.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-eggs-zh-dark.svg"><img src="assets/story-eggs-zh-light.svg" width="33%" alt="到了游戏里就不会动的角色。动画明明勾选了，导出来却没有。"></picture></a></p>
+<p align="center"><a href="FIXES.zh-CN.md#frog"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-frog-zh-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-frog-zh-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-frog-zh-dark.svg"><img src="assets/story-frog-zh-light.svg" width="33.3%" alt="停在“移动中”的测量脚本。大学里的一台光谱仪，升级以后就不肯往下走了。"></picture></a><a href="FIXES.zh-CN.md#typeddatahandler"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-dates-zh-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-dates-zh-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-dates-zh-dark.svg"><img src="assets/story-dates-zh-light.svg" width="33.3%" alt="总是差一天的日期。Michael 查了一个小时，留下的标签贴了三年多。"></picture></a><a href="FIXES.zh-CN.md#omulette"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-eggs-zh-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-eggs-zh-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-eggs-zh-dark.svg"><img src="assets/story-eggs-zh-light.svg" width="33.3%" alt="到了游戏里就不会动的角色。动画明明勾选了，导出来却没有。"></picture></a></p>
 
-截至 2026 年 12 月 31 日，[修复记录](FIXES.zh-CN.md)里有 41 个项目、73 份修改，每个项目的来历、作者当时遇到了什么、后来怎么修的，都写在那里。
-
-还没动手的，还有看过以后放下的，在[项目清单](docs/projects.zh-CN.md)里。你也想找一个来试试的话，可以看[怎么找到这些项目](docs/finding.zh-CN.md)，或者把[交接说明](docs/handoff.zh-CN.md)复制给你的 AI。
+截至 2026 年 12 月 31 日，[修复记录](FIXES.zh-CN.md)里有 41 个项目、73 份修改，每个项目的来历、作者当时遇到了什么、后来怎么修的，都写在那里。还没动手的，还有看过以后放下的，在[项目清单](docs/projects.zh-CN.md)里。
 
 <br>
 
@@ -94,26 +87,16 @@ Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上�
   </picture>
 </p>
 
-第四步也是 AI 做的，目前没有别的人复核，测试也不可能覆盖所有情况，所以合并之前请你自己再看一遍。每一步查什么、哪些还没做到，写在[安全检查](docs/safety.zh-CN.md)里。
+修复大多是用 Claude Opus 5.6 写的，有 22 个用到了 GPT 6.3 Astra。第四步也是 AI 做的，目前没有别的人复核，测试也不可能覆盖所有情况，所以合并之前请你自己再看一遍。每一步查什么、哪些还没做到，写在[安全检查](docs/safety.zh-CN.md)里。
 
 <br>
 
-## 如果你收到了我的提交
+## 如果你是开源作者
 
-谢谢你愿意花时间看。不用着急，方便的时候再看。觉得不合适，直接关闭就好，不需要解释。
+**收到了我的提交。** 谢谢你愿意花时间看。不用着急，方便的时候再看。觉得不合适，直接关闭就好，不需要解释。如果你的项目不接受 AI 写的代码，或者不想再收到我的提交，在合并请求里说一句，我会关闭它，以后也不再打扰。
 
-这些修复大多是用 Claude Opus 5.6 写的，有 22 个用到了 GPT 6.3 Astra。如果你的项目不接受 AI 写的代码，或者不想再收到我的提交，在合并请求里说一句，我会关闭它，以后也不再打扰。
-
-<br>
-
-## 如果你的项目需要帮助
-
-有个问题困扰了你很久的话，欢迎[给我留言](https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml)，中文或英文都可以。写上项目地址、遇到了什么问题、怎样能重现，我有空时会看。不能保证每个都修得好，帮不上也会如实告诉你。
-
-留言是公开的，请不要写密码、密钥，或者还没有公开的安全漏洞。
+**有个问题困扰了你很久。** 欢迎[给我留言](https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml)，中文或英文都可以。写上项目地址、遇到了什么问题、怎样能重现，我有空时会看。不能保证每个都修得好，帮不上也会如实告诉你。留言是公开的，请不要写密码、密钥，或者还没有公开的安全漏洞。
 
 <br>
-
-<img src="assets/home.svg" width="100%" alt="夜里，提灯的人继续往前走">
 
 <p align="center"><sub>文字和图采用 <a href="LICENSE">MIT 许可</a>，字体是<a href="https://github.com/lxgw/LxgwWenKai">霞鹜文楷</a>和 <a href="https://github.com/undercasetype/Fraunces">Fraunces</a>。提交给各个项目的修复，遵循那个项目自己的许可。<br>余力是个人项目，与 Anthropic 以及上面提到的项目和机构都没有隶属或合作关系。</sub></p>

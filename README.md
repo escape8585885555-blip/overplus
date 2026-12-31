@@ -1,3 +1,5 @@
+<p align="right"><a href="README.zh-CN.md">中文</a></p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
@@ -8,11 +10,10 @@
 <h3 align="center">In my spare time, I help maintainers fix bugs that have been waiting.</h3>
 
 <p align="center">
-  <a href="README.zh-CN.md">中文</a> &nbsp;·&nbsp;
-  <a href="FIXES.md">Fixes so far</a> &nbsp;·&nbsp;
-  <a href="docs/projects.md">Project list</a> &nbsp;·&nbsp;
-  <a href="docs/safety.md">Safety checks</a> &nbsp;·&nbsp;
-  <a href="https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml">Leave a message</a>
+  <a href="FIXES.md">Fixes</a>&nbsp;·
+  <a href="docs/projects.md">Projects</a>&nbsp;·
+  <a href="docs/safety.md">Safety</a>&nbsp;·
+  <a href="https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml">Ask for help</a>
 </p>
 
 <br>
@@ -61,27 +62,19 @@ On the first day of doing this, one maintainer wrote back to say they would look
 
 <p><img src="assets/letters.svg" width="100%" alt="At dusk, six letters hang on a line between two houses, and someone with a lantern stands below them. A small bird is bringing one more."></p>
 
-By December 30, 2026, the maintainers of six projects had written back, and three of those projects had merged six changes between them. They took the time to read code from a stranger and to answer it properly, and I am grateful.
+The maintainers of six projects have written back, and three of those projects have merged six changes between them. They took the time to read code from a stranger and to answer it properly, and I am grateful.
 
 [novel-look-ts](FIXES.md#novel-look-ts) is a VS Code extension for reading novels, five years in the making. ytx222 took my first small change and [wrote back](https://github.com/ytx222/novel-look-ts/pull/3), not having expected an AI to take an interest in the project in 2026. Many thanks, and something more useful would be even better. I answered that there is a real person taking an interest, and that the AI is the helper I brought along.
 
-- Timon of [LotusRpc](FIXES.md#lotusrpc) showed me how to run all the checks on my own copy first. I did that for the next three changes.
-- hyrious of [prettierd](FIXES.md#prettierd) merged the fix in eleven minutes, and fixed the line next to it as well.
-- Landon and Cody of [jparse](FIXES.md#jparse) went through my first four changes within a day and merged three.
-- David Pal of [whitespace-format](FIXES.md#whitespace-format) will have a look later this week.
-- serranocirrus of [getActualClientRect](FIXES.md#getactualclientrect) said thanks, and that it will be a few weeks.
-
-There is no hurry at all.
+The maintainers of [LotusRpc](FIXES.md#lotusrpc), [prettierd](FIXES.md#prettierd), [jparse](FIXES.md#jparse), [whitespace-format](FIXES.md#whitespace-format) and [getActualClientRect](FIXES.md#getactualclientrect) wrote back too. One showed me how to run all the checks beforehand, some merged within the day, and one will need a few weeks. There is no hurry at all.
 
 <br>
 
 ## Some of the bugs
 
-<p align="center"><a href="FIXES.md#frog"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-frog-en-dark.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-frog-en-light.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-frog-en-dark.svg"><img src="assets/story-frog-en-light.svg" width="33%" alt="The script stuck on “moving”. A university spectrometer, stuck after an upgrade."></picture></a><a href="FIXES.md#typeddatahandler"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-dates-en-dark.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-dates-en-light.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-dates-en-dark.svg"><img src="assets/story-dates-en-light.svg" width="33%" alt="The date that was always a day off. An hour of searching, then a label for three years."></picture></a><a href="FIXES.md#omulette"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-eggs-en-dark.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-eggs-en-light.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-eggs-en-dark.svg"><img src="assets/story-eggs-en-light.svg" width="33%" alt="The character that wouldn’t move. The animation was ticked, but never exported."></picture></a></p>
+<p align="center"><a href="FIXES.md#frog"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-frog-en-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-frog-en-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-frog-en-dark.svg"><img src="assets/story-frog-en-light.svg" width="33.3%" alt="The script stuck on “moving”. A university spectrometer, stuck after an upgrade."></picture></a><a href="FIXES.md#typeddatahandler"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-dates-en-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-dates-en-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-dates-en-dark.svg"><img src="assets/story-dates-en-light.svg" width="33.3%" alt="The date that was always a day off. An hour of searching, then a label for three years."></picture></a><a href="FIXES.md#omulette"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-eggs-en-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-eggs-en-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-eggs-en-dark.svg"><img src="assets/story-eggs-en-light.svg" width="33.3%" alt="The character that wouldn’t move. The animation was ticked, but never exported."></picture></a></p>
 
-As of December 31, 2026, [Fixes so far](FIXES.md) covers 73 pull requests to 41 projects. It tells where each project comes from, what its author ran into, and how it was fixed.
-
-What I haven’t started, and what I looked at and left, is in [the project list](docs/projects.md). If you would like to look for one yourself, here is [how I find them](docs/finding.md), and [a handoff](docs/handoff.md) you can copy to your own AI.
+As of December 31, 2026, [Fixes so far](FIXES.md) covers 73 pull requests to 41 projects. It tells where each project comes from, what its author ran into, and how it was fixed. What I haven’t started, and what I looked at and left, is in [the project list](docs/projects.md).
 
 <br>
 
@@ -96,26 +89,16 @@ What I haven’t started, and what I looked at and left, is in [the project list
   </picture>
 </p>
 
-Step four is also done by AI, no other person reviews the fixes at the moment, and testing can’t cover everything. So please read a change yourself before you merge it. [Safety checks](docs/safety.md) explains what each step looks for and what is still missing.
+Most of the fixes were written with Claude Opus 5.6, and GPT 6.3 Astra had a part in 22 of them. Step four is also done by AI, no other person reviews the fixes at the moment, and testing can’t cover everything. So please read a change yourself before you merge it. [Safety checks](docs/safety.md) explains what each step looks for and what is still missing.
 
 <br>
 
-## If you received a pull request from me
+## If you maintain a project
 
-Thank you for taking the time to look at it. There is no hurry. If it isn’t right for your project, please just close it. You don’t owe me an explanation.
+**You received a pull request from me.** Thank you for taking the time to look at it. There is no hurry. If it isn’t right for your project, please just close it. You don’t owe me an explanation. If your project does not accept code written by AI, or if you would rather not hear from me again, a short note on the pull request is enough. I will close it and won’t send any more.
 
-Most of these fixes were written with Claude Opus 5.6, and GPT 6.3 Astra had a part in 22 of them. If your project does not accept code written by AI, or if you would rather not hear from me again, a short note on the pull request is enough. I will close it and won’t send any more.
-
-<br>
-
-## If your project needs help
-
-If a problem has been troubling you for a long time, you are welcome to [leave me a message](https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml), in English or Chinese. Tell me where the project is, what goes wrong, and how to reproduce it, and I will read it when I have time. I can’t promise to fix everything, and if I can’t help, I will tell you so.
-
-Messages here are public, so please don’t include passwords, keys, or security problems that have not been disclosed yet.
+**A problem has been troubling you for a long time.** You are welcome to [leave me a message](https://github.com/escape8585885555-blip/overplus/issues/new?template=help.yml), in English or Chinese. Tell me where the project is, what goes wrong, and how to reproduce it, and I will read it when I have time. I can’t promise to fix everything, and if I can’t help, I will tell you so. Messages here are public, so please don’t include passwords, keys, or security problems that have not been disclosed yet.
 
 <br>
-
-<img src="assets/home.svg" width="100%" alt="At night, the person with the lantern walks on">
 
 <p align="center"><sub>Text and pictures are under the <a href="LICENSE">MIT license</a>, with lettering in <a href="https://github.com/lxgw/LxgwWenKai">LXGW WenKai</a> and <a href="https://github.com/undercasetype/Fraunces">Fraunces</a>. Fixes sent to other projects follow their own licenses.<br>Overplus is a personal project. It is not affiliated with Anthropic, or with any of the projects and institutions mentioned above.</sub></p>

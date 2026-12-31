@@ -472,7 +472,7 @@ Pull request [#14](https://github.com/Partonetrain/trains_tweaks/pull/14)<br>
 
 Once an element on a web page has been rotated or scaled, the browser has no direct way to tell you where it really is and what shape it has. serranocirrus wrote this small library in 2023 to work that out. The README says that development is paused, though there were still commits this October.
 
-[An issue](https://github.com/serranocirrus/getActualClientRect/issues/6) from March 2024 says that the result is a little too low when the page is scrolled all the way down, with no idea why and no hurry. To measure, the library switches transforms off for a moment. That makes the page shorter, and the browser moves the scroll position by itself.
+[An issue](https://github.com/serranocirrus/getActualClientRect/issues/6) from March 2024 says that the result is a little too low when the page is scrolled all the way down, with no idea why and no hurry. To measure, the library switches transforms off for a moment. That makes the page shorter, and the browser moves the scroll position by itself. serranocirrus wrote back with thanks, and will need a few weeks to look at it.
 
 Pull request [#10](https://github.com/serranocirrus/getActualClientRect/pull/10)<br>
 <sub>Tested only in Chrome, not in Firefox or Safari. A few unusual layouts give a worse result than before, as the pull request explains.</sub>
@@ -570,7 +570,7 @@ Pull request [#8](https://github.com/arcann/config_wrangler/pull/8)<br>
 
 It cleans up extra spaces and empty lines in code. David Pal has worked on it for almost four years, and all 341 commits are David's own.
 
-Both problems only happen on Windows. One was [reported by a user](https://github.com/DavidPal/whitespace-format/issues/74) in the last few days: a folder that `--exclude` should skip was not skipped. The other is a crash when the output is saved to a file.
+Both problems only happen on Windows. One was [reported by a user](https://github.com/DavidPal/whitespace-format/issues/74) in the last few days: a folder that `--exclude` should skip was not skipped. The other is a crash when the output is saved to a file. David wrote back to say they would be looked at later in the week.
 
 Pull requests [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)<br>
 <sub>Not tested on a real Windows computer. #76 was tested with Wine.</sub>
