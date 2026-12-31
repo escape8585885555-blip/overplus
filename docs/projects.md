@@ -12,10 +12,10 @@ Everything below is as of December 31, 2026, and comes from public issues, publi
 
 ## Sent
 
-70 pull requests in 38 projects, 6 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
+73 pull requests in 41 projects, 6 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
 
 <details>
-<summary><b>Show the 38 projects</b></summary>
+<summary><b>Show the 41 projects</b></summary>
 <br>
 
 | Project | The problem |
@@ -58,6 +58,9 @@ Everything below is as of December 31, 2026, and comes from public issues, publi
 | [board-score-hub](https://github.com/cophilot/board-score-hub) | Printed score sheets have the wrong date and a blank last score [#28](https://github.com/cophilot/board-score-hub/issues/28)<br><sub>Pull request [#89](https://github.com/cophilot/board-score-hub/pull/89)</sub> |
 | [cTune](https://github.com/An7ar35/ctune) | The interface is only in English, and the author would like to add other languages [#35](https://github.com/An7ar35/ctune/issues/35)<br><sub>Pull request [#41](https://github.com/An7ar35/ctune/pull/41)</sub> |
 | [nisardev](https://github.com/fastice/nisardev) | When some GPS points are left out, the others are judged by the wrong error limit. Found while reading the code<br><sub>Pull requests [#3](https://github.com/fastice/nisardev/pull/3) · [#4](https://github.com/fastice/nisardev/pull/4)</sub> |
+| [syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | Videos in the album only show a still picture, and the author hoped someone could add playback [#15](https://github.com/Caleb9/syno-photo-frame/issues/15)<br><sub>Pull request [#44](https://github.com/Caleb9/syno-photo-frame/pull/44)</sub> |
+| [t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size takes several seconds [#5](https://github.com/123wzx515/t10-novel-reader/issues/5)<br><sub>Pull request [#16](https://github.com/123wzx515/t10-novel-reader/pull/16)</sub> |
+| [bilichat-request](https://github.com/Well2333/bilichat-request) | The font setting for screenshots of posts has no effect [#46](https://github.com/Well2333/bilichat-request/issues/46)<br><sub>Pull request [#58](https://github.com/Well2333/bilichat-request/pull/58)</sub> |
 
 Some problems turned up in testing, others in a reply from a maintainer. A pull request counts once, even when it fixes several things.
 

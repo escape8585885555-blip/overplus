@@ -11,7 +11,7 @@
 
 这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2013 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-截至 2026 年 12 月 31 日，这里记着 38 个项目、70 份合并请求。六个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，三个项目合并了六份修改。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+截至 2026 年 12 月 31 日，这里记着 41 个项目、73 份合并请求。六个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，三个项目合并了六份修改。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
 
 点开每个项目，可以看它的故事和我修了什么。
 
@@ -383,6 +383,51 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 
 </details>
 
+<details>
+<summary><b>syno-photo-frame</b>：用树莓派做的家庭电子相框，Piotr Karasiński 写了三年多</summary>
+<br>
+
+给树莓派接上一块屏幕，它就是一个电子相框，轮着放家里 NAS 相册里的照片。Piotr Karasiński（Caleb9）最早是给自己做的，因为 Synology 的网页三四秒就换一张，太快了。从 2023 年写到现在，换图的效果、拍照的日期和地点，都有了。
+
+2024 年 7 月，一位用户问[相册里的视频能不能也播出来](https://github.com/Caleb9/syno-photo-frame/issues/15)，现在只看得到一张封面。Piotr 当天就回了，说自己试过，还没找到办法把视频从相册里读出来交给 ffmpeg，在树莓派上大概还得做缓冲，只好先放下。这个 issue 一直留着，等一位懂的人来。
+
+我从 Piotr 停下的地方接着试。先把整段短视频存成一个临时文件，再交给 FFmpeg，就不用一边下载一边放了。启动时加上 `--play-videos`，封面还是先出来，然后在同一个窗口里不出声地放一小段，放完停在最后一帧，等着换下一张。视频太大、下载不了或者打不开，就还是那张封面，相框不会停住。没有加这个选项，一切和以前一样。
+
+合并请求 [#44](https://github.com/Caleb9/syno-photo-frame/pull/44)<br>
+<sub>用两段生成的小视频和模拟的画面测的。没有连过真的 Synology NAS，也没有在树莓派上跑过，那里放得流不流畅还不知道。需要 FFmpeg 7 以上，视频最大 32 MB。</sub>
+
+</details>
+
+<details>
+<summary><b>t10-novel-reader</b>：在词典笔上看小说的阅读器，123wzx515 在 2026 年 12 月公开的</summary>
+<br>
+
+阿尔法蛋 T10 是一支查单词用的词典笔，屏幕是窄窄的一条。123wzx515 给它写了一个阅读器，把自己的 TXT 小说传进去，横过来就能看，读到哪里也都记得。项目 12 月 19 日才公开。维护说明里给自己列了一张十分钟的清单，写着做不完就停下，不必有负罪感。
+
+公开当天，123wzx515 就把还想改进的地方写成了 issue。[其中一个](https://github.com/123wzx515/t10-novel-reader/issues/5)说，读一本约 98 万字的书，调一次字号要等好几秒，连着点几下还会排队。慢在哪里、可以从哪里改、怎么测，都写清楚了，还提醒阅读的位置不能丢。
+
+原来每调一次，整本书都要重新读一遍，再重新拆成一行一行。其实调行距的时候，每一行的字都没有变，重新分页就够了；调字号要重新换行，但不用再读一遍文件。我用一本差不多长的测试书，在电脑上调一次字号从 421 毫秒降到 27 毫秒，调一次行距从 409 毫秒降到 1 毫秒多。每一页的内容和以前一样，刚才读到的那句话也还在眼前。
+
+合并请求 [#16](https://github.com/123wzx515/t10-novel-reader/pull/16)<br>
+<sub>在 Linux 电脑上测的。没有在真的 T10 上试过，笔上能快多少还不知道。</sub>
+
+</details>
+
+<details>
+<summary><b>bilichat-request</b>：给 B 站视频和动态截图的服务，Well2333 写了两年</summary>
+<br>
+
+它把 B 站的视频、动态和专栏截成图片，聊天机器人可以拿去发到群里，也能留意谁开播、谁发了新动态。Well2333 从 2024 年 12 月写起，两年了。
+
+那个月，有人来问[截图里的字体到底怎么换](https://github.com/Well2333/nonebot-plugin-bilichat/issues/269)，系统字体改过，样式也加过，都没有用。Well2333 回答说，测试这个功能时遇到过截图超时，还没找到原因。问题最早是在另一个仓库里提的，2025 年 9 月，Well2333 又把它[搬到了这边](https://github.com/Well2333/bilichat-request/issues/46)，没有让它丢掉。
+
+我试的时候，日志里明明写着“字体加载完成”，截出来的却还是网页自己的字体。程序只等网页说字体都好了，可是用户选的那一款，从来没有交给过网页。现在会先把它用到要截的那张卡片上，等文字重新排好，再量高度、截图，后面几行就不会被切掉。字体文件坏了或者太慢，就用回网页的字体，图照样发得出去。
+
+合并请求 [#58](https://github.com/Well2333/bilichat-request/pull/58)<br>
+<sub>用本地的测试页面试的，没有连真的 B 站页面，也没有接上聊天机器人。当年那次超时是不是同一个原因，还说不准。</sub>
+
+</details>
+
 ## 游戏、网页和嵌入式开发
 
 <p><img src="assets/play.svg" width="100%" alt="方块小猪、走路的鸡蛋、歪着的网页，还有开着莲花的芯片"></p>
@@ -688,6 +733,8 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 - [jparse #85](https://github.com/xexyl/jparse/pull/85)：改了释放内存的地方，也改了 `-e` 和 `-Q` 对标准输入的处理。
 - [NUAA_ClassSchedule #49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49)：解析课表的部分换成了新写的，导出的日程条数会和以前不同。
 - [cTune #41](https://github.com/An7ar35/ctune/pull/41)：新增了读取语言文件的代码，也改了读写配置文件的地方。语言文件只从 cTune 自己的配置目录里读，带 `%` 的译文会跳过。
+- [syno-photo-frame #44](https://github.com/Caleb9/syno-photo-frame/pull/44)：加上 `--play-videos` 以后，会从相册下载原视频，写进临时文件，再启动 FFmpeg。新增了依赖 tempfile，我核对过，锁定文件里的校验值与 crates.io 一致。
+- [bilichat-request #58](https://github.com/Well2333/bilichat-request/pull/58)：把本地的字体文件交给网页使用，只接受字体目录里的文件名。动态截图时，不再按网页给出的网址下载字体。
 
 <details>
 <summary><b>按条目列出的清单</b></summary>
@@ -695,7 +742,9 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 
 | 项目 | 修了什么 | 合并请求 |
 | --- | --- | --- |
+| [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | 长篇小说调一次字号或行距，要等好几秒 | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) |
 | [An7ar35/ctune](https://github.com/An7ar35/ctune) | 只有英文界面，按标签时的点击范围在中文下偏宽 | [#41](https://github.com/An7ar35/ctune/pull/41) |
+| [Caleb9/syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | 相册里的视频只显示一张封面 | [#44](https://github.com/Caleb9/syno-photo-frame/pull/44) |
 | [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上 `--exclude` 认不出反斜杠路径，该跳过的文件也被改了 | [#75](https://github.com/DavidPal/whitespace-format/pull/75) |
 |  | Windows 上把输出存到文件时程序崩溃 | [#76](https://github.com/DavidPal/whitespace-format/pull/76) |
 | [Diamomond/DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | 机器人每天要重启才知道换了一天，另修三处相关问题 | [#2](https://github.com/Diamomond/DonnerstagBot/pull/2) |
@@ -709,6 +758,7 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 |  | 直接传入表格数据时报错，单独的元数据表被忽略 | [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) |
 | [Tai-Zhou/ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | 连点两次“加载更多”，少一篇新闻，多一个按钮 | [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13) |
 | [R-a-dio/valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | 电台的 DJ 照片排成四列时，第一排后两张偏高 | [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28) |
+| [Well2333/bilichat-request](https://github.com/Well2333/bilichat-request) | 动态截图换不了字体 | [#58](https://github.com/Well2333/bilichat-request/pull/58) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | 免费账号无法上传，非英文文件名变成乱码 | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
 | [arcann/config_wrangler](https://github.com/arcann/config_wrangler) | 没有配置文件时，不能只从环境变量读取 | [#8](https://github.com/arcann/config_wrangler/pull/8) |
 | [astro-otter/otter-web](https://github.com/astro-otter/otter-web) | 手机上六个链接只看得到两个，提交论文的表单比屏幕还宽 | [#56](https://github.com/astro-otter/otter-web/pull/56) |

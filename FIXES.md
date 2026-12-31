@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2013. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of December 31, 2026, this page covers 70 pull requests across 38 projects. Maintainers of six projects have [written back](README.md#letters-back), and three projects have merged six of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of December 31, 2026, this page covers 73 pull requests across 41 projects. Maintainers of six projects have [written back](README.md#letters-back), and three projects have merged six of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -383,6 +383,51 @@ Pull request [#41](https://github.com/An7ar35/ctune/pull/41)<br>
 
 </details>
 
+<details>
+<summary><b>syno-photo-frame</b>: a digital photo frame made with a Raspberry Pi, by Piotr Karasiński for more than three years</summary>
+<br>
+
+Connect a Raspberry Pi to a screen and it becomes a photo frame that goes through the album on your home NAS. Piotr Karasiński (Caleb9) first made it for a frame at home, because Synology’s own web page moved on every three or four seconds, which was too fast. Piotr has worked on it since 2023, and it now has transitions and can show when and where a photo was taken.
+
+In July 2024 someone asked [whether videos in the album could play too](https://github.com/Caleb9/syno-photo-frame/issues/15), since only a still picture was shown. Piotr answered the same day. There had been some experiments, but no way yet to read a video from the album and hand it to ffmpeg, and a Raspberry Pi would probably need some buffering as well. So the idea was put aside and the issue left open for someone who knew how.
+
+I picked it up where Piotr had stopped. A short video is first saved whole in a temporary file and then handed to FFmpeg, so it does not have to play while it downloads. With `--play-videos`, the still picture comes up as before, then the clip plays without sound in the same window and rests on its last frame until the next photo. If a video is too large, cannot be downloaded or cannot be opened, the still picture stays and the frame carries on. Without the option, nothing changes.
+
+Pull request [#44](https://github.com/Caleb9/syno-photo-frame/pull/44)<br>
+<sub>Tested with two generated clips and a simulated screen. I have not connected to a real Synology NAS or run it on a Raspberry Pi, so I do not know how smoothly it plays there. It needs FFmpeg 7 or newer, and videos can be up to 32 MB.</sub>
+
+</details>
+
+<details>
+<summary><b>t10-novel-reader</b>: reads novels on a dictionary pen, published by 123wzx515 in December 2026</summary>
+<br>
+
+The Alpha Egg T10 is a pen for looking up words, with a long, narrow screen. 123wzx515 wrote a reader for it. You copy your own text files over, turn the pen sideways and read, and it remembers where you were. It has been public only since December 19. The maintenance notes include a ten-minute checklist, and say to stop when time runs out and not to feel guilty about it.
+
+On the day it was published, 123wzx515 also wrote down what could still be better. [One of the issues](https://github.com/123wzx515/t10-novel-reader/issues/5) says that in a novel of about 980,000 characters, changing the font size takes several seconds, and quick taps pile up. It explains where the time goes, what could be tried and how to measure it, and asks that the reader’s place not be lost.
+
+Each change used to read the whole book again and split it into lines again. But when only the line spacing changes, every line keeps the same words, so new page breaks are enough. A new font size needs new lines, but not another read of the file. With a test book of about the same length, on a computer, changing the font size went from 421 to 27 milliseconds, and the line spacing from 409 to just over 1. Every page has the same text as before, and the sentence you were reading is still in front of you.
+
+Pull request [#16](https://github.com/123wzx515/t10-novel-reader/pull/16)<br>
+<sub>Measured on a Linux computer. I have not tried it on a real T10, so I do not know how much faster it is on the pen.</sub>
+
+</details>
+
+<details>
+<summary><b>bilichat-request</b>: takes screenshots of Bilibili videos and posts, by Well2333 for two years</summary>
+<br>
+
+It turns videos, posts and articles on Bilibili into pictures that a chat bot can send to a group, and it can watch for new streams and posts. Well2333 started it in December 2024.
+
+That month someone asked [how to change the font in the screenshots](https://github.com/Well2333/nonebot-plugin-bilichat/issues/269). They had tried the system fonts and extra styles, and nothing worked. Well2333 answered that screenshots had timed out while testing this feature, and that the cause had not been found yet. The question was first asked in another repository. In September 2025 Well2333 [moved it here](https://github.com/Well2333/bilichat-request/issues/46), so it did not get lost.
+
+When I tried it, the log said that the fonts had loaded, but the picture still used the page’s own font. The program only waited for the page to say its fonts were ready, and the font you had chosen was never given to the page. Now it is applied to the card first. Once the text has settled, the card is measured and the picture taken, so the last lines are not cut off. If the font file is broken or too slow, the page’s own font is used and the picture still goes out.
+
+Pull request [#58](https://github.com/Well2333/bilichat-request/pull/58)<br>
+<sub>Tested on local pages. I did not connect to Bilibili or to a chat bot. I cannot say whether the timeouts back then had the same cause.</sub>
+
+</details>
+
 ## For games, web pages and small devices
 
 <p><img src="assets/play.svg" width="100%" alt="Blocky pigs, an egg out walking, a tilted web page, and a chip with a lotus on it"></p>
@@ -688,6 +733,8 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 - [jparse #85](https://github.com/xexyl/jparse/pull/85) changes where memory is freed, and how `-e` and `-Q` treat standard input.
 - [NUAA_ClassSchedule #49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49) replaces the part that reads the timetable, so the number of exported events will differ from before.
 - [cTune #41](https://github.com/An7ar35/ctune/pull/41) adds code that reads language files, and changes how the configuration file is read and saved. Language files are only read from cTune’s own configuration directory, and translations containing `%` are skipped.
+- [syno-photo-frame #44](https://github.com/Caleb9/syno-photo-frame/pull/44): with `--play-videos`, it downloads the original video from the album, writes it to a temporary file and starts FFmpeg. It adds the dependency tempfile, and I checked that the checksums in the lock file match crates.io.
+- [bilichat-request #58](https://github.com/Well2333/bilichat-request/pull/58) hands a local font file to the page, and only accepts file names inside the font directory. When taking screenshots of posts, it no longer downloads fonts from addresses given by the page.
 
 <details>
 <summary><b>The same fixes as a list</b></summary>
@@ -695,7 +742,9 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 
 | Project | What was fixed | Pull request |
 | --- | --- | --- |
+| [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size or line spacing took seconds | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) |
 | [An7ar35/ctune](https://github.com/An7ar35/ctune) | The interface was only in English, and tabs with Chinese labels had too wide a click area | [#41](https://github.com/An7ar35/ctune/pull/41) |
+| [Caleb9/syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | Videos in the album were only shown as a still picture | [#44](https://github.com/Caleb9/syno-photo-frame/pull/44) |
 | [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | On Windows, `--exclude` did not match paths with backslashes, so excluded files were still changed | [#75](https://github.com/DavidPal/whitespace-format/pull/75) |
 |  | Crash on Windows when the output is redirected to a file | [#76](https://github.com/DavidPal/whitespace-format/pull/76) |
 | [Diamomond/DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | The bot had to be restarted every day to notice the date had changed, plus three related problems | [#2](https://github.com/Diamomond/DonnerstagBot/pull/2) |
@@ -709,6 +758,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | Passing in a dataframe failed, and a separate metadata table was ignored | [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) |
 | [Tai-Zhou/ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | Asking for the next page twice lost a story and left two buttons | [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13) |
 | [R-a-dio/valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | In a row of four DJs the last two photos sat too high | [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28) |
+| [Well2333/bilichat-request](https://github.com/Well2333/bilichat-request) | The font in screenshots of posts could not be changed | [#58](https://github.com/Well2333/bilichat-request/pull/58) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | Uploads failed for free accounts, and non-ASCII file names were garbled | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
 | [arcann/config_wrangler](https://github.com/arcann/config_wrangler) | Without a configuration file, settings could not be read from environment variables alone | [#8](https://github.com/arcann/config_wrangler/pull/8) |
 | [astro-otter/otter-web](https://github.com/astro-otter/otter-web) | On a phone only two of six links could be seen, and the paper form was wider than the screen | [#56](https://github.com/astro-otter/otter-web/pull/56) |

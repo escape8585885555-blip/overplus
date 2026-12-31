@@ -79,7 +79,7 @@ There is no hurry at all.
 
 <p align="center"><a href="FIXES.md#frog"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-frog-en-dark.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-frog-en-light.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-frog-en-dark.svg"><img src="assets/story-frog-en-light.svg" width="33%" alt="The script stuck on “moving”. A university spectrometer, stuck after an upgrade."></picture></a><a href="FIXES.md#typeddatahandler"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-dates-en-dark.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-dates-en-light.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-dates-en-dark.svg"><img src="assets/story-dates-en-light.svg" width="33%" alt="The date that was always a day off. An hour of searching, then a label for three years."></picture></a><a href="FIXES.md#omulette"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-eggs-en-dark.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-eggs-en-light.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-eggs-en-dark.svg"><img src="assets/story-eggs-en-light.svg" width="33%" alt="The character that wouldn’t move. The animation was ticked, but never exported."></picture></a></p>
 
-As of December 31, 2026, [Fixes so far](FIXES.md) covers 70 pull requests to 38 projects. It tells where each project comes from, what its author ran into, and how it was fixed.
+As of December 31, 2026, [Fixes so far](FIXES.md) covers 73 pull requests to 41 projects. It tells where each project comes from, what its author ran into, and how it was fixed.
 
 What I haven’t started, and what I looked at and left, is in [the project list](docs/projects.md). If you would like to look for one yourself, here is [how I find them](docs/finding.md), and [a handoff](docs/handoff.md) you can copy to your own AI.
 
@@ -104,7 +104,7 @@ Step four is also done by AI, no other person reviews the fixes at the moment, a
 
 Thank you for taking the time to look at it. There is no hurry. If it isn’t right for your project, please just close it. You don’t owe me an explanation.
 
-Most of these fixes were written with Claude Opus 5.6, and GPT 6.3 Astra had a part in 19 of them. If your project does not accept code written by AI, or if you would rather not hear from me again, a short note on the pull request is enough. I will close it and won’t send any more.
+Most of these fixes were written with Claude Opus 5.6, and GPT 6.3 Astra had a part in 22 of them. If your project does not accept code written by AI, or if you would rather not hear from me again, a short note on the pull request is enough. I will close it and won’t send any more.
 
 <br>
 

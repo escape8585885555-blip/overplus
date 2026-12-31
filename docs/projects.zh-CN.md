@@ -12,10 +12,10 @@
 
 ## 已经提交的
 
-38 个项目，70 份合并请求，其中 6 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+41 个项目，73 份合并请求，其中 6 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
 
 <details>
-<summary><b>展开 38 个项目</b></summary>
+<summary><b>展开 41 个项目</b></summary>
 <br>
 
 | 项目 | 原来的问题 |
@@ -58,6 +58,9 @@
 | [board-score-hub](https://github.com/cophilot/board-score-hub) | 打印出来的日期不对，最后一格分数是空的 [#28](https://github.com/cophilot/board-score-hub/issues/28)<br><sub>合并请求 [#89](https://github.com/cophilot/board-score-hub/pull/89)</sub> |
 | [cTune](https://github.com/An7ar35/ctune) | 界面只有英文，作者想加上切换语言 [#35](https://github.com/An7ar35/ctune/issues/35)<br><sub>合并请求 [#41](https://github.com/An7ar35/ctune/pull/41)</sub> |
 | [nisardev](https://github.com/fastice/nisardev) | 去掉一部分 GPS 测点后，其余测点的误差标准对不上。读代码时发现的<br><sub>合并请求 [#3](https://github.com/fastice/nisardev/pull/3) · [#4](https://github.com/fastice/nisardev/pull/4)</sub> |
+| [syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | 相册里的视频只显示一张封面，作者想等懂的人来加上播放 [#15](https://github.com/Caleb9/syno-photo-frame/issues/15)<br><sub>合并请求 [#44](https://github.com/Caleb9/syno-photo-frame/pull/44)</sub> |
+| [t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | 读长篇小说时，调一次字号要等好几秒 [#5](https://github.com/123wzx515/t10-novel-reader/issues/5)<br><sub>合并请求 [#16](https://github.com/123wzx515/t10-novel-reader/pull/16)</sub> |
+| [bilichat-request](https://github.com/Well2333/bilichat-request) | 动态截图的字体设置不起作用 [#46](https://github.com/Well2333/bilichat-request/issues/46)<br><sub>合并请求 [#58](https://github.com/Well2333/bilichat-request/pull/58)</sub> |
 
 有些问题是测试时碰见的，有些是作者回信时提到的。一份合并请求有时会一起改几处，这里只算一份。
 
