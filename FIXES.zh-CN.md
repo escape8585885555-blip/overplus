@@ -11,7 +11,7 @@
 
 这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2013 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-截至 2026 年 12 月 31 日，这里记着 41 个项目、73 份合并请求。六个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，三个项目合并了六份修改。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+截至 2026 年 12 月 31 日，这里记着 44 个项目、76 份合并请求。六个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，四个项目合并了七份修改。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
 
 点开每个项目，可以看它的故事和我修了什么。
 
@@ -281,9 +281,9 @@ Bangumi 是很多人用来记录看过哪些动画的网站，这个组件让大
 
 [修改后](https://github.com/Tai-Zhou/ITH2Ome/pull/13)，同一页只请求一次，拿到内容才换掉按钮，等的时候多点几下也没关系。
 
-同一份修改里还理顺了几处：刷新以后，先前没回来的旧内容不会再混进新列表；翻到空的一页会正常结束；网络出错以后，可以再点一次重试。
+同一份修改里还理顺了几处：刷新以后，先前没回来的旧内容不会再混进新列表；翻到空的一页会正常结束；网络出错以后，可以再点一次重试。12 月 31 日，Tai-Zhou 合并了这份修改。
 
-合并请求 [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)<br>
+合并请求 [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)（已合并）<br>
 <sub>在 Node 里模拟了新闻和它们送到的先后次序，十项检查都通过了。没有接线上接口，也没在 VS Code 界面里试。</sub>
 
 </details>
@@ -528,6 +528,36 @@ Minecraft 的模组，把许多原版里写死的规则变成可以自己调的�
 
 </details>
 
+<details>
+<summary><b>FlashDB</b>：给小设备用的数据库，armink 写了六年多</summary>
+<br>
+
+手环、温湿度传感器这样的小设备没有硬盘，数据都存在一小块闪存里。FlashDB 就是给它们用的数据库，可以存设置，也可以按时间一条一条地记。armink 从 2020 年 5 月写起，六年多了，两百多次提交是自己的，这个月还在改。
+
+记录写满以后，可以选择停下来，也可以从最旧的开始覆盖。2026 年 12 月，一位用户说，自己[开始时选了写满就停](https://github.com/armink/FlashDB/issues/451)，后来想改成覆盖旧的，却怎么也写不进去，只能把数据全部清掉。armink 看过代码，确认是个问题，还把原因和该改的地方都写在了下面。
+
+我就从 armink 指出的地方改起。原来只有在刚好写满的那一刻，程序才会看要不要覆盖；要是早就满了，它就一直说满了。现在每次都会看。我用很小的一块空间试，写到第 29 条时满了。打开覆盖以后，这一条写了进去，最旧的 14 条让出了位置，后面的都还在，重启以后再看也是这样。
+
+合并请求 [#462](https://github.com/armink/FlashDB/pull/462)<br>
+<sub>在电脑上和 QEMU 模拟的设备里测过。没有在真的开发板上试过，也没有试过写到一半断电。</sub>
+
+</details>
+
+<details>
+<summary><b>版匠 Banjiang</b>：把包装图分成一层一层来改的工作台，2026 年 12 月公开的</summary>
+<br>
+
+做包装设计，常常要在旧稿上改：“12 卷装”换成“10 卷装”，图案挪个位置，印之前再检查一遍。版匠把文字、图案和商标分成一层一层的，每一层都能单独改，最后导出分层的 PSD，让设计师接着改。项目 12 月 22 日公开，README 里写着最想和大家一起解决的三个问题，还特地说，设计师也能参与，拿例子改一张图，说说哪一步还得回 Photoshop 里重做就行。
+
+三个问题都配了例子，跑一下就能看到。[第一个](https://github.com/13111655587xl-jpg/banjiang/issues/1)最容易让人吃亏：两个同色的图案叠在一起，点一下“后景去重”，下面那层被挡住的地方就被擦掉了。整张图看不出变化，等有人把上面的图案挪开，才发现下面缺了一块。另外两个，一个是[软件自己排好的尺寸，下一步却提醒分辨率不够](https://github.com/13111655587xl-jpg/banjiang/issues/2)，一个是[已经隐藏的文字还会影响对齐的评分](https://github.com/13111655587xl-jpg/banjiang/issues/3)。
+
+这次三个一起修了。现在只有两层完全一样时，才会把下面那层藏起来，原图还在，随时可以放回去；只叠住一部分的，两层都留着。作者在第二个问题里叮嘱过，不要只是把标准放低。我就多试了几种尺寸，结果还碰到一个相反的情况：画布真的少了一个像素，软件却没有提醒。这一处也改好了。
+
+合并请求 [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)<br>
+<sub>在电脑的浏览器里测的。没有试过 macOS 桌面版，没有在 Photoshop 里打开过导出的文件，也没有在印厂打样。</sub>
+
+</details>
+
 ## 命令行和开发工具
 
 <p><img src="assets/tools.svg" width="100%" alt="一张工作台，上面有终端、马灯、文档和工具"></p>
@@ -712,6 +742,21 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 
 </details>
 
+<details>
+<summary><b>yolo-fast-label（标循环）</b>：教电脑认东西的标注工具，cocoany 在 2026 年 12 月公开的</summary>
+<br>
+
+想让电脑从照片里认出安全帽，得先有人在很多照片上把安全帽一个一个框出来。标循环把这件事放进一个网页里：人先框一些，拿去训练，再让模型帮着框，人只要检查和修改，然后接着训练。照片默认都留在自己的电脑上。
+
+cocoany 12 月 31 日才把它公开，当天就写好了五个 issue，留给想帮忙的人，每个都说清楚要做什么、做到什么样才算好。[其中一个](https://github.com/cocoany/yolo-fast-label/issues/5)说，项目主要是在 Windows 上做的，Linux 和 macOS 上选文件夹的窗口还没有好好试过，担心用别的系统的人会卡在这一步。
+
+我在 Linux 上试，果然会遇到：要选文件夹，窗口没有出来，页面上也什么都没说。原来窗口打不开的时候，程序以为是人点了取消，就安静地结束了。现在这两种情况分开了。点了取消，就到此为止；窗口打不开，就换 Python 自带的窗口再试，还是不行，页面上会告诉你该检查什么。Windows 用的还是原来的窗口。
+
+合并请求 [#6](https://github.com/cocoany/yolo-fast-label/pull/6)<br>
+<sub>只在 Linux 上真的打开过窗口。macOS 和 Windows 是模拟着测的，没有在真机上试过。</sub>
+
+</details>
+
 ## 请多留意的几处
 
 有些改动碰到了依赖、构建设置，或者会删除文件、格式化硬盘、启动别的程序的代码。这些地方更容易出问题，我单独列在这里，请作者合并前多看一眼。
@@ -735,6 +780,8 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 - [cTune #41](https://github.com/An7ar35/ctune/pull/41)：新增了读取语言文件的代码，也改了读写配置文件的地方。语言文件只从 cTune 自己的配置目录里读，带 `%` 的译文会跳过。
 - [syno-photo-frame #44](https://github.com/Caleb9/syno-photo-frame/pull/44)：加上 `--play-videos` 以后，会从相册下载原视频，写进临时文件，再启动 FFmpeg。新增了依赖 tempfile，我核对过，锁定文件里的校验值与 crates.io 一致。
 - [bilichat-request #58](https://github.com/Well2333/bilichat-request/pull/58)：把本地的字体文件交给网页使用，只接受字体目录里的文件名。动态截图时，不再按网页给出的网址下载字体。
+- [yolo-fast-label #6](https://github.com/cocoany/yolo-fast-label/pull/6)：系统的选择窗口打不开时，会另外启动一个 Python 程序（`studio/tk_picker.py`）来开窗口。macOS 上调用系统窗口的写法也改了，没有在 Mac 上试过。
+- [FlashDB #462](https://github.com/armink/FlashDB/pull/462)：打开覆盖以后，会先擦掉最旧的一块记录，再往里写。没有打开时不会擦。擦除或读取失败，会把错误报出来，不再接着写。
 
 <details>
 <summary><b>按条目列出的清单</b></summary>
@@ -743,6 +790,7 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 | 项目 | 修了什么 | 合并请求 |
 | --- | --- | --- |
 | [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | 长篇小说调一次字号或行距，要等好几秒 | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) |
+| [banjiang](https://github.com/13111655587xl-jpg/banjiang) | 去掉重复图案时会擦出缺口；尺寸够了仍提示分辨率不足；隐藏的文字影响对齐评分 | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) |
 | [An7ar35/ctune](https://github.com/An7ar35/ctune) | 只有英文界面，按标签时的点击范围在中文下偏宽 | [#41](https://github.com/An7ar35/ctune/pull/41) |
 | [Caleb9/syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | 相册里的视频只显示一张封面 | [#44](https://github.com/Caleb9/syno-photo-frame/pull/44) |
 | [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上 `--exclude` 认不出反斜杠路径，该跳过的文件也被改了 | [#75](https://github.com/DavidPal/whitespace-format/pull/75) |
@@ -756,12 +804,14 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 | [Partonetrain/trains_tweaks](https://github.com/Partonetrain/trains_tweaks) | `/kill_non_players` 会漏掉一些生物，偶尔还会让服务器卡死 | [#14](https://github.com/Partonetrain/trains_tweaks/pull/14) |
 | [RJbalikian/wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) | 自带的类型设置装不下 12 位的井编号，不同的井变成同一个编号 | [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) |
 |  | 直接传入表格数据时报错，单独的元数据表被忽略 | [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) |
-| [Tai-Zhou/ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | 连点两次“加载更多”，少一篇新闻，多一个按钮 | [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13) |
+| [Tai-Zhou/ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | 连点两次“加载更多”，少一篇新闻，多一个按钮 | [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)（已合并） |
 | [R-a-dio/valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | 电台的 DJ 照片排成四列时，第一排后两张偏高 | [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28) |
 | [Well2333/bilichat-request](https://github.com/Well2333/bilichat-request) | 动态截图换不了字体 | [#58](https://github.com/Well2333/bilichat-request/pull/58) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | 免费账号无法上传，非英文文件名变成乱码 | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
 | [arcann/config_wrangler](https://github.com/arcann/config_wrangler) | 没有配置文件时，不能只从环境变量读取 | [#8](https://github.com/arcann/config_wrangler/pull/8) |
+| [armink/FlashDB](https://github.com/armink/FlashDB) | 写满以后再打开“覆盖旧记录”，还是写不进去 | [#462](https://github.com/armink/FlashDB/pull/462) |
 | [astro-otter/otter-web](https://github.com/astro-otter/otter-web) | 手机上六个链接只看得到两个，提交论文的表单比屏幕还宽 | [#56](https://github.com/astro-otter/otter-web/pull/56) |
+| [cocoany/yolo-fast-label](https://github.com/cocoany/yolo-fast-label) | 在 Linux 上，选文件夹的窗口打不开时没有任何提示 | [#6](https://github.com/cocoany/yolo-fast-label/pull/6) |
 | [cophilot/board-score-hub](https://github.com/cophilot/board-score-hub) | 打印的计分表日期不对，最后一格分数是空的，名字被切掉 | [#89](https://github.com/cophilot/board-score-hub/pull/89) |
 | [cyanochroite/celestine](https://github.com/cyanochroite/celestine) | 检查工具要求的换行和大多数文件不一样 | [#25](https://github.com/cyanochroite/celestine/pull/25) |
 |  | 两个版本的 Python 跑不起来测试，另一个有一项不通过 | [#26](https://github.com/cyanochroite/celestine/pull/26) |

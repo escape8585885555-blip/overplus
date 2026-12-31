@@ -12,10 +12,10 @@ Everything below is as of December 31, 2026, and comes from public issues, publi
 
 ## Sent
 
-73 pull requests in 41 projects, 6 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
+76 pull requests in 44 projects, 7 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
 
 <details>
-<summary><b>Show the 41 projects</b></summary>
+<summary><b>Show the 44 projects</b></summary>
 <br>
 
 | Project | The problem |
@@ -50,7 +50,7 @@ Everything below is as of December 31, 2026, and comes from public issues, publi
 | [prettierd](https://github.com/hyrious/prettierd) | The plugin cannot connect to its own background process [#3](https://github.com/hyrious/prettierd/issues/3)<br><sub>Pull requests [#5](https://github.com/hyrious/prettierd/pull/5) (merged) · [#6](https://github.com/hyrious/prettierd/pull/6) (merged)</sub> |
 | [config_wrangler](https://github.com/arcann/config_wrangler) | If one configuration source fails to load, the others are not used either [#1](https://github.com/arcann/config_wrangler/issues/1)<br><sub>Pull request [#8](https://github.com/arcann/config_wrangler/pull/8)</sub> |
 | [black-holes.org](https://github.com/sxs-collaboration/www_black-holes_org) | Part of the animation in a relativity lesson from 2013 cannot be seen on a phone<br><sub>Pull request [#565](https://github.com/sxs-collaboration/www_black-holes_org/pull/565)</sub> |
-| [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | Clicking “Load more” twice loses a story and leaves two buttons<br><sub>Pull request [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)</sub> |
+| [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | Clicking “Load more” twice loses a story and leaves two buttons<br><sub>Pull request [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13) (merged)</sub> |
 | [valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | When four DJ photos fit in a row, the last two sit too high<br><sub>Pull request [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28)</sub> |
 | [celestine](https://github.com/cyanochroite/celestine) | The line ending settings don’t match the files, and the four tests don’t run on some versions of Python<br><sub>Pull requests [#25](https://github.com/cyanochroite/celestine/pull/25) · [#26](https://github.com/cyanochroite/celestine/pull/26)</sub> |
 | [NUAA_ClassSchedule](https://github.com/miaotony/NUAA_ClassSchedule) | Three periods in a row become two calendar events [#11](https://github.com/miaotony/NUAA_ClassSchedule/issues/11)<br><sub>Pull request [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49)</sub> |
@@ -61,6 +61,9 @@ Everything below is as of December 31, 2026, and comes from public issues, publi
 | [syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | Videos in the album only show a still picture, and the author hoped someone could add playback [#15](https://github.com/Caleb9/syno-photo-frame/issues/15)<br><sub>Pull request [#44](https://github.com/Caleb9/syno-photo-frame/pull/44)</sub> |
 | [t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size takes several seconds [#5](https://github.com/123wzx515/t10-novel-reader/issues/5)<br><sub>Pull request [#16](https://github.com/123wzx515/t10-novel-reader/pull/16)</sub> |
 | [bilichat-request](https://github.com/Well2333/bilichat-request) | The font setting for screenshots of posts has no effect [#46](https://github.com/Well2333/bilichat-request/issues/46)<br><sub>Pull request [#58](https://github.com/Well2333/bilichat-request/pull/58)</sub> |
+| [FlashDB](https://github.com/armink/FlashDB) | Once the log is full, allowing it to write over old records has no effect [#451](https://github.com/armink/FlashDB/issues/451)<br><sub>Pull request [#462](https://github.com/armink/FlashDB/pull/462)</sub> |
+| [Banjiang](https://github.com/13111655587xl-jpg/banjiang) | Removing duplicates leaves a hole where two shapes of the same color overlap, and two other checks give wrong results [#1](https://github.com/13111655587xl-jpg/banjiang/issues/1) [#2](https://github.com/13111655587xl-jpg/banjiang/issues/2) [#3](https://github.com/13111655587xl-jpg/banjiang/issues/3)<br><sub>Pull request [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)</sub> |
+| [yolo-fast-label](https://github.com/cocoany/yolo-fast-label) | Outside Windows, the window for choosing a folder may not open [#5](https://github.com/cocoany/yolo-fast-label/issues/5)<br><sub>Pull request [#6](https://github.com/cocoany/yolo-fast-label/pull/6)</sub> |
 
 Some problems turned up in testing, others in a reply from a maintainer. A pull request counts once, even when it fixes several things.
 

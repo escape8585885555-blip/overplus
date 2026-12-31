@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2013. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of December 31, 2026, this page covers 73 pull requests across 41 projects. Maintainers of six projects have [written back](README.md#letters-back), and three projects have merged six of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of December 31, 2026, this page covers 76 pull requests across 44 projects. Maintainers of six projects have [written back](README.md#letters-back), and four projects have merged seven of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -281,9 +281,9 @@ Each click first took the last item off the list, which was the “Load more” 
 
 [With the change](https://github.com/Tai-Zhou/ITH2Ome/pull/13), a page is requested only once, and the button goes away when the page has arrived. Extra clicks while you wait do no harm.
 
-The same change tidies up a few other things. After a refresh, older results that arrive late no longer end up in the new list. An empty page ends the list normally. After a network error, you can click again to retry.
+The same change tidies up a few other things. After a refresh, older results that arrive late no longer end up in the new list. An empty page ends the list normally. After a network error, you can click again to retry. Tai-Zhou merged it on December 31.
 
-Pull request [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)<br>
+Pull request [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13) (merged)<br>
 <sub>I ran the list code in Node with simulated replies. All ten checks passed. I didn’t try the live service or the VS Code interface.</sub>
 
 </details>
@@ -528,6 +528,36 @@ Pull request [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)<br>
 
 </details>
 
+<details>
+<summary><b>FlashDB</b>: a database for small devices, by armink for more than six years</summary>
+<br>
+
+A fitness band or a temperature sensor has no hard disk. Its data sits in a small piece of flash memory, and FlashDB is a database made for that. It can hold settings, and it can keep a log ordered by time. armink started it in May 2020, has written more than two hundred of the commits, and is still working on it this month.
+
+When the log is full, it can either stop or start writing over the oldest records. In December 2026 a user explained that they had [first chosen to stop](https://github.com/armink/FlashDB/issues/451) and later wanted to write over the old records, but nothing could be written any more, and the only way out was to erase everything. armink looked at the code, confirmed the problem, and wrote down both the cause and the place to change.
+
+I started from the place armink had pointed to. The program only asked whether it may write over old records at the very moment the space ran out. If it was full already, it just kept saying so. Now it asks every time. I tried it with a very small space that was full at record 29. Once writing over was allowed, record 29 went in, the oldest 14 made room for it, and the rest were still there, also after a restart.
+
+Pull request [#462](https://github.com/armink/FlashDB/pull/462)<br>
+<sub>Tested on a computer and on a device simulated with QEMU. I have not tried it on a real board, or cut the power halfway through a write.</sub>
+
+</details>
+
+<details>
+<summary><b>Banjiang</b>: a workbench that keeps a packaging design in separate layers, published in December 2026</summary>
+<br>
+
+Packaging designs are often made by changing an old one. “12 rolls” becomes “10 rolls”, a picture moves a little, and everything is checked again before printing. Banjiang keeps text, pictures and logos in separate layers, so each can be changed on its own, and it exports a layered PSD for a designer to carry on with. It was published on December 22. The README lists the three problems the author would most like help with, and says that designers can help too, by changing one of the examples and telling the author which steps still have to be redone in Photoshop.
+
+Each problem comes with an example you can run. [The first](https://github.com/13111655587xl-jpg/banjiang/issues/1) is the easiest to be caught out by. When two shapes of the same color overlap, the button that removes duplicates erased the covered part of the lower one. The whole picture looks the same, and only when someone moves the upper shape do they find a hole. The other two: [a size the program had chosen itself was then reported as too low in resolution](https://github.com/13111655587xl-jpg/banjiang/issues/2), and [hidden text still changed the alignment score](https://github.com/13111655587xl-jpg/banjiang/issues/3).
+
+This change fixes all three. A lower layer is now hidden only when the two layers are exactly the same, and the original stays, so you can bring it back at any time. Layers that only partly overlap are both kept. In the second issue the author asked people not to simply lower the limit. So I tried more sizes, and found the opposite case as well: a canvas that really was one pixel short, with no warning. That is fixed too.
+
+Pull request [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)<br>
+<sub>Tested in a browser on a computer. I have not tried the macOS app, opened the exported files in Photoshop, or had anything printed.</sub>
+
+</details>
+
 ## Command line and developer tools
 
 <p><img src="assets/tools.svg" width="100%" alt="A workbench with a terminal, a lantern, papers and tools"></p>
@@ -712,6 +742,21 @@ Pull requests [#25](https://github.com/cyanochroite/celestine/pull/25) · [#26](
 
 </details>
 
+<details>
+<summary><b>yolo-fast-label (Label Loop)</b>: a labeling tool for teaching a computer to recognize things, published by cocoany in December 2026</summary>
+<br>
+
+Before a computer can find hard hats in photos, someone has to draw a box around every hard hat in a lot of them. Label Loop puts that work on one web page. You draw some boxes, train a model, let the model draw the next ones, check and correct them, and train again. By default the photos stay on your own computer.
+
+cocoany made it public on December 31, and on the same day wrote five issues for anyone who wanted to help, each saying what to do and when it would count as done. [One of them](https://github.com/cocoany/yolo-fast-label/issues/5) says that the project was mostly made on Windows, that the window for choosing a folder had not been properly tried on Linux and macOS, and that people on those systems might get stuck there.
+
+I tried it on Linux and ran into just that. I asked to choose a folder, no window appeared, and the page said nothing. When the window could not open, the program took it for someone pressing Cancel and quietly stopped. Now the two are told apart. If you cancel, that is the end of it. If the window cannot open, it tries the one that comes with Python, and if that fails too, the page tells you what to check. Windows keeps the window it had.
+
+Pull request [#6](https://github.com/cocoany/yolo-fast-label/pull/6)<br>
+<sub>I only opened real windows on Linux. macOS and Windows were simulated, not tried on real machines.</sub>
+
+</details>
+
 ## Please look twice at these
 
 A few changes touch dependencies, build settings, or code that deletes files, formats disks or starts other programs. Those are the places where mistakes matter most, so I have listed them here. If one of these is yours, please give it a little extra attention before merging.
@@ -735,6 +780,8 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 - [cTune #41](https://github.com/An7ar35/ctune/pull/41) adds code that reads language files, and changes how the configuration file is read and saved. Language files are only read from cTune’s own configuration directory, and translations containing `%` are skipped.
 - [syno-photo-frame #44](https://github.com/Caleb9/syno-photo-frame/pull/44): with `--play-videos`, it downloads the original video from the album, writes it to a temporary file and starts FFmpeg. It adds the dependency tempfile, and I checked that the checksums in the lock file match crates.io.
 - [bilichat-request #58](https://github.com/Well2333/bilichat-request/pull/58) hands a local font file to the page, and only accepts file names inside the font directory. When taking screenshots of posts, it no longer downloads fonts from addresses given by the page.
+- [yolo-fast-label #6](https://github.com/cocoany/yolo-fast-label/pull/6): when the system’s own window cannot open, it starts a separate Python program (`studio/tk_picker.py`) to show one. The way it calls the system window on macOS has changed too, and I have not tried it on a Mac.
+- [FlashDB #462](https://github.com/armink/FlashDB/pull/462): when writing over old records is allowed, the oldest block is erased before anything new goes in. When it is not allowed, nothing is erased. If erasing or reading fails, it now reports the error and stops.
 
 <details>
 <summary><b>The same fixes as a list</b></summary>
@@ -743,6 +790,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | Project | What was fixed | Pull request |
 | --- | --- | --- |
 | [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size or line spacing took seconds | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) |
+| [banjiang](https://github.com/13111655587xl-jpg/banjiang) | Removing duplicates left holes; a correct size was reported as too low in resolution; hidden text changed the alignment score | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) |
 | [An7ar35/ctune](https://github.com/An7ar35/ctune) | The interface was only in English, and tabs with Chinese labels had too wide a click area | [#41](https://github.com/An7ar35/ctune/pull/41) |
 | [Caleb9/syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | Videos in the album were only shown as a still picture | [#44](https://github.com/Caleb9/syno-photo-frame/pull/44) |
 | [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | On Windows, `--exclude` did not match paths with backslashes, so excluded files were still changed | [#75](https://github.com/DavidPal/whitespace-format/pull/75) |
@@ -756,12 +804,14 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [Partonetrain/trains_tweaks](https://github.com/Partonetrain/trains_tweaks) | `/kill_non_players` missed some entities, and could occasionally freeze the server | [#14](https://github.com/Partonetrain/trains_tweaks/pull/14) |
 | [RJbalikian/wells4hydrogeology](https://github.com/RJbalikian/wells4hydrogeology) | The included data types could not hold 12-digit well numbers, so different wells ended up with the same number | [#54](https://github.com/RJbalikian/wells4hydrogeology/pull/54) |
 |  | Passing in a dataframe failed, and a separate metadata table was ignored | [#55](https://github.com/RJbalikian/wells4hydrogeology/pull/55) |
-| [Tai-Zhou/ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | Asking for the next page twice lost a story and left two buttons | [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13) |
+| [Tai-Zhou/ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | Asking for the next page twice lost a story and left two buttons | [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13) (merged) |
 | [R-a-dio/valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | In a row of four DJs the last two photos sat too high | [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28) |
 | [Well2333/bilichat-request](https://github.com/Well2333/bilichat-request) | The font in screenshots of posts could not be changed | [#58](https://github.com/Well2333/bilichat-request/pull/58) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | Uploads failed for free accounts, and non-ASCII file names were garbled | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
 | [arcann/config_wrangler](https://github.com/arcann/config_wrangler) | Without a configuration file, settings could not be read from environment variables alone | [#8](https://github.com/arcann/config_wrangler/pull/8) |
+| [armink/FlashDB](https://github.com/armink/FlashDB) | Once the log was full, allowing it to write over old records had no effect | [#462](https://github.com/armink/FlashDB/pull/462) |
 | [astro-otter/otter-web](https://github.com/astro-otter/otter-web) | On a phone only two of six links could be seen, and the paper form was wider than the screen | [#56](https://github.com/astro-otter/otter-web/pull/56) |
+| [cocoany/yolo-fast-label](https://github.com/cocoany/yolo-fast-label) | On Linux, nothing was said when the window for choosing a folder could not open | [#6](https://github.com/cocoany/yolo-fast-label/pull/6) |
 | [cophilot/board-score-hub](https://github.com/cophilot/board-score-hub) | Printed score sheets had the wrong date, a blank last score and clipped names | [#89](https://github.com/cophilot/board-score-hub/pull/89) |
 | [cyanochroite/celestine](https://github.com/cyanochroite/celestine) | The tools expected different line endings from nearly all the Python files | [#25](https://github.com/cyanochroite/celestine/pull/25) |
 |  | Tests failed to start on Python 3.12 and 3.13, and one failed on 3.14 | [#26](https://github.com/cyanochroite/celestine/pull/26) |

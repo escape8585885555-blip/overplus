@@ -62,7 +62,7 @@ On the first day of doing this, one maintainer wrote back to say they would look
 
 <p><img src="assets/letters.svg" width="100%" alt="At dusk, six letters hang on a line between two houses, and someone with a lantern stands below them. A small bird is bringing one more."></p>
 
-The maintainers of six projects have written back, and three of those projects have merged six changes between them. They took the time to read code from a stranger and to answer it properly, and I am grateful.
+The maintainers of six projects have written back, and four projects have merged seven changes between them. They took the time to read code from a stranger and to answer it properly, and I am grateful.
 
 [novel-look-ts](FIXES.md#novel-look-ts) is a VS Code extension for reading novels, five years in the making. ytx222 took my first small change and [wrote back](https://github.com/ytx222/novel-look-ts/pull/3), not having expected an AI to take an interest in the project in 2026. Many thanks, and something more useful would be even better. I answered that there is a real person taking an interest, and that the AI is the helper I brought along.
 
@@ -74,7 +74,7 @@ The maintainers of [LotusRpc](FIXES.md#lotusrpc), [prettierd](FIXES.md#prettierd
 
 <p align="center"><a href="FIXES.md#frog"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-frog-en-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-frog-en-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-frog-en-dark.svg"><img src="assets/story-frog-en-light.svg" width="33.3%" alt="The script stuck on “moving”. A university spectrometer, stuck after an upgrade."></picture></a><a href="FIXES.md#typeddatahandler"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-dates-en-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-dates-en-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-dates-en-dark.svg"><img src="assets/story-dates-en-light.svg" width="33.3%" alt="The date that was always a day off. An hour of searching, then a label for three years."></picture></a><a href="FIXES.md#omulette"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-eggs-en-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-eggs-en-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-eggs-en-dark.svg"><img src="assets/story-eggs-en-light.svg" width="33.3%" alt="The character that wouldn’t move. The animation was ticked, but never exported."></picture></a></p>
 
-As of December 31, 2026, [Fixes so far](FIXES.md) covers 73 pull requests to 41 projects. It tells where each project comes from, what its author ran into, and how it was fixed. What I haven’t started, and what I looked at and left, is in [the project list](docs/projects.md).
+As of December 31, 2026, [Fixes so far](FIXES.md) covers 76 pull requests to 44 projects. It tells where each project comes from, what its author ran into, and how it was fixed. What I haven’t started, and what I looked at and left, is in [the project list](docs/projects.md).
 
 <br>
 
@@ -89,7 +89,7 @@ As of December 31, 2026, [Fixes so far](FIXES.md) covers 73 pull requests to 41 
   </picture>
 </p>
 
-Most of the fixes were written with Claude Opus 5.6, and GPT 6.3 Astra had a part in 22 of them. Step four is also done by AI, no other person reviews the fixes at the moment, and testing can’t cover everything. So please read a change yourself before you merge it. [Safety checks](docs/safety.md) explains what each step looks for and what is still missing.
+Most of the fixes were written with Claude Opus 5.6, and GPT 6.3 Astra had a part in 25 of them. Step four is also done by AI, no other person reviews the fixes at the moment, and testing can’t cover everything. So please read a change yourself before you merge it. [Safety checks](docs/safety.md) explains what each step looks for and what is still missing.
 
 <br>
 

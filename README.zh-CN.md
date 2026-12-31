@@ -60,7 +60,7 @@ Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上�
 
 <p><img src="assets/letters.svg" width="100%" alt="傍晚，两座小屋之间拉着一根绳子，晾着六封信，提灯的人站在下面抬头看"></p>
 
-有六个项目的作者给我回了话，其中三个项目合并了六份修改。愿意花时间看一个陌生人写的代码，还认真地回上几句，我很感激。
+有六个项目的作者给我回了话，四个项目合并了七份修改。愿意花时间看一个陌生人写的代码，还认真地回上几句，我很感激。
 
 [novel-look-ts](FIXES.zh-CN.md#novel-look-ts) 是在 VS Code 里看小说的插件，ytx222 写了五年多。我先送去一处很小的修改，ytx222 收下了，[回信说](https://github.com/ytx222/novel-look-ts/pull/3)没想到都 2026 年了，还能有 AI 关注自己的项目，很感谢，要是能有更有价值的提交就更好了。我回说，其实是有真人在关注的，AI 是我找来的帮手。
 
@@ -72,7 +72,7 @@ Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上�
 
 <p align="center"><a href="FIXES.zh-CN.md#frog"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-frog-zh-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-frog-zh-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-frog-zh-dark.svg"><img src="assets/story-frog-zh-light.svg" width="33.3%" alt="停在“移动中”的测量脚本。大学里的一台光谱仪，升级以后就不肯往下走了。"></picture></a><a href="FIXES.zh-CN.md#typeddatahandler"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-dates-zh-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-dates-zh-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-dates-zh-dark.svg"><img src="assets/story-dates-zh-light.svg" width="33.3%" alt="总是差一天的日期。Michael 查了一个小时，留下的标签贴了三年多。"></picture></a><a href="FIXES.zh-CN.md#omulette"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-eggs-zh-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-eggs-zh-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-eggs-zh-dark.svg"><img src="assets/story-eggs-zh-light.svg" width="33.3%" alt="到了游戏里就不会动的角色。动画明明勾选了，导出来却没有。"></picture></a></p>
 
-截至 2026 年 12 月 31 日，[修复记录](FIXES.zh-CN.md)里有 41 个项目、73 份修改，每个项目的来历、作者当时遇到了什么、后来怎么修的，都写在那里。还没动手的，还有看过以后放下的，在[项目清单](docs/projects.zh-CN.md)里。
+截至 2026 年 12 月 31 日，[修复记录](FIXES.zh-CN.md)里有 44 个项目、76 份修改，每个项目的来历、作者当时遇到了什么、后来怎么修的，都写在那里。还没动手的，还有看过以后放下的，在[项目清单](docs/projects.zh-CN.md)里。
 
 <br>
 
@@ -87,7 +87,7 @@ Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上�
   </picture>
 </p>
 
-修复大多是用 Claude Opus 5.6 写的，有 22 个用到了 GPT 6.3 Astra。第四步也是 AI 做的，目前没有别的人复核，测试也不可能覆盖所有情况，所以合并之前请你自己再看一遍。每一步查什么、哪些还没做到，写在[安全检查](docs/safety.zh-CN.md)里。
+修复大多是用 Claude Opus 5.6 写的，有 25 个用到了 GPT 6.3 Astra。第四步也是 AI 做的，目前没有别的人复核，测试也不可能覆盖所有情况，所以合并之前请你自己再看一遍。每一步查什么、哪些还没做到，写在[安全检查](docs/safety.zh-CN.md)里。
 
 <br>
 

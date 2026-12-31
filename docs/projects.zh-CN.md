@@ -12,10 +12,10 @@
 
 ## 已经提交的
 
-41 个项目，73 份合并请求，其中 6 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+44 个项目，76 份合并请求，其中 7 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
 
 <details>
-<summary><b>展开 41 个项目</b></summary>
+<summary><b>展开 44 个项目</b></summary>
 <br>
 
 | 项目 | 原来的问题 |
@@ -50,7 +50,7 @@
 | [prettierd](https://github.com/hyrious/prettierd) | 启动后连不上自己的后台程序 [#3](https://github.com/hyrious/prettierd/issues/3)<br><sub>合并请求 [#5](https://github.com/hyrious/prettierd/pull/5)（已合并） · [#6](https://github.com/hyrious/prettierd/pull/6)（已合并）</sub> |
 | [config_wrangler](https://github.com/arcann/config_wrangler) | 几个配置来源里有一个读不出来，其他的也不读了 [#1](https://github.com/arcann/config_wrangler/issues/1)<br><sub>合并请求 [#8](https://github.com/arcann/config_wrangler/pull/8)</sub> |
 | [black-holes.org](https://github.com/sxs-collaboration/www_black-holes_org) | 在手机上看 2013 年的一课相对论，动画有一截看不到<br><sub>合并请求 [#565](https://github.com/sxs-collaboration/www_black-holes_org/pull/565)</sub> |
-| [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | 连点两次“加载更多”，会少一篇新闻，多一个按钮<br><sub>合并请求 [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)</sub> |
+| [ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | 连点两次“加载更多”，会少一篇新闻，多一个按钮<br><sub>合并请求 [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)（已合并）</sub> |
 | [valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | 员工页的 DJ 照片一排四张时，后两张会偏高<br><sub>合并请求 [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28)</sub> |
 | [celestine](https://github.com/cyanochroite/celestine) | 换行的设置和文件对不上，自带的四个测试在部分 Python 版本上跑不起来<br><sub>合并请求 [#25](https://github.com/cyanochroite/celestine/pull/25) · [#26](https://github.com/cyanochroite/celestine/pull/26)</sub> |
 | [NUAA_ClassSchedule](https://github.com/miaotony/NUAA_ClassSchedule) | 连着上三节的课，导进日历会变成两条 [#11](https://github.com/miaotony/NUAA_ClassSchedule/issues/11)<br><sub>合并请求 [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49)</sub> |
@@ -61,6 +61,9 @@
 | [syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | 相册里的视频只显示一张封面，作者想等懂的人来加上播放 [#15](https://github.com/Caleb9/syno-photo-frame/issues/15)<br><sub>合并请求 [#44](https://github.com/Caleb9/syno-photo-frame/pull/44)</sub> |
 | [t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | 读长篇小说时，调一次字号要等好几秒 [#5](https://github.com/123wzx515/t10-novel-reader/issues/5)<br><sub>合并请求 [#16](https://github.com/123wzx515/t10-novel-reader/pull/16)</sub> |
 | [bilichat-request](https://github.com/Well2333/bilichat-request) | 动态截图的字体设置不起作用 [#46](https://github.com/Well2333/bilichat-request/issues/46)<br><sub>合并请求 [#58](https://github.com/Well2333/bilichat-request/pull/58)</sub> |
+| [FlashDB](https://github.com/armink/FlashDB) | 写满以后再打开“覆盖旧记录”，还是写不进去 [#451](https://github.com/armink/FlashDB/issues/451)<br><sub>合并请求 [#462](https://github.com/armink/FlashDB/pull/462)</sub> |
+| [版匠 Banjiang](https://github.com/13111655587xl-jpg/banjiang) | 同色的图案叠在一起，去重时会擦出缺口，还有两处检查结果不准 [#1](https://github.com/13111655587xl-jpg/banjiang/issues/1) [#2](https://github.com/13111655587xl-jpg/banjiang/issues/2) [#3](https://github.com/13111655587xl-jpg/banjiang/issues/3)<br><sub>合并请求 [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)</sub> |
+| [yolo-fast-label](https://github.com/cocoany/yolo-fast-label) | 不在 Windows 上时，选文件夹的窗口可能打不开 [#5](https://github.com/cocoany/yolo-fast-label/issues/5)<br><sub>合并请求 [#6](https://github.com/cocoany/yolo-fast-label/pull/6)</sub> |
 
 有些问题是测试时碰见的，有些是作者回信时提到的。一份合并请求有时会一起改几处，这里只算一份。
 
