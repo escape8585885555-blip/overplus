@@ -77,7 +77,7 @@ Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上�
 
 <p align="center"><a href="FIXES.zh-CN.md#frog"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-frog-zh-dark.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-frog-zh-light.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-frog-zh-dark.svg"><img src="assets/story-frog-zh-light.svg" width="33%" alt="停在“移动中”的测量脚本。大学里的一台光谱仪，升级以后就不肯往下走了。"></picture></a><a href="FIXES.zh-CN.md#typeddatahandler"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-dates-zh-dark.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-dates-zh-light.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-dates-zh-dark.svg"><img src="assets/story-dates-zh-light.svg" width="33%" alt="总是差一天的日期。Michael 查了一个小时，留下的标签贴了三年多。"></picture></a><a href="FIXES.zh-CN.md#omulette"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-eggs-zh-dark.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-eggs-zh-light.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-eggs-zh-dark.svg"><img src="assets/story-eggs-zh-light.svg" width="33%" alt="到了游戏里就不会动的角色。动画明明勾选了，导出来却没有。"></picture></a></p>
 
-截至 2026 年 12 月 30 日，[修复记录](FIXES.zh-CN.md)里有 37 个项目、68 份修改，每个项目的来历、作者当时遇到了什么、后来怎么修的，都写在那里。
+截至 2026 年 12 月 31 日，[修复记录](FIXES.zh-CN.md)里有 38 个项目、70 份修改，每个项目的来历、作者当时遇到了什么、后来怎么修的，都写在那里。
 
 还没动手的，还有看过以后放下的，在[项目清单](docs/projects.zh-CN.md)里。你也想找一个来试试的话，可以看[怎么找到这些项目](docs/finding.zh-CN.md)，或者把[交接说明](docs/handoff.zh-CN.md)复制给你的 AI。
 

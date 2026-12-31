@@ -6,16 +6,16 @@
 
 这是我手边的单子：哪些已经提交了，哪些还没动手，哪些缺条件做不了，哪些看过以后放下了。写在这里，后来的人就不用从头再查一遍。
 
-下面写的是截至 2026 年 12 月 30 日 的情况，来自公开的 issue、代码和我自己的测试。除了已经提交的，其他项目的作者我都还没有联系过。如果这里有你的项目，你不想被列出来，[跟我说一声](https://github.com/escape8585885555-blip/overplus/issues/new?title=%E8%AF%B7%E4%BB%8E%E6%B8%85%E5%8D%95%E9%87%8C%E6%8B%BF%E6%8E%89%E8%BF%99%E4%B8%AA%E9%A1%B9%E7%9B%AE%EF%BC%9A)，我会拿掉。
+下面写的是截至 2026 年 12 月 31 日 的情况，来自公开的 issue、代码和我自己的测试。除了已经提交的，其他项目的作者我都还没有联系过。如果这里有你的项目，你不想被列出来，[跟我说一声](https://github.com/escape8585885555-blip/overplus/issues/new?title=%E8%AF%B7%E4%BB%8E%E6%B8%85%E5%8D%95%E9%87%8C%E6%8B%BF%E6%8E%89%E8%BF%99%E4%B8%AA%E9%A1%B9%E7%9B%AE%EF%BC%9A)，我会拿掉。
 
 [已经提交的](#已经提交的) · [还没动手的](#还没动手的) · [缺条件的](#缺条件的) · [看过以后放下的](#看过以后放下的)
 
 ## 已经提交的
 
-37 个项目，68 份合并请求，其中 6 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+38 个项目，70 份合并请求，其中 6 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
 
 <details>
-<summary><b>展开 37 个项目</b></summary>
+<summary><b>展开 38 个项目</b></summary>
 <br>
 
 | 项目 | 原来的问题 |
@@ -57,6 +57,7 @@
 | [otter-web](https://github.com/astro-otter/otter-web) | 手机上看不到导航，提交论文的表单比屏幕宽 [#17](https://github.com/astro-otter/otter-web/issues/17)<br><sub>合并请求 [#56](https://github.com/astro-otter/otter-web/pull/56)</sub> |
 | [board-score-hub](https://github.com/cophilot/board-score-hub) | 打印出来的日期不对，最后一格分数是空的 [#28](https://github.com/cophilot/board-score-hub/issues/28)<br><sub>合并请求 [#89](https://github.com/cophilot/board-score-hub/pull/89)</sub> |
 | [cTune](https://github.com/An7ar35/ctune) | 界面只有英文，作者想加上切换语言 [#35](https://github.com/An7ar35/ctune/issues/35)<br><sub>合并请求 [#41](https://github.com/An7ar35/ctune/pull/41)</sub> |
+| [nisardev](https://github.com/fastice/nisardev) | 去掉一部分 GPS 测点后，其余测点的误差标准对不上。读代码时发现的<br><sub>合并请求 [#3](https://github.com/fastice/nisardev/pull/3) · [#4](https://github.com/fastice/nisardev/pull/4)</sub> |
 
 有些问题是测试时碰见的，有些是作者回信时提到的。一份合并请求有时会一起改几处，这里只算一份。
 
@@ -68,7 +69,6 @@
 
 | 项目 | 问题和进度 |
 | --- | --- |
-| [nisardev](https://github.com/fastice/nisardev)<br><sub>处理 NISAR 卫星数据的 Python 工具</sub> | 沿剖面线画冰川流速时出错 [#1](https://github.com/fastice/nisardev/issues/1)<br><sub>还没有试</sub> |
 | [tm_data_types](https://github.com/tektronix/tm_data_types)<br><sub>读写测试仪器数据的 Python 库</sub> | 同时写多个文件时，最后一个没有生成 [#23](https://github.com/tektronix/tm_data_types/issues/23)<br><sub>还没有试</sub> |
 
 ## 缺条件的

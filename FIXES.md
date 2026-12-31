@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2013. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of December 30, 2026, this page covers 68 pull requests across 37 projects. Maintainers of six projects have [written back](README.md#letters-back), and three projects have merged six of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of December 31, 2026, this page covers 70 pull requests across 38 projects. Maintainers of six projects have [written back](README.md#letters-back), and three projects have merged six of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -141,6 +141,23 @@ I opened it at the width of a phone. Of the six links, I could see the first two
 
 Pull request [#56](https://github.com/astro-otter/otter-web/pull/56)<br>
 <sub>Tried at ten simulated widths in Chromium. The database was replaced by a local stand-in. I did not connect to OTTER’s real database or submit a paper. The existing Python tests give the same results before and after.</sub>
+
+</details>
+
+<details>
+<summary><b>nisardev</b>: tools for maps of how fast glaciers move, by Ian Joughin since January 2022</summary>
+<br>
+
+Satellites can measure how fast the ice in Greenland and Antarctica is moving. nisardev reads those speed maps in Python, plots them, and compares them with speeds measured by GPS on the ice. Ian Joughin has looked after it since January 2022, and lately went through how it downloads data so that a busy server no longer breaks a long read.
+
+The comparison with GPS is how you find out whether a map can be trusted, so I read that part closely. Each point gets its own allowed error, which is larger where the ice is faster. If you leave some points out, for example to look only at fast ice, the errors no longer line up with the points. In my example with three points, the one moving at 505 metres a year was judged by the limit of the one moving at 205. [With the change](https://github.com/fastice/nisardev/pull/3), each point keeps its own.
+
+You can also ask for a plot of only those GPS points where the map has data. That stopped with an error, or could leave out the wrong points. [The second change](https://github.com/fastice/nisardev/pull/4) fixes it, along with three functions that did not work in kilometres.
+
+I first came because of [an issue](https://github.com/fastice/nisardev/issues/1) from 2023 about plotting speed along a line. From reading the code as it is now, I don’t think that error can still happen, so I left it alone.
+
+Pull requests [#3](https://github.com/fastice/nisardev/pull/3) · [#4](https://github.com/fastice/nisardev/pull/4)<br>
+<sub>Tested only with small maps and GPS points that I made up, not with real satellite or GPS data.</sub>
 
 </details>
 
@@ -699,6 +716,8 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [cyanochroite/celestine](https://github.com/cyanochroite/celestine) | The tools expected different line endings from nearly all the Python files | [#25](https://github.com/cyanochroite/celestine/pull/25) |
 |  | Tests failed to start on Python 3.12 and 3.13, and one failed on 3.14 | [#26](https://github.com/cyanochroite/celestine/pull/26) |
 | [dezeroku/homelab](https://github.com/dezeroku/homelab) | Setting up an encrypted disk had to be run twice | [#62](https://github.com/dezeroku/homelab/pull/62) |
+| [fastice/nisardev](https://github.com/fastice/nisardev) | With some GPS points left out, the others were judged by the error limit of a different point | [#3](https://github.com/fastice/nisardev/pull/3) |
+|  | Plotting only the points that have data stopped with an error, and three functions did not work in kilometres | [#4](https://github.com/fastice/nisardev/pull/4) |
 | [fujidana/vscode-igorpro](https://github.com/fujidana/vscode-igorpro) | Function declarations spanning several lines were not recognized | [#93](https://github.com/fujidana/vscode-igorpro/pull/93) |
 | [georgejkaye/transport-tracker](https://github.com/georgejkaye/transport-tracker) | After losing its database connection, the backend had to be restarted | [#371](https://github.com/georgejkaye/transport-tracker/pull/371) |
 |  | Asking for another verification email failed with an error | [#372](https://github.com/georgejkaye/transport-tracker/pull/372) |

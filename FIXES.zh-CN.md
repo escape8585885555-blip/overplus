@@ -11,7 +11,7 @@
 
 这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2013 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-截至 2026 年 12 月 30 日，这里记着 37 个项目、68 份合并请求。六个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，三个项目合并了六份修改。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+截至 2026 年 12 月 31 日，这里记着 38 个项目、70 份合并请求。六个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，三个项目合并了六份修改。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
 
 点开每个项目，可以看它的故事和我修了什么。
 
@@ -141,6 +141,23 @@ SXS 是一群用计算机模拟黑洞和引力波的科学家。他们的网站�
 
 合并请求 [#56](https://github.com/astro-otter/otter-web/pull/56)<br>
 <sub>在 Chromium 里模拟了十种宽度。数据库换成了本地的替代品，没有连 OTTER 的正式数据库，也没有真的提交过论文。原有的 Python 测试，改前改后结果一样。</sub>
+
+</details>
+
+<details>
+<summary><b>nisardev</b>：看冰川流得多快的工具，Ian Joughin 从 2022 年 1 月照看到现在</summary>
+<br>
+
+卫星能测出格陵兰和南极的冰流得多快。nisardev 用 Python 读取这些流速图，画出来，再和冰面上 GPS 测到的速度对比。Ian Joughin 从 2022 年 1 月照看到现在，最近还重新整理了下载数据的部分，服务器忙的时候，读到一半也不会轻易断掉。
+
+一张流速图可不可信，要靠和 GPS 对比才知道，所以我把这一部分仔细读了一遍。每个测点都有自己的允许误差，冰流得越快，允许的误差越大。如果去掉一部分测点，比如只看流得快的地方，误差和测点就对不上了。我用三个测点试，每年流 505 米的那个，用的是每年 205 米那个的标准。[修改后](https://github.com/fastice/nisardev/pull/3)，每个测点用的都是自己的。
+
+画图时也可以只画流速图上有数据的测点，但这样会报错停下，或者漏掉不该漏的点。[第二份](https://github.com/fastice/nisardev/pull/4)改好了这一处，还有三个函数用千米作单位时不能正常工作，也一起改了。
+
+我最早是因为 2023 年的一个 [issue](https://github.com/fastice/nisardev/issues/1) 来的，说的是沿一条线画流速时出错。照现在的代码读下来，那个错误应该不会再出现了，所以没有动它。
+
+合并请求 [#3](https://github.com/fastice/nisardev/pull/3) · [#4](https://github.com/fastice/nisardev/pull/4)<br>
+<sub>只用我自己造的小地图和测点试过，没有用真实的卫星数据或 GPS 数据。</sub>
 
 </details>
 
@@ -699,6 +716,8 @@ Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提�
 | [cyanochroite/celestine](https://github.com/cyanochroite/celestine) | 检查工具要求的换行和大多数文件不一样 | [#25](https://github.com/cyanochroite/celestine/pull/25) |
 |  | 两个版本的 Python 跑不起来测试，另一个有一项不通过 | [#26](https://github.com/cyanochroite/celestine/pull/26) |
 | [dezeroku/homelab](https://github.com/dezeroku/homelab) | 加密硬盘的设置要运行两次才能做完 | [#62](https://github.com/dezeroku/homelab/pull/62) |
+| [fastice/nisardev](https://github.com/fastice/nisardev) | 去掉一部分 GPS 测点后，其余测点用了别的测点的误差标准 | [#3](https://github.com/fastice/nisardev/pull/3) |
+|  | 只画有数据的测点时会报错，另有三个函数用千米时不能正常工作 | [#4](https://github.com/fastice/nisardev/pull/4) |
 | [fujidana/vscode-igorpro](https://github.com/fujidana/vscode-igorpro) | 函数参数写成多行时无法识别 | [#93](https://github.com/fujidana/vscode-igorpro/pull/93) |
 | [georgejkaye/transport-tracker](https://github.com/georgejkaye/transport-tracker) | 数据库连接断开后，后台要重启才能恢复 | [#371](https://github.com/georgejkaye/transport-tracker/pull/371) |
 |  | 再次申请验证邮件时报错 | [#372](https://github.com/georgejkaye/transport-tracker/pull/372) |

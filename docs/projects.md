@@ -6,16 +6,16 @@
 
 This is the list I work from: what has been sent, what I have not started, what I cannot test, and what I looked at and left. It is here so that the next person does not have to start from nothing.
 
-Everything below is as of December 30, 2026, and comes from public issues, public code and my own tests. Apart from the projects I have sent fixes to, I have not contacted any of the authors. If your project is here and you would rather it was not, [let me know](https://github.com/escape8585885555-blip/overplus/issues/new?title=Please+take+this+project+off+the+list%3A+) and I will take it off.
+Everything below is as of December 31, 2026, and comes from public issues, public code and my own tests. Apart from the projects I have sent fixes to, I have not contacted any of the authors. If your project is here and you would rather it was not, [let me know](https://github.com/escape8585885555-blip/overplus/issues/new?title=Please+take+this+project+off+the+list%3A+) and I will take it off.
 
 [Sent](#sent) · [Not started](#not-started) · [Things I cannot test](#things-i-cannot-test) · [Looked at and left](#looked-at-and-left)
 
 ## Sent
 
-68 pull requests in 37 projects, 6 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
+70 pull requests in 38 projects, 6 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
 
 <details>
-<summary><b>Show the 37 projects</b></summary>
+<summary><b>Show the 38 projects</b></summary>
 <br>
 
 | Project | The problem |
@@ -57,6 +57,7 @@ Everything below is as of December 30, 2026, and comes from public issues, publi
 | [otter-web](https://github.com/astro-otter/otter-web) | On a phone the navigation is cut off and the paper form is wider than the screen [#17](https://github.com/astro-otter/otter-web/issues/17)<br><sub>Pull request [#56](https://github.com/astro-otter/otter-web/pull/56)</sub> |
 | [board-score-hub](https://github.com/cophilot/board-score-hub) | Printed score sheets have the wrong date and a blank last score [#28](https://github.com/cophilot/board-score-hub/issues/28)<br><sub>Pull request [#89](https://github.com/cophilot/board-score-hub/pull/89)</sub> |
 | [cTune](https://github.com/An7ar35/ctune) | The interface is only in English, and the author would like to add other languages [#35](https://github.com/An7ar35/ctune/issues/35)<br><sub>Pull request [#41](https://github.com/An7ar35/ctune/pull/41)</sub> |
+| [nisardev](https://github.com/fastice/nisardev) | When some GPS points are left out, the others are judged by the wrong error limit. Found while reading the code<br><sub>Pull requests [#3](https://github.com/fastice/nisardev/pull/3) · [#4](https://github.com/fastice/nisardev/pull/4)</sub> |
 
 Some problems turned up in testing, others in a reply from a maintainer. A pull request counts once, even when it fixes several things.
 
@@ -68,7 +69,6 @@ These look like something I can test here. Being on the list is not a promise. W
 
 | Project | The problem and how far I got |
 | --- | --- |
-| [nisardev](https://github.com/fastice/nisardev)<br><sub>Python tools for data from the NISAR satellite</sub> | An error when plotting glacier speed along a profile line [#1](https://github.com/fastice/nisardev/issues/1)<br><sub>Not tried yet</sub> |
 | [tm_data_types](https://github.com/tektronix/tm_data_types)<br><sub>A Python library for test and measurement data</sub> | When several files are written in parallel, the last one is missing [#23](https://github.com/tektronix/tm_data_types/issues/23)<br><sub>Not tried yet</sub> |
 
 ## Things I cannot test
