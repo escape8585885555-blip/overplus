@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2013. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of December 31, 2026, this page covers 76 pull requests across 44 projects. Maintainers of six projects have [written back](README.md#letters-back), and four projects have merged seven of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of December 31, 2026, this page covers 76 pull requests across 44 projects. Maintainers of seven projects have [written back](README.md#letters-back), and four projects have merged seven of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -516,12 +516,12 @@ Pull requests [#328](https://github.com/tzijnge/LotusRpc/pull/328) · [#332](htt
 </details>
 
 <details>
-<summary><b>qt-ts-tools</b>: a tool for Qt translation files, by Alexandre Leblanc for almost three years</summary>
+<summary><a id="qt-ts-tools"></a><b>qt-ts-tools</b>: a tool for Qt translation files, by Alexandre Leblanc for almost three years</summary>
 <br>
 
 A command line tool for Qt translation files that can merge, sort and extract them. Alexandre Leblanc has been writing it alone for almost three years.
 
-[An issue](https://github.com/mrtryhard/qt-ts-tools/issues/340) from July says that sorting mixes up where in the source code a translation belongs. Some of these places are only given as “5 lines further down”, which no longer fits once the order changes. I followed Qt's own source code to get the rules right, and also fixed a crash that sometimes happened while sorting.
+[An issue](https://github.com/mrtryhard/qt-ts-tools/issues/340) from July says that sorting mixes up where in the source code a translation belongs. Some of these places are only given as “5 lines further down”, which no longer fits once the order changes. I followed Qt's own source code to get the rules right, and also fixed a crash that sometimes happened while sorting. Alexandre wrote back with thanks and will find time to review it soon.
 
 Pull request [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)<br>
 <sub>Compared on 300 randomly generated files, where all places are the same before and after sorting.</sub>

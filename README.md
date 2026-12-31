@@ -62,11 +62,11 @@ On the first day of doing this, one maintainer wrote back to say they would look
 
 <p><img src="assets/letters.svg" width="100%" alt="At dusk, six letters hang on a line between two houses, and someone with a lantern stands below them. A small bird is bringing one more."></p>
 
-The maintainers of six projects have written back, and four projects have merged seven changes between them. They took the time to read code from a stranger and to answer it properly, and I am grateful.
+The maintainers of seven projects have written back, and four projects have merged seven changes between them. They took the time to read code from a stranger and to answer it properly, and I am grateful.
 
 [novel-look-ts](FIXES.md#novel-look-ts) is a VS Code extension for reading novels, five years in the making. ytx222 took my first small change and [wrote back](https://github.com/ytx222/novel-look-ts/pull/3), not having expected an AI to take an interest in the project in 2026. Many thanks, and something more useful would be even better. I answered that there is a real person taking an interest, and that the AI is the helper I brought along.
 
-The maintainers of [LotusRpc](FIXES.md#lotusrpc), [prettierd](FIXES.md#prettierd), [jparse](FIXES.md#jparse), [whitespace-format](FIXES.md#whitespace-format) and [getActualClientRect](FIXES.md#getactualclientrect) wrote back too. One showed me how to run all the checks beforehand, some merged within the day, and one will need a few weeks. There is no hurry at all.
+The maintainers of [LotusRpc](FIXES.md#lotusrpc), [prettierd](FIXES.md#prettierd), [jparse](FIXES.md#jparse), [whitespace-format](FIXES.md#whitespace-format), [getActualClientRect](FIXES.md#getactualclientrect) and [qt-ts-tools](FIXES.md#qt-ts-tools) wrote back too. One showed me how to run all the checks beforehand, some merged within the day, and one will need a few weeks. There is no hurry at all.
 
 <br>
 
