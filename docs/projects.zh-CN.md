@@ -12,7 +12,7 @@
 
 ## 已经提交的
 
-62 个项目，98 份合并请求，其中 11 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+62 个项目，98 份合并请求，其中 12 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
 
 <details>
 <summary><b>展开 62 个项目</b></summary>
@@ -44,7 +44,7 @@
 | [lzip-go](https://github.com/sorairolake/lzip-go) | 压缩空文件会得到损坏的文件，读代码时发现的<br><sub>合并请求 [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](https://github.com/sorairolake/lzip-go/pull/181) · [#182](https://github.com/sorairolake/lzip-go/pull/182) · [#183](https://github.com/sorairolake/lzip-go/pull/183)</sub> |
 | [zserio-cpp17](https://github.com/ndsev/zserio-cpp17) | 日志里有方括号时，检查会漏掉警告 [#109](https://github.com/ndsev/zserio-cpp17/issues/109)<br><sub>合并请求 [#157](https://github.com/ndsev/zserio-cpp17/pull/157) · [#158](https://github.com/ndsev/zserio-cpp17/pull/158)</sub> |
 | [log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | 连不上 CloudWatch 时整个程序退出 [#11](https://github.com/xseman/log4js-appender-cloudwatch/issues/11)<br><sub>合并请求 [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)（已合并）</sub> |
-| [utilities](https://github.com/rlwhitcomb/utilities) | <code>max</code>、<code>min</code> 的第一个参数被多算一次 [#648](https://github.com/rlwhitcomb/utilities/issues/648)<br><sub>合并请求 [#862](https://github.com/rlwhitcomb/utilities/pull/862)</sub> |
+| [utilities](https://github.com/rlwhitcomb/utilities) | <code>max</code>、<code>min</code> 的第一个参数被多算一次 [#648](https://github.com/rlwhitcomb/utilities/issues/648)<br><sub>合并请求 [#862](https://github.com/rlwhitcomb/utilities/pull/862)（已合并）</sub> |
 | [qt-ts-tools](https://github.com/mrtryhard/qt-ts-tools) | 排序后行号对不上 [#340](https://github.com/mrtryhard/qt-ts-tools/issues/340)<br><sub>合并请求 [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)</sub> |
 | [TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) | 日期总是差一天 [#9](https://github.com/MichaelGoodeaux/TypedDataHandler/issues/9)<br><sub>合并请求 [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) · [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37)</sub> |
 | [prettierd](https://github.com/hyrious/prettierd) | 启动后连不上自己的后台程序 [#3](https://github.com/hyrious/prettierd/issues/3)<br><sub>合并请求 [#5](https://github.com/hyrious/prettierd/pull/5)（已合并） · [#6](https://github.com/hyrious/prettierd/pull/6)（已合并）</sub> |

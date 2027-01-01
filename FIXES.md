@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2010. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of January 1, 2027, this page covers 98 pull requests across 62 projects. Maintainers of ten projects have [written back](README.md#letters-back), and eight projects have merged eleven of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. One more I withdrew myself, and the reason is in [the project list](docs/projects.md#looked-at-and-left). “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of January 1, 2027, this page covers 98 pull requests across 62 projects. Maintainers of eleven projects have [written back](README.md#letters-back), and nine projects have merged twelve of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. One more I withdrew myself, and the reason is in [the project list](docs/projects.md#looked-at-and-left). “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -917,14 +917,16 @@ Pull requests [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36)
 </details>
 
 <details>
-<summary><b>utilities</b>: small tools that Roger Whitcomb has collected over ten years</summary>
+<summary><a id="utilities"></a><b>utilities</b>: small tools that Roger Whitcomb has collected over ten years</summary>
 <br>
 
 Tools that Roger Whitcomb wrote for personal use, collected over ten years and more than 2,100 commits. There are Windows batch files, and there is a calculator you can write programs in. The README says that most were made because Roger needed them, and that others may find them useful too.
 
 In January 2024 Roger [found](https://github.com/rlwhitcomb/utilities/issues/648) that `max` and `min` in the calculator evaluate their first argument once too often, and added a short example that counts, so you can see it by running it. With an example that clear, I only had to follow it. `sumof` and `productof` had the same problem and are fixed too.
 
-Pull request [#862](https://github.com/rlwhitcomb/utilities/pull/862)<br>
+On January 1, 2027, Roger merged the change, said thanks, and offered to take care of the version numbers.
+
+Pull request [#862](https://github.com/rlwhitcomb/utilities/pull/862) (merged)<br>
 <sub>On my side the full test run stops at a step unrelated to this change. Run separately, the tests pass.</sub>
 
 </details>
@@ -1160,7 +1162,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | Colors went wrong when backticks sat inside other backticks in JavaScript | [#228](https://github.com/orbitalquark/scintillua/pull/228) |
 | [redstarbird/arrowpack](https://github.com/redstarbird/arrowpack) | Crash when the output directory does not exist | [#161](https://github.com/redstarbird/arrowpack/pull/161) |
 | [rickyxu83/OMS-Platform](https://github.com/rickyxu83/OMS-Platform) | Unsaved changes in a form were lost after a look at the preview | [#312](https://github.com/rickyxu83/OMS-Platform/pull/312) |
-| [rlwhitcomb/utilities](https://github.com/rlwhitcomb/utilities) | The first argument of `max`, `min` and similar functions was evaluated twice | [#862](https://github.com/rlwhitcomb/utilities/pull/862) |
+| [rlwhitcomb/utilities](https://github.com/rlwhitcomb/utilities) | The first argument of `max`, `min` and similar functions was evaluated twice | [#862](https://github.com/rlwhitcomb/utilities/pull/862) (merged) |
 | [rstcheck/rstcheck-core](https://github.com/rstcheck/rstcheck-core) | Link targets that were in use were reported as not referenced | [#127](https://github.com/rstcheck/rstcheck-core/pull/127) |
 |  | Ignore comments in one file leaked into other files | [#128](https://github.com/rstcheck/rstcheck-core/pull/128) |
 | [ryanmaguire/libtmpl](https://github.com/ryanmaguire/libtmpl) | Quadruple-precision arctan was less accurate than intended | [#42](https://github.com/ryanmaguire/libtmpl/pull/42) |

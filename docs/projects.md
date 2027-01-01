@@ -12,7 +12,7 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 
 ## Sent
 
-98 pull requests in 62 projects, 11 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
+98 pull requests in 62 projects, 12 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
 
 <details>
 <summary><b>Show the 62 projects</b></summary>
@@ -44,7 +44,7 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 | [lzip-go](https://github.com/sorairolake/lzip-go) | Compressing an empty file gives a damaged file. Found while reading the code<br><sub>Pull requests [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](https://github.com/sorairolake/lzip-go/pull/181) · [#182](https://github.com/sorairolake/lzip-go/pull/182) · [#183](https://github.com/sorairolake/lzip-go/pull/183)</sub> |
 | [zserio-cpp17](https://github.com/ndsev/zserio-cpp17) | Warnings are missed when the log contains a square bracket [#109](https://github.com/ndsev/zserio-cpp17/issues/109)<br><sub>Pull requests [#157](https://github.com/ndsev/zserio-cpp17/pull/157) · [#158](https://github.com/ndsev/zserio-cpp17/pull/158)</sub> |
 | [log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | The whole program exits when CloudWatch cannot be reached [#11](https://github.com/xseman/log4js-appender-cloudwatch/issues/11)<br><sub>Pull request [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29) (merged)</sub> |
-| [utilities](https://github.com/rlwhitcomb/utilities) | The first argument of <code>max</code> and <code>min</code> is evaluated twice [#648](https://github.com/rlwhitcomb/utilities/issues/648)<br><sub>Pull request [#862](https://github.com/rlwhitcomb/utilities/pull/862)</sub> |
+| [utilities](https://github.com/rlwhitcomb/utilities) | The first argument of <code>max</code> and <code>min</code> is evaluated twice [#648](https://github.com/rlwhitcomb/utilities/issues/648)<br><sub>Pull request [#862](https://github.com/rlwhitcomb/utilities/pull/862) (merged)</sub> |
 | [qt-ts-tools](https://github.com/mrtryhard/qt-ts-tools) | Line numbers no longer match after sorting [#340](https://github.com/mrtryhard/qt-ts-tools/issues/340)<br><sub>Pull request [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)</sub> |
 | [TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) | Dates are always one day off [#9](https://github.com/MichaelGoodeaux/TypedDataHandler/issues/9)<br><sub>Pull requests [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) · [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37)</sub> |
 | [prettierd](https://github.com/hyrious/prettierd) | The plugin cannot connect to its own background process [#3](https://github.com/hyrious/prettierd/issues/3)<br><sub>Pull requests [#5](https://github.com/hyrious/prettierd/pull/5) (merged) · [#6](https://github.com/hyrious/prettierd/pull/6) (merged)</sub> |

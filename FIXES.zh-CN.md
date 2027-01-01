@@ -11,7 +11,7 @@
 
 这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2010 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-截至 2027 年 1 月 1 日，这里记着 62 个项目、98 份合并请求。十个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，八个项目合并了十一份修改。也有作者没有收下我的修改，那些项目就没有列在这里。其中一位说仓库不接受 AI 写的代码，我以后不会再去提交。还有一份是我自己撤回的，原因写在[项目清单](docs/projects.zh-CN.md#看过以后放下的)里。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+截至 2027 年 1 月 1 日，这里记着 62 个项目、98 份合并请求。十一个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，九个项目合并了十二份修改。也有作者没有收下我的修改，那些项目就没有列在这里。其中一位说仓库不接受 AI 写的代码，我以后不会再去提交。还有一份是我自己撤回的，原因写在[项目清单](docs/projects.zh-CN.md#看过以后放下的)里。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
 
 点开每个项目，可以看它的故事和我修了什么。
 
@@ -917,14 +917,16 @@ lzip 压缩格式的 Go 语言实现，Shun Sakai 从 2024 年 4 月开始写。
 </details>
 
 <details>
-<summary><b>utilities</b>：Roger Whitcomb 攒了十年的小工具</summary>
+<summary><a id="utilities"></a><b>utilities</b>：Roger Whitcomb 攒了十年的小工具</summary>
 <br>
 
 Roger Whitcomb 写给自己用的工具，攒了十年，两千一百多次提交，有 Windows 批处理，也有一个可以写程序的计算器。README 里说，大多是自己用得上才写的，也许别人也用得上。
 
 2024 年 1 月 Roger [发现](https://github.com/rlwhitcomb/utilities/issues/648)，计算器里的 `max` 和 `min` 会把第一个参数多算一次，还附了一小段会数数的例子，跑一下就看得到。例子写得这么清楚，我照着查就好。`sumof` 和 `productof` 也有同样的问题，一起改了。
 
-合并请求 [#862](https://github.com/rlwhitcomb/utilities/pull/862)<br>
+2027 年 1 月 1 日，Roger 合并了这份修改，道了谢，说版本号由自己来更新。
+
+合并请求 [#862](https://github.com/rlwhitcomb/utilities/pull/862)（已合并）<br>
 <sub>整套测试在我这里会停在一个和这次改动无关的步骤，分开跑都能通过。</sub>
 
 </details>
@@ -1160,7 +1162,7 @@ README 里有一段话，说[想了很多办法防止内存泄漏](https://githu
 |  | JavaScript 的反引号里又套着反引号时，颜色会乱 | [#228](https://github.com/orbitalquark/scintillua/pull/228) |
 | [redstarbird/arrowpack](https://github.com/redstarbird/arrowpack) | 输出目录不存在时崩溃 | [#161](https://github.com/redstarbird/arrowpack/pull/161) |
 | [rickyxu83/OMS-Platform](https://github.com/rickyxu83/OMS-Platform) | 填单时看一眼预览，回来以后没保存的内容就没了 | [#312](https://github.com/rickyxu83/OMS-Platform/pull/312) |
-| [rlwhitcomb/utilities](https://github.com/rlwhitcomb/utilities) | `max`、`min` 等函数的第一个参数被计算两次 | [#862](https://github.com/rlwhitcomb/utilities/pull/862) |
+| [rlwhitcomb/utilities](https://github.com/rlwhitcomb/utilities) | `max`、`min` 等函数的第一个参数被计算两次 | [#862](https://github.com/rlwhitcomb/utilities/pull/862)（已合并） |
 | [rstcheck/rstcheck-core](https://github.com/rstcheck/rstcheck-core) | 已经用到的链接目标被误报为没有用到 | [#127](https://github.com/rstcheck/rstcheck-core/pull/127) |
 |  | 一个文件里的忽略设置影响到其他文件 | [#128](https://github.com/rstcheck/rstcheck-core/pull/128) |
 | [ryanmaguire/libtmpl](https://github.com/ryanmaguire/libtmpl) | 四精度反正切的结果不够精确 | [#42](https://github.com/ryanmaguire/libtmpl/pull/42) |
