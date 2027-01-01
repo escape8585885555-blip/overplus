@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2013. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of December 31, 2026, this page covers 76 pull requests across 44 projects. Maintainers of seven projects have [written back](README.md#letters-back), and four projects have merged seven of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of January 1, 2027, this page covers 81 pull requests across 48 projects. Maintainers of eight projects have [written back](README.md#letters-back), and seven projects have merged ten of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -436,6 +436,34 @@ Pull request [#58](https://github.com/Well2333/bilichat-request/pull/58)<br>
 
 </details>
 
+<details>
+<summary><b>EmojiDMRender</b>: records live streams and puts the colorful chat back into the video, published by zhixin626 in December 2026</summary>
+<br>
+
+Chat messages in a live stream are full of emoji that belong to each platform. In a recording with subtitles they often turn into words in square brackets. EmojiDMRender draws them back into the video as they were, then joins the parts and uploads the result when the stream ends.
+
+On December 5 [a user asked](https://github.com/zhixin626/EmojiDMRender/issues/1) whether chat in vertical streams could move up from the bottom with names, the way it does on a phone. zhixin626 listed the hard parts underneath, said there was no time for it at the moment and no need for it personally, and left the door open for a pull request.
+
+This change adds that as an option. Messages appear with names at the bottom of the picture. When new ones come, the older ones move up together and fade out at the top. The space for gift cards is kept free in advance, so the text does not jump sideways. If you don’t turn it on, nothing changes.
+
+Pull request [#2](https://github.com/zhixin626/EmojiDMRender/pull/2)<br>
+<sub>Tested with made-up messages. I did not connect to a real stream or try video output with an NVIDIA card.</sub>
+
+</details>
+
+<details>
+<summary><b>MatrixMedia</b>: publishes one video to several platforms, by hanliang97 and a few others since March 2026</summary>
+<br>
+
+People who make videos often upload the same one to several platforms, signing in to each in turn. MatrixMedia does it in one place, and keeps a record by date on your own computer of what was sent and whether it worked. It has more than two thousand stars.
+
+In December [a user reported](https://github.com/hanliang97/MatrixMedia/issues/180) that when the file for one day was damaged, a search said nothing about it, as if nothing had been published that day. The author soon changed that, and dates that can’t be read are now mentioned. One case was left. If the file opens but has one bad row in it, the whole search stopped, and the good records around it could not be seen either. Now the bad row is skipped, the rest is listed as usual, and you are told which day it was.
+
+Pull request [#237](https://github.com/hanliang97/MatrixMedia/pull/237)<br>
+<sub>I only tested searching the records from the command line. I did not sign in to any platform or publish a video.</sub>
+
+</details>
+
 ## For games, web pages and small devices
 
 <p><img src="assets/play.svg" width="100%" alt="Blocky pigs, an egg out walking, a tilted web page, and a chip with a lotus on it"></p>
@@ -520,11 +548,11 @@ Some checks failed on [my first change](https://github.com/tzijnge/LotusRpc/pull
 
 I mentioned two more names with the same trouble, and Timon asked me to file them separately. [The second change](https://github.com/tzijnge/LotusRpc/pull/332) takes care of them, and of one more I found later, server.
 
-I came across two more while using it. If you ask the chip for 5 minus 3 and write the 3 first, [it receives 3 minus 5](https://github.com/tzijnge/LotusRpc/pull/333), and neither side complains. If you send a word with an accent, such as “héllo”, [the last letter is lost](https://github.com/tzijnge/LotusRpc/pull/334) and what follows is read wrongly.
+I came across two more while using it. If you ask the chip for 5 minus 3 and write the 3 first, [it receives 3 minus 5](https://github.com/tzijnge/LotusRpc/pull/333), and neither side complains. If you send a word with an accent, such as “héllo”, [the last letter is lost](https://github.com/tzijnge/LotusRpc/pull/334) and what follows is read wrongly. Timon merged the fix for that last one on December 31.
 
 Changes from outside always got stuck on one check that needs a secret key. Timon said the settings would be changed so that this stops happening.
 
-Pull requests [#328](https://github.com/tzijnge/LotusRpc/pull/328) · [#332](https://github.com/tzijnge/LotusRpc/pull/332) · [#333](https://github.com/tzijnge/LotusRpc/pull/333) · [#334](https://github.com/tzijnge/LotusRpc/pull/334)<br>
+Pull requests [#328](https://github.com/tzijnge/LotusRpc/pull/328) · [#332](https://github.com/tzijnge/LotusRpc/pull/332) · [#333](https://github.com/tzijnge/LotusRpc/pull/333) · [#334](https://github.com/tzijnge/LotusRpc/pull/334) (merged)<br>
 <sub>For the first change two Clang tests failed with or without the patch. On Timon’s advice I ran the checks for the next three on my fork first. When I sent them the macOS jobs were still waiting and SonarQube lacked authorisation.</sub>
 
 </details>
@@ -558,7 +586,7 @@ Pull request [#462](https://github.com/armink/FlashDB/pull/462)<br>
 </details>
 
 <details>
-<summary><b>Banjiang</b>: a workbench that keeps a packaging design in separate layers, published in December 2026</summary>
+<summary><a id="banjiang"></a><b>Banjiang</b>: a workbench that keeps a packaging design in separate layers, published in December 2026</summary>
 <br>
 
 Packaging designs are often made by changing an old one. “12 rolls” becomes “10 rolls”, a picture moves a little, and everything is checked again before printing. Banjiang keeps text, pictures and logos in separate layers, so each can be changed on its own, and it exports a layered PSD for a designer to carry on with. It was published on December 22. The README lists the three problems the author would most like help with, and says that designers can help too, by changing one of the examples and telling the author which steps still have to be redone in Photoshop.
@@ -567,7 +595,9 @@ Each problem comes with an example you can run. [The first](https://github.com/1
 
 This change fixes all three. A lower layer is now hidden only when the two layers are exactly the same, and the original stays, so you can bring it back at any time. Layers that only partly overlap are both kept. In the second issue the author asked people not to simply lower the limit. So I tried more sizes, and found the opposite case as well: a canvas that really was one pixel short, with no warning. That is fixed too.
 
-Pull request [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)<br>
+The author merged it the same day, wrote back with thanks, tested it again on a Mac, and read an exported PSD back in to check it.
+
+Pull request [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged)<br>
 <sub>Tested in a browser on a computer. I have not tried the macOS app, opened the exported files in Photoshop, or had anything printed.</sub>
 
 </details>
@@ -614,9 +644,9 @@ Pull request [#8](https://github.com/arcann/config_wrangler/pull/8)<br>
 
 It cleans up extra spaces and empty lines in code. David Pal has worked on it for almost four years, and all 341 commits are David's own.
 
-Both problems only happen on Windows. One was [reported by a user](https://github.com/DavidPal/whitespace-format/issues/74) in the last few days: a folder that `--exclude` should skip was not skipped. The other is a crash when the output is saved to a file. David wrote back to say they would be looked at later in the week.
+Both problems only happen on Windows. One was [reported by a user](https://github.com/DavidPal/whitespace-format/issues/74) in the last few days: a folder that `--exclude` should skip was not skipped. The other is a crash when the output is saved to a file. David wrote back to say they would be looked at later in the week. David then fixed the second one a different way, by replacing the symbols that caused the crash with plain characters, and released it in 0.0.21.
 
-Pull requests [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)<br>
+Pull requests [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76) (closed, fixed by the author)<br>
 <sub>Not tested on a real Windows computer. #76 was tested with Wine.</sub>
 
 </details>
@@ -696,9 +726,9 @@ Pull requests [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](
 
 A plugin that sends the logs of Node.js programs to AWS CloudWatch. Filip Seman started it in January 2024 and released 0.6.2 a few days ago.
 
-In November 2024 a user [first thanked the author](https://github.com/xseman/log4js-appender-cloudwatch/issues/11) and then mentioned a small problem: with a wrong key, the whole application exits. The month after, Filip [opened an issue](https://github.com/xseman/log4js-appender-cloudwatch/issues/18) saying that error handling should be better, and labelled it “help wanted”. With the change, a failed connection only prints an error and the application keeps running.
+In November 2024 a user [first thanked the author](https://github.com/xseman/log4js-appender-cloudwatch/issues/11) and then mentioned a small problem: with a wrong key, the whole application exits. The month after, Filip [opened an issue](https://github.com/xseman/log4js-appender-cloudwatch/issues/18) saying that error handling should be better, and labelled it “help wanted”. With the change, a failed connection only prints an error and the application keeps running. Filip merged it on December 31.
 
-Pull request [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)<br>
+Pull request [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29) (merged)<br>
 <sub>Tested with a local imitation of the service, never connected to the real AWS.</sub>
 
 </details>
@@ -771,6 +801,36 @@ Pull request [#6](https://github.com/cocoany/yolo-fast-label/pull/6)<br>
 
 </details>
 
+<details>
+<summary><b>datatypes</b>: a personal standard library for Python, by Jay Marcyes for more than six years</summary>
+<br>
+
+If you write programs, you end up writing the same small tools again in every project. Jay Marcyes says in the README that at some point they all went into one place. That became datatypes, and several of Jay’s other projects are built on it. There have been more than five hundred commits since May 2020, nearly all of them by Jay.
+
+Jay writes problems down as issues when they come up. [One from August 2024](https://github.com/Jaymon/datatypes/issues/73) says that running a command and sending its output straight to the screen ends in a crash. I tried the same command and it still did. At that point there was nothing left to read, and it tried to read anyway. [With the change](https://github.com/Jaymon/datatypes/pull/151) the output is shown. I ran into two more in the same file. Stopping a program that ignores the request crashed datatypes itself. And when arguments were given as a list, the first one stuck to the command, so “echo a b” became “echoa b”.
+
+I found [the other one](https://github.com/Jaymon/datatypes/pull/152) while setting up. Python 3.13 removed a few internal functions, and datatypes could no longer be imported there. Jay had already changed one place for 3.13 and left a note beside it, so I did the same for the two that were left.
+
+Pull requests [#151](https://github.com/Jaymon/datatypes/pull/151) · [#152](https://github.com/Jaymon/datatypes/pull/152)<br>
+<sub>Only tested on Linux. On Python 3.13 one test for decorators still fails. How to change that is for Jay to decide, so I left it.</sub>
+
+</details>
+
+<details>
+<summary><b>VividMark</b>: a Markdown editor that shows the result as you type, published by scottli139 in February 2026</summary>
+<br>
+
+A desktop editor for Markdown that shows the finished layout while you write. The README says that all of it was built with AI.
+
+The most important thing for an editor is not to lose what someone wrote. scottli139 wanted tests that go all the way through opening, editing and saving a file. [The issue](https://github.com/scottli139/vividmark/issues/3) spells out what to test and what should be seen at each step, and is labelled “help wanted”.
+
+This change adds those tests and leaves the editor itself alone. There are four cases: saving, saving a copy under a new name, cancelling halfway, and a write that fails. The last two are where things go wrong most easily, so after each of them the test saves once more and checks that the whole text ends up in the original file.
+
+Pull request [#15](https://github.com/scottli139/vividmark/pull/15)<br>
+<sub>It runs in a browser with simulated files. It never touches a real disk, and it was not tried on Windows.</sub>
+
+</details>
+
 ## Please look twice at these
 
 A few changes touch dependencies, build settings, or code that deletes files, formats disks or starts other programs. Those are the places where mistakes matter most, so I have listed them here. If one of these is yours, please give it a little extra attention before merging.
@@ -796,6 +856,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 - [bilichat-request #58](https://github.com/Well2333/bilichat-request/pull/58) hands a local font file to the page, and only accepts file names inside the font directory. When taking screenshots of posts, it no longer downloads fonts from addresses given by the page.
 - [yolo-fast-label #6](https://github.com/cocoany/yolo-fast-label/pull/6): when the system’s own window cannot open, it starts a separate Python program (`studio/tk_picker.py`) to show one. The way it calls the system window on macOS has changed too, and I have not tried it on a Mac.
 - [FlashDB #462](https://github.com/armink/FlashDB/pull/462): when writing over old records is allowed, the oldest block is erased before anything new goes in. When it is not allowed, nothing is erased. If erasing or reading fails, it now reports the error and stops.
+- [datatypes #151](https://github.com/Jaymon/datatypes/pull/151): when a program has been asked to stop several times and doesn’t, it is now forced to. Only the program that datatypes itself started is stopped, not others which that program has started.
 
 <details>
 <summary><b>The same fixes as a list</b></summary>
@@ -804,11 +865,11 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | Project | What was fixed | Pull request |
 | --- | --- | --- |
 | [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size or line spacing took seconds | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) |
-| [banjiang](https://github.com/13111655587xl-jpg/banjiang) | Removing duplicates left holes; a correct size was reported as too low in resolution; hidden text changed the alignment score | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) |
+| [banjiang](https://github.com/13111655587xl-jpg/banjiang) | Removing duplicates left holes; a correct size was reported as too low in resolution; hidden text changed the alignment score | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged) |
 | [An7ar35/ctune](https://github.com/An7ar35/ctune) | The interface was only in English, and tabs with Chinese labels had too wide a click area | [#41](https://github.com/An7ar35/ctune/pull/41) |
 | [Caleb9/syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | Videos in the album were only shown as a still picture | [#44](https://github.com/Caleb9/syno-photo-frame/pull/44) |
 | [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | On Windows, `--exclude` did not match paths with backslashes, so excluded files were still changed | [#75](https://github.com/DavidPal/whitespace-format/pull/75) |
-|  | Crash on Windows when the output is redirected to a file | [#76](https://github.com/DavidPal/whitespace-format/pull/76) |
+|  | Crash on Windows when the output is redirected to a file | [#76](https://github.com/DavidPal/whitespace-format/pull/76) (closed, fixed by the author) |
 | [Diamomond/DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | The bot had to be restarted every day to notice the date had changed, plus three related problems | [#2](https://github.com/Diamomond/DonnerstagBot/pull/2) |
 | [ImperialCollegeLondon/FROG](https://github.com/ImperialCollegeLondon/FROG) | Measure scripts stalled at the “Moving to...” step | [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) |
 |  | The run button stayed disabled after a device failed to open once | [#999](https://github.com/ImperialCollegeLondon/FROG/pull/999) |
@@ -839,8 +900,11 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | The starboard count was one too high after the last reaction was removed | [#13](https://github.com/guard3/GreekBot/pull/13) |
 |  | `/ban` did not notice when the target was the bot itself | [#14](https://github.com/guard3/GreekBot/pull/14) |
 |  | Expired bans stayed in the database if the user had already been unbanned | [#15](https://github.com/guard3/GreekBot/pull/15) |
+| [hanliang97/MatrixMedia](https://github.com/hanliang97/MatrixMedia) | One bad row in the history stopped the whole search | [#237](https://github.com/hanliang97/MatrixMedia/pull/237) |
 | [hyrious/prettierd](https://github.com/hyrious/prettierd) | With a PORT environment variable set, the plugin could not connect to its background process | [#5](https://github.com/hyrious/prettierd/pull/5) (merged) |
 |  | Formatting a large file lost changes that had not been saved | [#6](https://github.com/hyrious/prettierd/pull/6) (merged) |
+| [Jaymon/datatypes](https://github.com/Jaymon/datatypes) | Crash when a command’s output goes to the screen, and two related problems | [#151](https://github.com/Jaymon/datatypes/pull/151) |
+|  | Could not be imported on Python 3.13 | [#152](https://github.com/Jaymon/datatypes/pull/152) |
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | The reported directory size was larger than the space actually used | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | Nodes cordoned by an administrator were made schedulable again | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | Some animations were not exported, plus several crashes during export | [#7](https://github.com/lifelandman/omUlette/pull/7) |
@@ -858,6 +922,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | Wrong sign in sinh for large negative inputs | [#44](https://github.com/ryanmaguire/libtmpl/pull/44) |
 |  | `erfc` returned NaN for large negative inputs | [#45](https://github.com/ryanmaguire/libtmpl/pull/45) |
 |  | Quadruple-precision floor and ceil were sometimes off by one | [#46](https://github.com/ryanmaguire/libtmpl/pull/46) |
+| [scottli139/vividmark](https://github.com/scottli139/vividmark) | No tests for opening, editing and saving from start to finish | [#15](https://github.com/scottli139/vividmark/pull/15) |
 | [serranocirrus/getActualClientRect](https://github.com/serranocirrus/getActualClientRect) | Measured positions were off when the page was scrolled to the bottom | [#10](https://github.com/serranocirrus/getActualClientRect/pull/10) |
 | [sorairolake/lzip-go](https://github.com/sorairolake/lzip-go) | Compressing an empty file produced a corrupt file | [#180](https://github.com/sorairolake/lzip-go/pull/180) |
 |  | Several cases where the original file was lost or an existing file was overwritten | [#181](https://github.com/sorairolake/lzip-go/pull/181) |
@@ -867,7 +932,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [tzijnge/LotusRpc](https://github.com/tzijnge/LotusRpc) | Generated code did not compile when a parameter or return value had the same name as its function | [#328](https://github.com/tzijnge/LotusRpc/pull/328) |
 |  | Stream parameters named id, server or writer broke compilation | [#332](https://github.com/tzijnge/LotusRpc/pull/332) |
 |  | Writing named arguments in a different order sent the values in the wrong order | [#333](https://github.com/tzijnge/LotusRpc/pull/333) |
-|  | Counting characters instead of bytes cut strings short and misplaced the next field | [#334](https://github.com/tzijnge/LotusRpc/pull/334) |
+|  | Counting characters instead of bytes cut strings short and misplaced the next field | [#334](https://github.com/tzijnge/LotusRpc/pull/334) (merged) |
 | [umajho/bangumi-eprt](https://github.com/umajho/bangumi-eprt) | The last few dozen log entries were not written when stopping with Ctrl+C | [#22](https://github.com/umajho/bangumi-eprt/pull/22) |
 | [xexyl/jparse](https://github.com/xexyl/jparse) | Valid strings ending in a backslash were rejected | [#80](https://github.com/xexyl/jparse/pull/80) (merged) |
 |  | Invalid UTF-8 was accepted | [#81](https://github.com/xexyl/jparse/pull/81) (merged) |
@@ -876,9 +941,10 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | jstrencode adds the “-” that stands for standard input to the result | [#84](https://github.com/xexyl/jparse/pull/84) |
 |  | `-e` and `-Q` of jstrencode can lose a quote, and crash together with `-N` | [#85](https://github.com/xexyl/jparse/pull/85) |
 |  | The integer -0 is treated as negative | [#86](https://github.com/xexyl/jparse/pull/86) |
-| [xseman/log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | A failed check at startup terminated the whole application | [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29) |
+| [xseman/log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | A failed check at startup terminated the whole application | [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29) (merged) |
 | [ytx222/novel-look-ts](https://github.com/ytx222/novel-look-ts) | The type of a message could not be inferred, so the compiler missed mistakes | [#3](https://github.com/ytx222/novel-look-ts/pull/3) (merged) |
 |  | New chapters lost the bookmark, changing views moved it back and downloads could overwrite local changes | [#4](https://github.com/ytx222/novel-look-ts/pull/4) |
+| [zhixin626/EmojiDMRender](https://github.com/zhixin626/EmojiDMRender) | Chat in vertical streams could only scroll sideways | [#2](https://github.com/zhixin626/EmojiDMRender/pull/2) |
 
 </details>
 

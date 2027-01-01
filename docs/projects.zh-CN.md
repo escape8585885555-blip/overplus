@@ -6,16 +6,16 @@
 
 这是我手边的单子：哪些已经提交了，哪些还没动手，哪些缺条件做不了，哪些看过以后放下了。写在这里，后来的人就不用从头再查一遍。
 
-下面写的是截至 2026 年 12 月 31 日 的情况，来自公开的 issue、代码和我自己的测试。除了已经提交的，其他项目的作者我都还没有联系过。如果这里有你的项目，你不想被列出来，[跟我说一声](https://github.com/escape8585885555-blip/overplus/issues/new?title=%E8%AF%B7%E4%BB%8E%E6%B8%85%E5%8D%95%E9%87%8C%E6%8B%BF%E6%8E%89%E8%BF%99%E4%B8%AA%E9%A1%B9%E7%9B%AE%EF%BC%9A)，我会拿掉。
+下面写的是截至 2027 年 1 月 1 日 的情况，来自公开的 issue、代码和我自己的测试。除了已经提交的，其他项目的作者我都还没有联系过。如果这里有你的项目，你不想被列出来，[跟我说一声](https://github.com/escape8585885555-blip/overplus/issues/new?title=%E8%AF%B7%E4%BB%8E%E6%B8%85%E5%8D%95%E9%87%8C%E6%8B%BF%E6%8E%89%E8%BF%99%E4%B8%AA%E9%A1%B9%E7%9B%AE%EF%BC%9A)，我会拿掉。
 
 [已经提交的](#已经提交的) · [还没动手的](#还没动手的) · [缺条件的](#缺条件的) · [看过以后放下的](#看过以后放下的)
 
 ## 已经提交的
 
-44 个项目，76 份合并请求，其中 7 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+48 个项目，81 份合并请求，其中 10 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
 
 <details>
-<summary><b>展开 44 个项目</b></summary>
+<summary><b>展开 48 个项目</b></summary>
 <br>
 
 | 项目 | 原来的问题 |
@@ -36,14 +36,14 @@
 | [trains_tweaks](https://github.com/Partonetrain/trains_tweaks) | 清除生物的命令清不干净 [#6](https://github.com/Partonetrain/trains_tweaks/issues/6)<br><sub>合并请求 [#14](https://github.com/Partonetrain/trains_tweaks/pull/14)</sub> |
 | [getActualClientRect](https://github.com/serranocirrus/getActualClientRect) | 页面滚到底部时，算出的位置有偏差 [#6](https://github.com/serranocirrus/getActualClientRect/issues/6)<br><sub>合并请求 [#10](https://github.com/serranocirrus/getActualClientRect/pull/10)</sub> |
 | [arrowpack](https://github.com/redstarbird/arrowpack) | 输出目录不存在时崩溃 [#117](https://github.com/redstarbird/arrowpack/issues/117)<br><sub>合并请求 [#161](https://github.com/redstarbird/arrowpack/pull/161)</sub> |
-| [LotusRpc](https://github.com/tzijnge/LotusRpc) | 参数和函数同名时，生成的代码编译不过 [#310](https://github.com/tzijnge/LotusRpc/issues/310)<br><sub>合并请求 [#328](https://github.com/tzijnge/LotusRpc/pull/328) · [#332](https://github.com/tzijnge/LotusRpc/pull/332) · [#333](https://github.com/tzijnge/LotusRpc/pull/333) · [#334](https://github.com/tzijnge/LotusRpc/pull/334)</sub> |
+| [LotusRpc](https://github.com/tzijnge/LotusRpc) | 参数和函数同名时，生成的代码编译不过 [#310](https://github.com/tzijnge/LotusRpc/issues/310)<br><sub>合并请求 [#328](https://github.com/tzijnge/LotusRpc/pull/328) · [#332](https://github.com/tzijnge/LotusRpc/pull/332) · [#333](https://github.com/tzijnge/LotusRpc/pull/333) · [#334](https://github.com/tzijnge/LotusRpc/pull/334)（已合并）</sub> |
 | [docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | 算出的目录大小偏大 [#123](https://github.com/jupyterhub/docker-image-cleaner/issues/123)<br><sub>合并请求 [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) · [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194)</sub> |
 | [jparse](https://github.com/xexyl/jparse) | 遇到不合法的 UTF-8 时没有报错 [#31](https://github.com/xexyl/jparse/issues/31)<br><sub>合并请求 [#80](https://github.com/xexyl/jparse/pull/80)（已合并） · [#81](https://github.com/xexyl/jparse/pull/81)（已合并） · [#82](https://github.com/xexyl/jparse/pull/82)（已合并） · [#83](https://github.com/xexyl/jparse/pull/83) · [#84](https://github.com/xexyl/jparse/pull/84) · [#85](https://github.com/xexyl/jparse/pull/85) · [#86](https://github.com/xexyl/jparse/pull/86)</sub> |
 | [rstcheck-core](https://github.com/rstcheck/rstcheck-core) | 用到了的链接目标被误报为没用到 [#4](https://github.com/rstcheck/rstcheck-core/issues/4)<br><sub>合并请求 [#127](https://github.com/rstcheck/rstcheck-core/pull/127) · [#128](https://github.com/rstcheck/rstcheck-core/pull/128)</sub> |
-| [whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上排除规则不起作用 [#74](https://github.com/DavidPal/whitespace-format/issues/74)<br><sub>合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)</sub> |
+| [whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上排除规则不起作用 [#74](https://github.com/DavidPal/whitespace-format/issues/74)<br><sub>合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)（作者用自己的办法修好了）</sub> |
 | [lzip-go](https://github.com/sorairolake/lzip-go) | 压缩空文件会得到损坏的文件，读代码时发现的<br><sub>合并请求 [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](https://github.com/sorairolake/lzip-go/pull/181) · [#182](https://github.com/sorairolake/lzip-go/pull/182) · [#183](https://github.com/sorairolake/lzip-go/pull/183)</sub> |
 | [zserio-cpp17](https://github.com/ndsev/zserio-cpp17) | 日志里有方括号时，检查会漏掉警告 [#109](https://github.com/ndsev/zserio-cpp17/issues/109)<br><sub>合并请求 [#157](https://github.com/ndsev/zserio-cpp17/pull/157) · [#158](https://github.com/ndsev/zserio-cpp17/pull/158)</sub> |
-| [log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | 连不上 CloudWatch 时整个程序退出 [#11](https://github.com/xseman/log4js-appender-cloudwatch/issues/11)<br><sub>合并请求 [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)</sub> |
+| [log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | 连不上 CloudWatch 时整个程序退出 [#11](https://github.com/xseman/log4js-appender-cloudwatch/issues/11)<br><sub>合并请求 [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)（已合并）</sub> |
 | [utilities](https://github.com/rlwhitcomb/utilities) | <code>max</code>、<code>min</code> 的第一个参数被多算一次 [#648](https://github.com/rlwhitcomb/utilities/issues/648)<br><sub>合并请求 [#862](https://github.com/rlwhitcomb/utilities/pull/862)</sub> |
 | [qt-ts-tools](https://github.com/mrtryhard/qt-ts-tools) | 排序后行号对不上 [#340](https://github.com/mrtryhard/qt-ts-tools/issues/340)<br><sub>合并请求 [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366)</sub> |
 | [TypedDataHandler](https://github.com/MichaelGoodeaux/TypedDataHandler) | 日期总是差一天 [#9](https://github.com/MichaelGoodeaux/TypedDataHandler/issues/9)<br><sub>合并请求 [#36](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/36) · [#37](https://github.com/MichaelGoodeaux/TypedDataHandler/pull/37)</sub> |
@@ -62,8 +62,12 @@
 | [t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | 读长篇小说时，调一次字号要等好几秒 [#5](https://github.com/123wzx515/t10-novel-reader/issues/5)<br><sub>合并请求 [#16](https://github.com/123wzx515/t10-novel-reader/pull/16)</sub> |
 | [bilichat-request](https://github.com/Well2333/bilichat-request) | 动态截图的字体设置不起作用 [#46](https://github.com/Well2333/bilichat-request/issues/46)<br><sub>合并请求 [#58](https://github.com/Well2333/bilichat-request/pull/58)</sub> |
 | [FlashDB](https://github.com/armink/FlashDB) | 写满以后再打开“覆盖旧记录”，还是写不进去 [#451](https://github.com/armink/FlashDB/issues/451)<br><sub>合并请求 [#462](https://github.com/armink/FlashDB/pull/462)</sub> |
-| [版匠 Banjiang](https://github.com/13111655587xl-jpg/banjiang) | 同色的图案叠在一起，去重时会擦出缺口，还有两处检查结果不准 [#1](https://github.com/13111655587xl-jpg/banjiang/issues/1) [#2](https://github.com/13111655587xl-jpg/banjiang/issues/2) [#3](https://github.com/13111655587xl-jpg/banjiang/issues/3)<br><sub>合并请求 [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)</sub> |
+| [版匠 Banjiang](https://github.com/13111655587xl-jpg/banjiang) | 同色的图案叠在一起，去重时会擦出缺口，还有两处检查结果不准 [#1](https://github.com/13111655587xl-jpg/banjiang/issues/1) [#2](https://github.com/13111655587xl-jpg/banjiang/issues/2) [#3](https://github.com/13111655587xl-jpg/banjiang/issues/3)<br><sub>合并请求 [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)（已合并）</sub> |
 | [yolo-fast-label](https://github.com/cocoany/yolo-fast-label) | 不在 Windows 上时，选文件夹的窗口可能打不开 [#5](https://github.com/cocoany/yolo-fast-label/issues/5)<br><sub>合并请求 [#6](https://github.com/cocoany/yolo-fast-label/pull/6)</sub> |
+| [datatypes](https://github.com/Jaymon/datatypes) | 让命令的结果直接显示在屏幕上时崩溃 [#73](https://github.com/Jaymon/datatypes/issues/73)，在 Python 3.13 上无法导入<br><sub>合并请求 [#151](https://github.com/Jaymon/datatypes/pull/151) · [#152](https://github.com/Jaymon/datatypes/pull/152)</sub> |
+| [VividMark](https://github.com/scottli139/vividmark) | 缺一套打开、修改、保存的完整测试 [#3](https://github.com/scottli139/vividmark/issues/3)<br><sub>合并请求 [#15](https://github.com/scottli139/vividmark/pull/15)</sub> |
+| [EmojiDMRender](https://github.com/zhixin626/EmojiDMRender) | 竖屏直播的弹幕，想要从下往上走，带上名字 [#1](https://github.com/zhixin626/EmojiDMRender/issues/1)<br><sub>合并请求 [#2](https://github.com/zhixin626/EmojiDMRender/pull/2)</sub> |
+| [矩媒 MatrixMedia](https://github.com/hanliang97/MatrixMedia) | 发布记录里混进一行坏的，整个查询都会停下<br><sub>合并请求 [#237](https://github.com/hanliang97/MatrixMedia/pull/237)</sub> |
 
 有些问题是测试时碰见的，有些是作者回信时提到的。一份合并请求有时会一起改几处，这里只算一份。
 

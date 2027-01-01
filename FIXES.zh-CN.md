@@ -11,7 +11,7 @@
 
 这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2013 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-截至 2026 年 12 月 31 日，这里记着 44 个项目、76 份合并请求。七个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，四个项目合并了七份修改。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+截至 2027 年 1 月 1 日，这里记着 48 个项目、81 份合并请求。八个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，七个项目合并了十份修改。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
 
 点开每个项目，可以看它的故事和我修了什么。
 
@@ -436,6 +436,34 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 
 </details>
 
+<details>
+<summary><b>EmojiDMRender</b>：把直播录下来，连同彩色弹幕一起做成视频，zhixin626 在 2026 年 12 月公开的</summary>
+<br>
+
+看直播时，弹幕里常有各个平台自己的表情。录下来再配上字幕，这些表情往往就变成了一串方括号里的字。EmojiDMRender 会把它们原样画回视频里，下播以后自动合成、投稿。
+
+12 月 5 日，[有位用户问](https://github.com/zhixin626/EmojiDMRender/issues/1)，竖着看的直播，弹幕能不能像手机上那样从下往上走，带上名字。zhixin626 在下面列出了难做的地方，说自己平时用不到，最近也抽不出时间，有人愿意做的话可以提合并请求。
+
+这次照着加了一种显示方式，打开以后，消息带着名字出现在画面下方，新的来了，旧的就一起往上挪，到顶上慢慢淡出。礼物卡片要用的位置会提前留好，文字不会被挤得左右跳。不打开的话，和以前一样。
+
+合并请求 [#2](https://github.com/zhixin626/EmojiDMRender/pull/2)<br>
+<sub>用模拟的弹幕测的，没有连过真的直播间，也没有试过用 NVIDIA 显卡输出视频。</sub>
+
+</details>
+
+<details>
+<summary><b>矩媒 MatrixMedia</b>：把一个视频发到好几个平台的工具，hanliang97 和几位伙伴从 2026 年 3 月写起</summary>
+<br>
+
+做视频的人常常要把同一个视频传到好几个平台，一家一家地登录、上传。矩媒把这些事放到一起做，发过什么、有没有成功，都按日期记在自己的电脑里。它有两千多颗星。
+
+12 月，[有位用户说](https://github.com/hanliang97/MatrixMedia/issues/180)，某一天的记录文件坏了，查的时候什么提示都没有，看上去就像那天一条也没发。作者很快就改了，读不出来的日期会提醒。还剩下一种情况：文件能打开，只是中间混进了一行坏的，这时整个查询都会停下，前后好好的记录也看不到了。现在会跳过坏的那一行，其余的照常列出来，再提醒是哪一天。
+
+合并请求 [#237](https://github.com/hanliang97/MatrixMedia/pull/237)<br>
+<sub>只测了在命令行里查记录的部分，没有登录过任何平台，也没有真的发布过视频。</sub>
+
+</details>
+
 ## 游戏、网页和嵌入式开发
 
 <p><img src="assets/play.svg" width="100%" alt="方块小猪、走路的鸡蛋、歪着的网页，还有开着莲花的芯片"></p>
@@ -520,11 +548,11 @@ Minecraft 里有许多写死的规则，这个模组把它们变成可以自己�
 
 我顺便提到还有两个名字也会这样，Timon 请我单独记下来。[第二份](https://github.com/tzijnge/LotusRpc/pull/332)把它们改好了，后来又找到一个会撞名的 server，也一起改了。
 
-另外两处是试用的时候碰到的。请单片机算 5 减 3，如果先写 3、后写 5，[送过去就成了 3 减 5](https://github.com/tzijnge/LotusRpc/pull/333)，两边都不报错。传“héllo”这样带重音的词，[最后一个字母会丢掉](https://github.com/tzijnge/LotusRpc/pull/334)，后面的数据也跟着读错。
+另外两处是试用的时候碰到的。请单片机算 5 减 3，如果先写 3、后写 5，[送过去就成了 3 减 5](https://github.com/tzijnge/LotusRpc/pull/333)，两边都不报错。传“héllo”这样带重音的词，[最后一个字母会丢掉](https://github.com/tzijnge/LotusRpc/pull/334)，后面的数据也跟着读错。后面这一处，Timon 在 12 月 31 日合并了。
 
 别人送来的修改总会卡在一项要密钥的检查上，Timon 说会去调整设置，以后不再这样。
 
-合并请求 [#328](https://github.com/tzijnge/LotusRpc/pull/328) · [#332](https://github.com/tzijnge/LotusRpc/pull/332) · [#333](https://github.com/tzijnge/LotusRpc/pull/333) · [#334](https://github.com/tzijnge/LotusRpc/pull/334)<br>
+合并请求 [#328](https://github.com/tzijnge/LotusRpc/pull/328) · [#332](https://github.com/tzijnge/LotusRpc/pull/332) · [#333](https://github.com/tzijnge/LotusRpc/pull/333) · [#334](https://github.com/tzijnge/LotusRpc/pull/334)（已合并）<br>
 <sub>第一份用 Clang 时有两项测试改前改后都没过。按 Timon 的建议，后三份先在自己的副本里跑了检查。提交时 macOS 还在排队，SonarQube 也没有得到授权。</sub>
 
 </details>
@@ -558,7 +586,7 @@ Minecraft 里有许多写死的规则，这个模组把它们变成可以自己�
 </details>
 
 <details>
-<summary><b>版匠 Banjiang</b>：把包装图分成一层一层来改的工作台，2026 年 12 月公开的</summary>
+<summary><a id="banjiang"></a><b>版匠 Banjiang</b>：把包装图分成一层一层来改的工作台，2026 年 12 月公开的</summary>
 <br>
 
 做包装设计，常常要在旧稿上改：“12 卷装”换成“10 卷装”，图案挪个位置，印之前再检查一遍。版匠把文字、图案和商标分成一层一层的，每一层都能单独改，最后导出分层的 PSD，让设计师接着改。项目 12 月 22 日公开，README 里写着最想和大家一起解决的三个问题，还特地说，设计师也能参与，拿例子改一张图，说说哪一步还得回 Photoshop 里重做就行。
@@ -567,7 +595,9 @@ Minecraft 里有许多写死的规则，这个模组把它们变成可以自己�
 
 这次三个一起修了。现在只有两层完全一样时，才会把下面那层藏起来，原图还在，随时可以放回去；只叠住一部分的，两层都留着。作者在第二个问题里叮嘱过，不要只是把标准放低。我就多试了几种尺寸，结果还碰到一个相反的情况：画布真的少了一个像素，软件却没有提醒。这一处也改好了。
 
-合并请求 [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)<br>
+当天作者就合并了，回信道了谢，还在 Mac 上又测了一遍，把导出的 PSD 也读回来核对过。
+
+合并请求 [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)（已合并）<br>
 <sub>在电脑的浏览器里测的。没有试过 macOS 桌面版，没有在 Photoshop 里打开过导出的文件，也没有在印厂打样。</sub>
 
 </details>
@@ -614,9 +644,9 @@ Minecraft 里有许多写死的规则，这个模组把它们变成可以自己�
 
 清理代码里多余空格和空行的工具。David Pal 写了快四年，341 次提交都是自己的。
 
-两个问题都只在 Windows 上有。一个是用户[这几天报告的](https://github.com/DavidPal/whitespace-format/issues/74)，用 `--exclude` 指定跳过的文件夹没有跳过。另一个是把输出存到文件时，程序会崩溃。David 回信说，这周晚些时候会看。
+两个问题都只在 Windows 上有。一个是用户[这几天报告的](https://github.com/DavidPal/whitespace-format/issues/74)，用 `--exclude` 指定跳过的文件夹没有跳过。另一个是把输出存到文件时，程序会崩溃。David 回信说，这周晚些时候会看。后来第二个问题，David 用自己的办法修好了，把会出错的几个符号换成了普通字符，随 0.0.21 版发布。
 
-合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)<br>
+合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)（作者用自己的办法修好了）<br>
 <sub>没有在真正的 Windows 电脑上测过，#76 是用 Wine 测的。</sub>
 
 </details>
@@ -696,9 +726,9 @@ lzip 压缩格式的 Go 语言实现，Shun Sakai 从 2024 年 4 月开始写。
 
 把 Node.js 程序的日志发到 AWS CloudWatch 的插件，Filip Seman 从 2024 年 1 月开始写，前几天刚发了 0.6.2。
 
-2024 年 11 月，有位用户[先谢过了作者](https://github.com/xseman/log4js-appender-cloudwatch/issues/11)，再说起一个小麻烦：密钥填错的时候，整个程序会退出。下个月 Filip 自己也[开了一个 issue](https://github.com/xseman/log4js-appender-cloudwatch/issues/18)，说错误处理还要改进，加了“help wanted”标签。修改后，连不上时只打印错误，程序继续运行。
+2024 年 11 月，有位用户[先谢过了作者](https://github.com/xseman/log4js-appender-cloudwatch/issues/11)，再说起一个小麻烦：密钥填错的时候，整个程序会退出。下个月 Filip 自己也[开了一个 issue](https://github.com/xseman/log4js-appender-cloudwatch/issues/18)，说错误处理还要改进，加了“help wanted”标签。修改后，连不上时只打印错误，程序继续运行。12 月 31 日，Filip 合并了这份修改。
 
-合并请求 [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)<br>
+合并请求 [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)（已合并）<br>
 <sub>用本地的模拟服务测的，没有连过真正的 AWS。</sub>
 
 </details>
@@ -771,6 +801,36 @@ cocoany 12 月 31 日才把它公开，当天就写好了五个 issue，留给�
 
 </details>
 
+<details>
+<summary><b>datatypes</b>：Jay Marcyes 给自己写的 Python 标准库，写了六年多</summary>
+<br>
+
+写程序的人常常会发现，同样的几个小工具，每个项目里都要再写一遍。Jay Marcyes 在 README 里说，后来干脆把它们都收到一个地方，这就是 datatypes，Jay 的好几个项目都靠着它。从 2020 年 5 月到现在，五百多次提交，几乎都是 Jay 自己的。
+
+Jay 习惯把碰到的问题随手记成 issue。2024 年 8 月[记过一个](https://github.com/Jaymon/datatypes/issues/73)：用它运行一条命令，想让结果直接显示在屏幕上，程序却崩溃了。我照着那条命令试，现在还是这样。原来这时候已经没有东西可以读了，它还是要去读。[修改后](https://github.com/Jaymon/datatypes/pull/151)能正常显示。在同一个文件里还碰到两处：让一个不听话的程序停下来时，它自己先崩溃了；把参数一个一个列出来时，第一个会和命令粘在一起，“echo a b”成了“echoa b”。
+
+[另一份](https://github.com/Jaymon/datatypes/pull/152)是装环境时发现的。Python 3.13 去掉了几个内部的函数，datatypes 在上面一导入就报错。Jay 已经为 3.13 改过其中一处，还在旁边写了说明，我照着同样的办法，把剩下的两处补上了。
+
+合并请求 [#151](https://github.com/Jaymon/datatypes/pull/151) · [#152](https://github.com/Jaymon/datatypes/pull/152)<br>
+<sub>只在 Linux 上测过。在 Python 3.13 上还有一个装饰器的测试通不过，怎么改要由 Jay 来定，我没有动。</sub>
+
+</details>
+
+<details>
+<summary><b>VividMark</b>：边写边看效果的 Markdown 编辑器，scottli139 在 2026 年 2 月公开的</summary>
+<br>
+
+一款写 Markdown 的桌面编辑器，写的时候就能看到排好的样子。README 里写明，它全部是用 AI 做的。
+
+编辑器最要紧的是别把人写的东西弄丢。scottli139 想要一套测试，把打开、修改、保存从头走一遍，[issue](https://github.com/scottli139/vividmark/issues/3) 里写清了要测什么、每一步该看到什么，还标了“help wanted”。
+
+这次加的就是这套测试，没有改编辑器本身。一共四种情况：直接保存，另存为一份新的，另存到一半取消，还有写入失败。后两种最容易出事，所以取消或失败以后，会再按一次保存，看内容是不是完整地回到原来的文件里。
+
+合并请求 [#15](https://github.com/scottli139/vividmark/pull/15)<br>
+<sub>是在浏览器里用模拟的文件测的，没有碰到真正的硬盘，也没有在 Windows 上试过。</sub>
+
+</details>
+
 ## 请多留意的几处
 
 有些改动碰到了依赖、构建设置，或者会删除文件、格式化硬盘、启动别的程序的代码。这些地方更容易出问题，我单独列在这里，请作者合并前多看一眼。
@@ -796,6 +856,7 @@ cocoany 12 月 31 日才把它公开，当天就写好了五个 issue，留给�
 - [bilichat-request #58](https://github.com/Well2333/bilichat-request/pull/58)：把本地的字体文件交给网页使用，只接受字体目录里的文件名。动态截图时，不再按网页给出的网址下载字体。
 - [yolo-fast-label #6](https://github.com/cocoany/yolo-fast-label/pull/6)：系统的选择窗口打不开时，会另外启动一个 Python 程序（`studio/tk_picker.py`）来开窗口。macOS 上调用系统窗口的写法也改了，没有在 Mac 上试过。
 - [FlashDB #462](https://github.com/armink/FlashDB/pull/462)：打开覆盖以后，会先擦掉最旧的一块记录，再往里写。没有打开时不会擦。擦除或读取失败，会把错误报出来，不再接着写。
+- [datatypes #151](https://github.com/Jaymon/datatypes/pull/151)：让程序停下来，试过几次都没有反应时，会强行结束它。只会结束自己启动的那一个，它再启动的别的程序不会跟着停。
 
 <details>
 <summary><b>按条目列出的清单</b></summary>
@@ -804,11 +865,11 @@ cocoany 12 月 31 日才把它公开，当天就写好了五个 issue，留给�
 | 项目 | 修了什么 | 合并请求 |
 | --- | --- | --- |
 | [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | 长篇小说调一次字号或行距，要等好几秒 | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) |
-| [banjiang](https://github.com/13111655587xl-jpg/banjiang) | 去掉重复图案时会擦出缺口；尺寸够了仍提示分辨率不足；隐藏的文字影响对齐评分 | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) |
+| [banjiang](https://github.com/13111655587xl-jpg/banjiang) | 去掉重复图案时会擦出缺口；尺寸够了仍提示分辨率不足；隐藏的文字影响对齐评分 | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)（已合并） |
 | [An7ar35/ctune](https://github.com/An7ar35/ctune) | 只有英文界面，按标签时的点击范围在中文下偏宽 | [#41](https://github.com/An7ar35/ctune/pull/41) |
 | [Caleb9/syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | 相册里的视频只显示一张封面 | [#44](https://github.com/Caleb9/syno-photo-frame/pull/44) |
 | [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上 `--exclude` 认不出反斜杠路径，该跳过的文件也被改了 | [#75](https://github.com/DavidPal/whitespace-format/pull/75) |
-|  | Windows 上把输出存到文件时程序崩溃 | [#76](https://github.com/DavidPal/whitespace-format/pull/76) |
+|  | Windows 上把输出存到文件时程序崩溃 | [#76](https://github.com/DavidPal/whitespace-format/pull/76)（作者用自己的办法修好了） |
 | [Diamomond/DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | 机器人每天要重启才知道换了一天，另修三处相关问题 | [#2](https://github.com/Diamomond/DonnerstagBot/pull/2) |
 | [ImperialCollegeLondon/FROG](https://github.com/ImperialCollegeLondon/FROG) | 测量脚本停在“移动中”这一步不再继续 | [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) |
 |  | 设备有一次打开失败后，运行按钮一直不能点 | [#999](https://github.com/ImperialCollegeLondon/FROG/pull/999) |
@@ -839,8 +900,11 @@ cocoany 12 月 31 日才把它公开，当天就写好了五个 issue，留给�
 |  | 最后一个星标反应被移除后，计数多 1 | [#13](https://github.com/guard3/GreekBot/pull/13) |
 |  | `/ban` 没有识别出目标是机器人自己 | [#14](https://github.com/guard3/GreekBot/pull/14) |
 |  | 用户已被手动解封时，过期的封禁记录一直留着 | [#15](https://github.com/guard3/GreekBot/pull/15) |
+| [hanliang97/MatrixMedia](https://github.com/hanliang97/MatrixMedia) | 历史记录里混进一行坏的，整个查询都会停下 | [#237](https://github.com/hanliang97/MatrixMedia/pull/237) |
 | [hyrious/prettierd](https://github.com/hyrious/prettierd) | 设了 PORT 环境变量时，插件连不上后台程序 | [#5](https://github.com/hyrious/prettierd/pull/5)（已合并） |
 |  | 格式化大文件时，还没保存的修改会丢 | [#6](https://github.com/hyrious/prettierd/pull/6)（已合并） |
+| [Jaymon/datatypes](https://github.com/Jaymon/datatypes) | 让命令的结果显示在屏幕上时崩溃，另修两处相关问题 | [#151](https://github.com/Jaymon/datatypes/pull/151) |
+|  | 在 Python 3.13 上无法导入 | [#152](https://github.com/Jaymon/datatypes/pull/152) |
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | 算出的目录大小比实际占用的大 | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | 管理员停用的节点会被程序重新启用 | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | 部分动画没有导出，另修几处导出时的崩溃 | [#7](https://github.com/lifelandman/omUlette/pull/7) |
@@ -858,6 +922,7 @@ cocoany 12 月 31 日才把它公开，当天就写好了五个 issue，留给�
 |  | 很大的负数求双曲正弦时正负号相反 | [#44](https://github.com/ryanmaguire/libtmpl/pull/44) |
 |  | 很大的负数求 `erfc` 时得不到数值 | [#45](https://github.com/ryanmaguire/libtmpl/pull/45) |
 |  | 四精度取整有时差 1 | [#46](https://github.com/ryanmaguire/libtmpl/pull/46) |
+| [scottli139/vividmark](https://github.com/scottli139/vividmark) | 缺少打开、修改、保存的完整测试 | [#15](https://github.com/scottli139/vividmark/pull/15) |
 | [serranocirrus/getActualClientRect](https://github.com/serranocirrus/getActualClientRect) | 页面滚动到底部时，量出的位置有偏差 | [#10](https://github.com/serranocirrus/getActualClientRect/pull/10) |
 | [sorairolake/lzip-go](https://github.com/sorairolake/lzip-go) | 压缩空文件会得到损坏的文件 | [#180](https://github.com/sorairolake/lzip-go/pull/180) |
 |  | 几种情况下会丢失原文件或覆盖已有文件 | [#181](https://github.com/sorairolake/lzip-go/pull/181) |
@@ -867,7 +932,7 @@ cocoany 12 月 31 日才把它公开，当天就写好了五个 issue，留给�
 | [tzijnge/LotusRpc](https://github.com/tzijnge/LotusRpc) | 参数或返回值与函数同名时，生成的代码无法编译 | [#328](https://github.com/tzijnge/LotusRpc/pull/328) |
 |  | 流参数叫 id、server 或 writer 时生成的代码编译不过 | [#332](https://github.com/tzijnge/LotusRpc/pull/332) |
 |  | 换个顺序写带名字的参数，送到另一头的值就颠倒了 | [#333](https://github.com/tzijnge/LotusRpc/pull/333) |
-|  | 传送有重音符号的字母时可能丢字，后面的数据也会读错位置 | [#334](https://github.com/tzijnge/LotusRpc/pull/334) |
+|  | 传送有重音符号的字母时可能丢字，后面的数据也会读错位置 | [#334](https://github.com/tzijnge/LotusRpc/pull/334)（已合并） |
 | [umajho/bangumi-eprt](https://github.com/umajho/bangumi-eprt) | 按 Ctrl+C 退出时，最后几十条日志没有写进文件 | [#22](https://github.com/umajho/bangumi-eprt/pull/22) |
 | [xexyl/jparse](https://github.com/xexyl/jparse) | 以反斜杠结尾的合法字符串被拒绝 | [#80](https://github.com/xexyl/jparse/pull/80)（已合并） |
 |  | 接受了无效的 UTF-8 字符 | [#81](https://github.com/xexyl/jparse/pull/81)（已合并） |
@@ -876,9 +941,10 @@ cocoany 12 月 31 日才把它公开，当天就写好了五个 issue，留给�
 |  | jstrencode 把表示标准输入的“-”也写进了结果 | [#84](https://github.com/xexyl/jparse/pull/84) |
 |  | jstrencode 的 `-e`、`-Q` 会弄丢引号，和 `-N` 一起用会崩溃 | [#85](https://github.com/xexyl/jparse/pull/85) |
 |  | 整数 -0 被当成负数 | [#86](https://github.com/xexyl/jparse/pull/86) |
-| [xseman/log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | 启动时检查失败会让整个程序退出 | [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29) |
+| [xseman/log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | 启动时检查失败会让整个程序退出 | [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)（已合并） |
 | [ytx222/novel-look-ts](https://github.com/ytx222/novel-look-ts) | 消息的类型推断不出来，写错了编译器不会提醒 | [#3](https://github.com/ytx222/novel-look-ts/pull/3)（已合并） |
 |  | 连载添了章节就丢进度，切换模式会往回跳，下载可能覆盖本地改动 | [#4](https://github.com/ytx222/novel-look-ts/pull/4) |
+| [zhixin626/EmojiDMRender](https://github.com/zhixin626/EmojiDMRender) | 竖屏直播的弹幕只能横着走 | [#2](https://github.com/zhixin626/EmojiDMRender/pull/2) |
 
 </details>
 
