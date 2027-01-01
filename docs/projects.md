@@ -12,7 +12,7 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 
 ## Sent
 
-91 pull requests in 55 projects, 10 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
+91 pull requests in 55 projects, 11 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
 
 <details>
 <summary><b>Show the 55 projects</b></summary>
@@ -59,7 +59,7 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 | [cTune](https://github.com/An7ar35/ctune) | The interface is only in English, and the author would like to add other languages [#35](https://github.com/An7ar35/ctune/issues/35)<br><sub>Pull request [#41](https://github.com/An7ar35/ctune/pull/41)</sub> |
 | [nisardev](https://github.com/fastice/nisardev) | When some GPS points are left out, the others are judged by the wrong error limit. Found while reading the code<br><sub>Pull requests [#3](https://github.com/fastice/nisardev/pull/3) · [#4](https://github.com/fastice/nisardev/pull/4)</sub> |
 | [syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | Videos in the album only show a still picture, and the author hoped someone could add playback [#15](https://github.com/Caleb9/syno-photo-frame/issues/15)<br><sub>Pull request [#44](https://github.com/Caleb9/syno-photo-frame/pull/44)</sub> |
-| [t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size takes several seconds [#5](https://github.com/123wzx515/t10-novel-reader/issues/5)<br><sub>Pull request [#16](https://github.com/123wzx515/t10-novel-reader/pull/16)</sub> |
+| [t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size takes several seconds [#5](https://github.com/123wzx515/t10-novel-reader/issues/5)<br><sub>Pull request [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) (merged)</sub> |
 | [bilichat-request](https://github.com/Well2333/bilichat-request) | The font setting for screenshots of posts has no effect [#46](https://github.com/Well2333/bilichat-request/issues/46)<br><sub>Pull request [#58](https://github.com/Well2333/bilichat-request/pull/58)</sub> |
 | [FlashDB](https://github.com/armink/FlashDB) | Once the log is full, allowing it to write over old records has no effect [#451](https://github.com/armink/FlashDB/issues/451)<br><sub>Pull request [#462](https://github.com/armink/FlashDB/pull/462)</sub> |
 | [Banjiang](https://github.com/13111655587xl-jpg/banjiang) | Removing duplicates leaves a hole where two shapes of the same color overlap, and two other checks give wrong results [#1](https://github.com/13111655587xl-jpg/banjiang/issues/1) [#2](https://github.com/13111655587xl-jpg/banjiang/issues/2) [#3](https://github.com/13111655587xl-jpg/banjiang/issues/3)<br><sub>Pull requests [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged) · [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6)</sub> |

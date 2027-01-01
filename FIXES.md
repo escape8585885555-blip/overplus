@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2010. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of January 1, 2027, this page covers 91 pull requests across 55 projects. Maintainers of nine projects have [written back](README.md#letters-back), and seven projects have merged ten of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of January 1, 2027, this page covers 91 pull requests across 55 projects. Maintainers of nine projects have [written back](README.md#letters-back), and eight projects have merged eleven of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -446,10 +446,12 @@ On the day it was published, 123wzx515 also wrote down what could still be bette
 
 Each change used to read the whole book again and split it into lines again. But when only the line spacing changes, every line keeps the same words, so new page breaks are enough. A new font size needs new lines, but not another read of the file. With a test book of about the same length, on a computer, changing the font size went from 421 to 27 milliseconds, and the line spacing from 409 to just over 1. Every page has the same text as before, and the sentence you were reading is still in front of you.
 
-On January 1, 2027 123wzx515 wrote back, having run the tests on a Windows computer too, and had spotted a gap: every layout went through the same code for breaking lines, so a mistake there would not show up. That was true. I added pages laid out by the old version to compare with, and then found two older problems. When a new layout failed, the font size had already been changed. And for books copied over by hand, going back to the shelf halfway through showed 24%. Both are fixed. 123wzx515 will look for someone with a T10 to try it on the pen.
+On January 1, 2027 123wzx515 wrote back, having run the tests on a Windows computer too, and had spotted a gap: every layout went through the same code for breaking lines, so a mistake there would not show up. That was true. I added pages laid out by the old version to compare with, and then found two older problems. When a new layout failed, the font size had already been changed. And for books copied over by hand, going back to the shelf halfway through showed 24%. Both are fixed.
 
-Pull request [#16](https://github.com/123wzx515/t10-novel-reader/pull/16)<br>
-<sub>Measured on a Linux computer. I have not tried it on a real T10, so I do not know how much faster it is on the pen.</sub>
+That evening 123wzx515 posted results from a real T10, with a book of about a million characters open in the middle. After several changes of font size and line spacing the passage was still on the screen, and closing and reopening the book led back to the same page. The merge followed right away.
+
+Pull request [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) (merged)<br>
+<sub>The times are from a Linux computer. The T10 results were posted by 123wzx515, without exact timing and not with longer books.</sub>
 
 </details>
 
@@ -983,7 +985,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 
 | Project | What was fixed | Pull request |
 | --- | --- | --- |
-| [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size or line spacing took seconds; the shelf showed the wrong progress for books copied over by hand | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) |
+| [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size or line spacing took seconds; the shelf showed the wrong progress for books copied over by hand | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) (merged) |
 | [banjiang](https://github.com/13111655587xl-jpg/banjiang) | Removing duplicates left holes; a correct size was reported as too low in resolution; hidden text changed the alignment score | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged) |
 |  | A newly supplied logo changed color, white lines appeared between blocks of color, a frame had different heights in two files, and three checks before printing were wrong | [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6) |
 | [6tail/lunar-python](https://github.com/6tail/lunar-python) | The ninth lunar month of 2057 began a day late, so the whole month was off by one | [#44](https://github.com/6tail/lunar-python/pull/44) |

@@ -62,11 +62,11 @@ Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上�
 
 <p><img src="assets/letters.svg" width="100%" alt="傍晚，两座小屋之间拉着一根绳子，晾着六封信，提灯的人站在下面抬头看，一只小鸟又衔来一封"></p>
 
-有九个项目的作者给我回了话，七个项目合并了十份修改。愿意花时间看一个陌生人写的代码，还认真地回上几句，我很感激。
+有九个项目的作者给我回了话，八个项目合并了十一份修改。愿意花时间看一个陌生人写的代码，还认真地回上几句，我很感激。
 
 [novel-look-ts](FIXES.zh-CN.md#novel-look-ts) 是在 VS Code 里看小说的插件，ytx222 写了五年多。我先送去一处很小的修改，ytx222 收下了，[回信说](https://github.com/ytx222/novel-look-ts/pull/3)没想到都 2026 年了，还能有 AI 关注自己的项目，很感谢，要是能有更有价值的提交就更好了。我回说，其实是有真人在关注的，AI 是我找来的帮手。
 
-[LotusRpc](FIXES.zh-CN.md#lotusrpc)、[prettierd](FIXES.zh-CN.md#prettierd)、[jparse](FIXES.zh-CN.md#jparse)、[whitespace-format](FIXES.zh-CN.md#whitespace-format)、[getActualClientRect](FIXES.zh-CN.md#getactualclientrect)、[qt-ts-tools](FIXES.zh-CN.md#qt-ts-tools)、[t10-novel-reader](FIXES.zh-CN.md#t10-novel-reader) 和[版匠](FIXES.zh-CN.md#banjiang) 的作者也回了信。有的教我怎样提前把检查跑一遍，有的看出了我的测试里的漏洞，有的当天就合并了，有的说要过几个星期才有空。都不着急，慢慢来就好。
+[LotusRpc](FIXES.zh-CN.md#lotusrpc)、[prettierd](FIXES.zh-CN.md#prettierd)、[jparse](FIXES.zh-CN.md#jparse)、[whitespace-format](FIXES.zh-CN.md#whitespace-format)、[getActualClientRect](FIXES.zh-CN.md#getactualclientrect)、[qt-ts-tools](FIXES.zh-CN.md#qt-ts-tools)、[t10-novel-reader](FIXES.zh-CN.md#t10-novel-reader) 和[版匠](FIXES.zh-CN.md#banjiang) 的作者也回了信。有的教我怎样提前把检查跑一遍，有的看出了我的测试里的漏洞，等词典笔上也试过了才合并，有的当天就合并了，有的说要过几个星期才有空。都不着急，慢慢来就好。
 
 <br>
 
