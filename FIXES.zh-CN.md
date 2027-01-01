@@ -11,7 +11,7 @@
 
 这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2010 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-截至 2027 年 1 月 1 日，这里记着 55 个项目、91 份合并请求。九个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，八个项目合并了十一份修改。也有作者没有收下我的修改，那些项目就没有列在这里。其中一位说仓库不接受 AI 写的代码，我以后不会再去提交。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+截至 2027 年 1 月 1 日，这里记着 60 个项目、96 份合并请求。九个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，八个项目合并了十一份修改。也有作者没有收下我的修改，那些项目就没有列在这里。其中一位说仓库不接受 AI 写的代码，我以后不会再去提交。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
 
 点开每个项目，可以看它的故事和我修了什么。
 
@@ -188,6 +188,21 @@ Typst 是写论文和文档用的排版工具。装上 typst-wordometer，就能
 
 合并请求 [#22](https://github.com/Jollywatt/typst-wordometer/pull/22)<br>
 <sub>适合先用在摘要这样的短段落上。试过一段里有两千个词，会报错。</sub>
+
+</details>
+
+<details>
+<summary><b>ftExtra</b>：在 R 里做表格的工具，atusy 从 2020 年 3 月照看到现在</summary>
+<br>
+
+写论文时，表格里也常常要标参考文献。ftExtra 让人直接用 Markdown 写表格，加粗、公式、文献，都和写正文一样。
+
+2021 年 3 月，[altonrus 来问](https://github.com/atusy/ftExtra/issues/40)，文献要按出现的先后编号，可是表格里的怎么都对不上正文。atusy 列出了要做的几步，说哪一步都不容易，然后一步一步做了下去。最后卡在一种情况上：正文里已经提到过的文献，到了表格里又得到一个新的编号。那年 8 月，atusy [收回了自己的修改](https://github.com/atusy/ftExtra/pull/60)，说想不出办法了。issue 一直开着，挂着 help wanted 的标签。
+
+难在表格是先做好的，那时候整篇文章还没有开始编号。我加了一个小程序，要自己打开。表格里先留下记号，等整篇文章从头到尾编好了号，再把数字填回去。我试的那篇文章里，开头第一个提到的文献以前标成 (2)，现在是 (1)，后面两张表也都跟着对上了。
+
+合并请求 [#122](https://github.com/atusy/ftExtra/pull/122)<br>
+<sub>支持 R Markdown 生成的网页和 Word 文档，要用 Pandoc 3 以上的版本。没有试过 PDF 和 Quarto，编号也还不能做成上标或链接。</sub>
 
 </details>
 
@@ -528,6 +543,21 @@ virdemon 在代码旁边写过，希望读屏软件念出来的编号，和图�
 
 </details>
 
+<details>
+<summary><b>Keyb</b>：让人用一只手打字的 Mac 软件，Zev Eisenberg 写了六年多</summary>
+<br>
+
+一只手抱着孩子，只剩一只手能打字，怎么办？2020 年夏天，Zev Eisenberg 写了 Keyb。按住空格键，键盘的左右两半就对调过来，一只手也能打出所有的字母。它在 Mac App Store 上可以免费下载，到 2026 年 12 月还在更新。
+
+每次做出一个新版本，都会算一个新的编号放进去。2021 年 10 月，Zev [给自己记下一个问题](https://github.com/ZevEisenberg/Keyb/issues/22)：新编号要到下一次才用得上，这一次放进去的还是旧的。所以正式发布以前，得先空做一遍。写到这里，Zev 又补了一句，没错，说的就是你自己。五年后，这件事排进了 2.0 版的计划。
+
+我照着提醒连做了两遍，果然第二遍才对。算出新编号的时候，Xcode 早就把旧的读进去了。现在算好以后，会直接写进这一次要用的文件里，做一遍就够了。
+
+合并请求 [#62](https://github.com/ZevEisenberg/Keyb/pull/62)<br>
+<sub>在 Mac 上用 Keyb 的设置搭了一个小项目来试，连做两遍，编号都对。没有运行完整的 Keyb，也没有走过正式发布的流程。</sub>
+
+</details>
+
 ## 游戏、网页和嵌入式开发
 
 <p><img src="assets/play.svg" width="100%" alt="方块小猪、走路的鸡蛋、歪着的网页，还有开着莲花的芯片"></p>
@@ -665,6 +695,51 @@ Minecraft 里有许多写死的规则，这个模组把它们变成可以自己�
 
 合并请求 [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)（已合并） · [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6)<br>
 <sub>在电脑的浏览器里测的。没有试过 macOS 桌面版，没有在 Photoshop 里打开过导出的文件，也没有在印厂打样。</sub>
+
+</details>
+
+<details>
+<summary><b>迷宫勇者</b>：在命令行里走的迷宫小游戏，Yj1024-dot 在 2026 年 12 月公开的</summary>
+<br>
+
+走进迷宫，找到钥匙，躲开陷阱，再开门出去，最后还能看一遍自己走过的每一步。Yj1024-dot 把它放到 GitHub 上，说明里只写了一句话，[希望有大佬可以指出代码中的错误](https://github.com/Yj1024-dot/-#readme)。
+
+我算不上大佬，就编译出来走了几局。先拿钥匙再去出口，门开了。换一种走法，先走到门口，看到提示说要有钥匙，找到了再回来，门却不见了。陷阱也不太对，屏幕上写着减少 12 点，结果是只剩 12 点。
+
+原来走过的地方会留下脚印，把出口也盖住了，再回来就认不出那里有门。踩到陷阱的那一行，是把血量直接写成了 12。这两处各改了一行。还有一种巧合，走进出口的那一步刚好用完最后一点血，会一边说通关，一边说失败，也一起改了。能这么快找到原因，多亏了 Yj1024-dot 自己做的回放，上面清清楚楚地记着，两次走到的是同一个出口。
+
+合并请求 [#2](https://github.com/Yj1024-dot/-/pull/2)<br>
+<sub>在 Linux 上试了这几种走法，没有在 Windows 上试过。</sub>
+
+</details>
+
+<details>
+<summary><b>PonieScript</b>：给自己的游戏引擎写的脚本语言，HoneyPony 从 2024 年 6 月写起</summary>
+<br>
+
+HoneyPony 有一个自己写的游戏引擎，叫 PonyGame，又给它写了一门语言，叫 PonieScript。说明里举的例子也是小马，一匹见面说 neigh，另一匹说 good afternoon。两年半里的一千一百多次提交，都是 HoneyPony 自己的。
+
+写变量的时候，可以不说明它是整数还是文字，编译器会自己推断。2026 年 1 月，HoneyPony [碰到一个推断不出来的例子](https://github.com/HoneyPony/poniescript/issues/61)，只好先在测试里补上一个 int，又写道，按理说这些都应该能推断出来，不太明白为什么非要注明。
+
+原因是先后顺序。第一个变量要用到后面一个类里的值，轮到它的时候，那个值还没有看过，类型是空的。HoneyPony 在代码里留过一句话，说以后应该做成用到的时候再去推断。我就照着这个想法做了，碰到还没有类型的值，先去看它是怎么算出来的，再回来接着看。测试里补上的 int 拿掉了，印出来的还是原来想要的 25 25 10 15。
+
+合并请求 [#73](https://github.com/HoneyPony/poniescript/pull/73)<br>
+<sub>在 Linux 上测的。全部测试里还有 9 项没有通过，修改以前也没有通过，我没有动它们。</sub>
+
+</details>
+
+<details>
+<summary><b>posh</b>：用 Rust 写显卡程序的库，leod 从 2022 年写起</summary>
+<br>
+
+要让显卡画出东西，通常得用另一种语言写一段程序，再和自己的代码对接。两边对不上的时候，往往要跑起来才知道。有了 posh，两边都用 Rust 写，哪里对不上，编译时就会提醒。几乎所有的提交都是 leod 自己的，说明里写着还在很早的阶段，欢迎大家一起来。
+
+2025 年 7 月，leod [记下一个问题](https://github.com/leod/posh/issues/195)：把几样数据归成一组，再放进另一组，就编译不过了。下面只有一句话，不知道为什么不行，可能是自动生成代码的那部分有问题。
+
+猜对了。自动生成的代码碰到里面那一组，把它整个当成了一样数据，没有再往里看。现在会一层一层地看进去。我把同一个三角形写了两遍，一遍分组，一遍不分组，生成的显卡程序一字不差，画出来的每个像素也都一样。
+
+合并请求 [#205](https://github.com/leod/posh/pull/205)<br>
+<sub>三角形是在浏览器里用软件模拟的显卡画的。没有在真的显卡上试过，也没有跑过完整的网页程序。</sub>
 
 </details>
 
@@ -978,6 +1053,8 @@ Twitch 是看直播的网站，观众一边看，一边聊天。Chatuino 让习�
 - [lunar-python #44](https://github.com/6tail/lunar-python/pull/44)：只为 2057 年 9 月 29 日这一天写了一条校正，依据是香港天文台现在的历表。以后历表如果再改，这里也要跟着改。
 - [Chatuino #137](https://github.com/julez-dev/chatuino/pull/137)：把图片转成 Sixel 要用到一个新的依赖 bitset。我核对过，go.sum 里的校验值与 Go 官方的记录一致。
 - [typst-wordometer #22](https://github.com/Jollywatt/typst-wordometer/pull/22)：打开新的数法以后，文章里会多出看不见的记号，可能影响字与字的间距，用程序读取文章里的数据时也会看到它们。不打开就没有变化。
+- [ftExtra #122](https://github.com/atusy/ftExtra/pull/122)：要自己打开才会用到，不打开就没有变化。打开以后，表格里先放的是记号，自动算出来的列宽会偏大，放文献的那几列最好定一个固定的宽度。
+- [Keyb #62](https://github.com/ZevEisenberg/Keyb/pull/62)：改了 Xcode 的构建设置，打包时用的 Info.plist 换成了每次临时生成的一份，原来的文件不会动。别的脚本如果在同一次构建里直接读 `CURRENT_PROJECT_VERSION`，读到的可能还是旧编号。
 
 <details>
 <summary><b>按条目列出的清单</b></summary>
@@ -995,6 +1072,7 @@ Twitch 是看直播的网站，观众一边看，一边聊天。Chatuino 让习�
 |  | Windows 上把输出存到文件时程序崩溃 | [#76](https://github.com/DavidPal/whitespace-format/pull/76)（作者用自己的办法修好了） |
 |  | 要检查的文件不存在时不提醒，结果看上去一切正常 | [#86](https://github.com/DavidPal/whitespace-format/pull/86) |
 | [Diamomond/DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | 机器人每天要重启才知道换了一天，另修三处相关问题 | [#2](https://github.com/Diamomond/DonnerstagBot/pull/2) |
+| [HoneyPony/poniescript](https://github.com/HoneyPony/poniescript) | 变量要用到后面一个类里的值时，推断不出类型 | [#73](https://github.com/HoneyPony/poniescript/pull/73) |
 | [ImperialCollegeLondon/FROG](https://github.com/ImperialCollegeLondon/FROG) | 测量脚本停在“移动中”这一步不再继续 | [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) |
 |  | 设备有一次打开失败后，运行按钮一直不能点 | [#999](https://github.com/ImperialCollegeLondon/FROG/pull/999) |
 |  | 打开空的或格式不对的脚本时程序出错，没有给出提示 | [#1000](https://github.com/ImperialCollegeLondon/FROG/pull/1000) |
@@ -1006,11 +1084,14 @@ Twitch 是看直播的网站，观众一边看，一边聊天。Chatuino 让习�
 | [Tai-Zhou/ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | 连点两次“加载更多”，少一篇新闻，多一个按钮 | [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)（已合并） |
 | [R-a-dio/valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | 电台的 DJ 照片排成四列时，第一排后两张偏高 | [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28) |
 | [Well2333/bilichat-request](https://github.com/Well2333/bilichat-request) | 动态截图换不了字体 | [#58](https://github.com/Well2333/bilichat-request/pull/58) |
+| [Yj1024-dot/-](https://github.com/Yj1024-dot/-) | 拿到钥匙再回到出口，门不见了；踩到陷阱，血量直接变成了伤害的数字 | [#2](https://github.com/Yj1024-dot/-/pull/2) |
+| [ZevEisenberg/Keyb](https://github.com/ZevEisenberg/Keyb) | 新的编号要到下一次才用得上，发布前得先空做一遍 | [#62](https://github.com/ZevEisenberg/Keyb/pull/62) |
 | [ZhuNemo/locus-earth](https://github.com/ZhuNemo/locus-earth) | 手机上一直缩小，地球会从画面里消失 | [#8](https://github.com/ZhuNemo/locus-earth/pull/8) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | 免费账号无法上传，非英文文件名变成乱码 | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
 | [arcann/config_wrangler](https://github.com/arcann/config_wrangler) | 没有配置文件时，不能只从环境变量读取 | [#8](https://github.com/arcann/config_wrangler/pull/8) |
 | [armink/FlashDB](https://github.com/armink/FlashDB) | 写满以后再打开“覆盖旧记录”，还是写不进去 | [#462](https://github.com/armink/FlashDB/pull/462) |
 | [astro-otter/otter-web](https://github.com/astro-otter/otter-web) | 手机上六个链接只看得到两个，提交论文的表单比屏幕还宽 | [#56](https://github.com/astro-otter/otter-web/pull/56) |
+| [atusy/ftExtra](https://github.com/atusy/ftExtra) | 文献按先后编号时，表格里的编号和正文对不上 | [#122](https://github.com/atusy/ftExtra/pull/122) |
 | [cocoany/yolo-fast-label](https://github.com/cocoany/yolo-fast-label) | 在 Linux 上，选文件夹的窗口打不开时没有任何提示 | [#6](https://github.com/cocoany/yolo-fast-label/pull/6) |
 | [cophilot/board-score-hub](https://github.com/cophilot/board-score-hub) | 打印的计分表日期不对，最后一格分数是空的，名字被切掉 | [#89](https://github.com/cophilot/board-score-hub/pull/89) |
 | [cyanochroite/celestine](https://github.com/cyanochroite/celestine) | 检查工具要求的换行和大多数文件不一样 | [#25](https://github.com/cyanochroite/celestine/pull/25) |
@@ -1034,6 +1115,7 @@ Twitch 是看直播的网站，观众一边看，一边聊天。Chatuino 让习�
 | [julez-dev/chatuino](https://github.com/julez-dev/chatuino) | 很多终端里看不到表情图片，想加上 Sixel | [#137](https://github.com/julez-dev/chatuino/pull/137) |
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | 算出的目录大小比实际占用的大 | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | 管理员停用的节点会被程序重新启用 | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
+| [leod/posh](https://github.com/leod/posh) | 把一组数据放进另一组，就编译不过 | [#205](https://github.com/leod/posh/pull/205) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | 部分动画没有导出，另修几处导出时的崩溃 | [#7](https://github.com/lifelandman/omUlette/pull/7) |
 | [miaotony/NUAA_ClassSchedule](https://github.com/miaotony/NUAA_ClassSchedule) | 连着上三节的课，在日历里变成两条；周次一个一个列出来 | [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49) |
 | [moritzshore/rswap](https://github.com/moritzshore/rswap) | 路径超过 32 个字节时，模型找不到输入文件 | [#56](https://github.com/moritzshore/rswap/pull/56) |

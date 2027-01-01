@@ -12,10 +12,10 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 
 ## Sent
 
-91 pull requests in 55 projects, 11 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
+96 pull requests in 60 projects, 11 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
 
 <details>
-<summary><b>Show the 55 projects</b></summary>
+<summary><b>Show the 60 projects</b></summary>
 <br>
 
 | Project | The problem |
@@ -75,6 +75,11 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 | [Scintillua](https://github.com/orbitalquark/scintillua) | Indented code is taken for a list, and nested backticks upset the colors [#93](https://github.com/orbitalquark/scintillua/issues/93) [#222](https://github.com/orbitalquark/scintillua/issues/222)<br><sub>Pull requests [#227](https://github.com/orbitalquark/scintillua/pull/227) · [#228](https://github.com/orbitalquark/scintillua/pull/228)</sub> |
 | [typst-wordometer](https://github.com/Jollywatt/typst-wordometer) | The count does not follow when a rule changes how many words are shown [#2](https://github.com/Jollywatt/typst-wordometer/issues/2)<br><sub>Pull request [#22](https://github.com/Jollywatt/typst-wordometer/pull/22)</sub> |
 | [EPUB Master](https://github.com/virdemon/epub-master) | After repeated pictures are removed, picture descriptions for screen readers turn into numbers. Found while trying it out<br><sub>Pull request [#1](https://github.com/virdemon/epub-master/pull/1)</sub> |
+| [ftExtra](https://github.com/atusy/ftExtra) | Numbered references in tables do not match the ones in the text [#40](https://github.com/atusy/ftExtra/issues/40)<br><sub>Pull request [#122](https://github.com/atusy/ftExtra/pull/122)</sub> |
+| [Keyb](https://github.com/ZevEisenberg/Keyb) | A new build number is only used by the next build [#22](https://github.com/ZevEisenberg/Keyb/issues/22)<br><sub>Pull request [#62](https://github.com/ZevEisenberg/Keyb/pull/62)</sub> |
+| [Maze Hero (迷宫勇者)](https://github.com/Yj1024-dot/-) | The author asked for mistakes in the code to be pointed out. The door is gone when you come back with the key, and a trap sets the health to its damage<br><sub>Pull request [#2](https://github.com/Yj1024-dot/-/pull/2)</sub> |
+| [PonieScript](https://github.com/HoneyPony/poniescript) | The type of a variable cannot be worked out when it uses a value from a class further down [#61](https://github.com/HoneyPony/poniescript/issues/61)<br><sub>Pull request [#73](https://github.com/HoneyPony/poniescript/pull/73)</sub> |
+| [posh](https://github.com/leod/posh) | Code with one group of inputs inside another does not compile [#195](https://github.com/leod/posh/issues/195)<br><sub>Pull request [#205](https://github.com/leod/posh/pull/205)</sub> |
 
 Some problems turned up in testing, others in a reply from a maintainer. A pull request counts once, even when it fixes several things.
 

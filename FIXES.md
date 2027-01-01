@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2010. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of January 1, 2027, this page covers 91 pull requests across 55 projects. Maintainers of nine projects have [written back](README.md#letters-back), and eight projects have merged eleven of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of January 1, 2027, this page covers 96 pull requests across 60 projects. Maintainers of nine projects have [written back](README.md#letters-back), and eight projects have merged eleven of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -188,6 +188,21 @@ This adds a new way of counting, which you have to turn on. During the first lay
 
 Pull request [#22](https://github.com/Jollywatt/typst-wordometer/pull/22)<br>
 <sub>Best tried on short passages first, such as an abstract. A single paragraph of 2,000 words gave an error.</sub>
+
+</details>
+
+<details>
+<summary><b>ftExtra</b>: helps make tables in R, looked after by atusy since March 2020</summary>
+<br>
+
+Tables in a paper often need references too. With ftExtra you can write a table in Markdown, with bold text, formulas and citations, just as you write the rest of the text.
+
+In March 2021 [altonrus asked](https://github.com/atusy/ftExtra/issues/40) about references that are numbered in the order they appear. The numbers in tables never matched the ones in the text. atusy listed the steps it would take, said that none of them was easy, and then worked through them one after another. One case was left: a paper already mentioned in the text got a new number in the table. That August atusy [withdrew the change](https://github.com/atusy/ftExtra/pull/60), having run out of ideas. The issue has stayed open, with a “help wanted” label.
+
+The hard part is that a table is finished before the numbering of the whole document begins. I added a small filter, which you have to turn on. The table keeps a placeholder for each citation, and once the document has been numbered from beginning to end, the right numbers are filled in. In the document I tried, the very first reference used to be (2). Now it is (1), and both tables further down agree with it.
+
+Pull request [#122](https://github.com/atusy/ftExtra/pull/122)<br>
+<sub>Works for web pages and Word documents made with R Markdown, with Pandoc 3 or later. I have not tried PDF or Quarto, and the numbers can’t be superscripts or links yet.</sub>
 
 </details>
 
@@ -528,6 +543,21 @@ Pull request [#1](https://github.com/virdemon/epub-master/pull/1)<br>
 
 </details>
 
+<details>
+<summary><b>Keyb</b>: lets you type with one hand on a Mac, by Zev Eisenberg for more than six years</summary>
+<br>
+
+You are holding a baby, and there is one hand left to type with. In the summer of 2020 Zev Eisenberg wrote Keyb. While you hold down the space bar, the two halves of the keyboard swap places, so one hand can reach every letter. It is free on the Mac App Store and was still being updated in December 2026.
+
+Every new build is given a number. In October 2021 Zev [wrote down a problem](https://github.com/ZevEisenberg/Keyb/issues/22): the new number is only used the next time, and the current build still gets the old one. So before a real release, you have to build once for nothing. At the end Zev added that yes, this was a note to self. Five years later it was put on the plan for version 2.0.
+
+I followed the note and built twice, and sure enough, only the second one was right. By the time the new number has been worked out, Xcode has already read the old one. Now the number also goes straight into the file used for the current build, and once is enough.
+
+Pull request [#62](https://github.com/ZevEisenberg/Keyb/pull/62)<br>
+<sub>Tested on a Mac with a small project that uses Keyb’s settings. Both builds in a row had the right number. I did not run the full app or go through a real release.</sub>
+
+</details>
+
 ## For games, web pages and small devices
 
 <p><img src="assets/play.svg" width="100%" alt="Blocky pigs, an egg out walking, a tilted web page, and a chip with a lotus on it"></p>
@@ -665,6 +695,51 @@ On January 1, 2027 I went through it again as if I had taken over someone’s de
 
 Pull requests [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged) · [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6)<br>
 <sub>Tested in a browser on a computer. I have not tried the macOS app, opened the exported files in Photoshop, or had anything printed.</sub>
+
+</details>
+
+<details>
+<summary><b>Maze Hero (迷宫勇者)</b>: a maze to walk through on the command line, published by Yj1024-dot in December 2026</summary>
+<br>
+
+You enter a maze, find the key, stay clear of the traps and unlock the exit, and at the end you can look back over every step you took. When Yj1024-dot put it on GitHub, the README had a single sentence, [hoping that someone skilled would point out the mistakes in the code](https://github.com/Yj1024-dot/-#readme).
+
+I wouldn’t call myself skilled, so I compiled it and played a few rounds. With the key first and then the exit, the door opened. Then I went to the door first, was told that I needed a key, found it and came back, and the door was gone. The traps were odd too. The screen said that I had lost 12 points of health, but 12 was all I had left.
+
+Every square you leave gets a footprint, and the footprint had covered the exit, so the game no longer knew there was a door. The line for the trap set the health to 12 instead of taking 12 away. Each took a change to one line. There was also a coincidence: if the step into the exit used up your last point, the game said that you had won and that you had lost. That is fixed too. What helped most was the replay that Yj1024-dot had built. It showed, step by step, that I had reached the same exit twice.
+
+Pull request [#2](https://github.com/Yj1024-dot/-/pull/2)<br>
+<sub>I tried these routes on Linux, not on Windows.</sub>
+
+</details>
+
+<details>
+<summary><b>PonieScript</b>: a scripting language for the author’s own game engine, by HoneyPony since June 2024</summary>
+<br>
+
+HoneyPony has written a game engine called PonyGame, and is writing a language for it called PonieScript. Even the example in the README is about ponies. One says “neigh” when you meet it, the other says “good afternoon”. More than 1,100 commits in two and a half years are all HoneyPony’s own.
+
+When you write a variable, you don’t have to say whether it is a number or text. The compiler works it out. In January 2026 HoneyPony [came across an example where it couldn’t](https://github.com/HoneyPony/poniescript/issues/61) and had to add an int to the test for the time being, noting that in theory all of this should be possible to work out, and that it wasn’t clear why it had to be spelled out.
+
+It comes down to order. The first variable uses a value from a class further down, and when its turn comes, that value has not been looked at yet and has no type. In a comment in the code, HoneyPony had written that this should one day be worked out when it is needed. I followed that idea. When the compiler meets a value without a type, it first looks at how the value is made and then carries on. The extra int is gone from the test, and it still prints 25 25 10 15, as it was meant to.
+
+Pull request [#73](https://github.com/HoneyPony/poniescript/pull/73)<br>
+<sub>Tested on Linux. Nine other tests still fail. They failed before the change too, and I left them alone.</sub>
+
+</details>
+
+<details>
+<summary><b>posh</b>: a library for writing graphics programs in Rust, by leod since 2022</summary>
+<br>
+
+To get a graphics card to draw something, you usually write a piece of the program in another language and connect it to your own code. If the two don’t match, you often find out only when it runs. With posh both are written in Rust, and the compiler tells you when something doesn’t fit. Nearly all the commits are leod’s own. The README says that it is still at an early stage and that contributions are welcome.
+
+In July 2025 leod [wrote down a problem](https://github.com/leod/posh/issues/195): if you put a few inputs into a group, and that group into another one, the code doesn’t compile. There was just one more line, saying that the reason wasn’t clear and that it was probably a bug in the part that generates code.
+
+That guess was right. When the generated code came to the inner group, it took the whole group for a single input and did not look inside. Now it goes in, level by level. I wrote the same triangle twice, once with groups and once without. The programs generated for the graphics card are identical, and so is every pixel they draw.
+
+Pull request [#205](https://github.com/leod/posh/pull/205)<br>
+<sub>The triangle was drawn in a browser with simulated graphics hardware. I have not tried a real graphics card or run a full web program.</sub>
 
 </details>
 
@@ -978,6 +1053,8 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 - [lunar-python #44](https://github.com/6tail/lunar-python/pull/44): adds a correction for a single date, September 29, 2057, based on the current calendar of the Hong Kong Observatory. If that calendar changes again, this has to change with it.
 - [Chatuino #137](https://github.com/julez-dev/chatuino/pull/137): turning pictures into Sixel needs one new dependency, bitset. I checked that its checksum in go.sum matches the official Go record.
 - [typst-wordometer #22](https://github.com/Jollywatt/typst-wordometer/pull/22): the new way of counting puts invisible marks in the document. They can affect spacing, and programs that read data from the document will see them. Nothing changes unless you turn it on.
+- [ftExtra #122](https://github.com/atusy/ftExtra/pull/122) only takes effect when you turn it on. With it, tables hold placeholders at first, so automatic column widths come out too wide. It is best to give the columns with references a fixed width.
+- [Keyb #62](https://github.com/ZevEisenberg/Keyb/pull/62) changes the Xcode build settings. The app is now built with a temporary copy of Info.plist that is made each time, and the original is left alone. Another script that reads `CURRENT_PROJECT_VERSION` directly during the same build may still see the old number.
 
 <details>
 <summary><b>The same fixes as a list</b></summary>
@@ -995,6 +1072,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | Crash on Windows when the output is redirected to a file | [#76](https://github.com/DavidPal/whitespace-format/pull/76) (closed, fixed by the author) |
 |  | Nothing was said when a file to check didn’t exist, and the result looked fine | [#86](https://github.com/DavidPal/whitespace-format/pull/86) |
 | [Diamomond/DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | The bot had to be restarted every day to notice the date had changed, plus three related problems | [#2](https://github.com/Diamomond/DonnerstagBot/pull/2) |
+| [HoneyPony/poniescript](https://github.com/HoneyPony/poniescript) | The type of a variable could not be worked out when it used a value from a class further down | [#73](https://github.com/HoneyPony/poniescript/pull/73) |
 | [ImperialCollegeLondon/FROG](https://github.com/ImperialCollegeLondon/FROG) | Measure scripts stalled at the “Moving to...” step | [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) |
 |  | The run button stayed disabled after a device failed to open once | [#999](https://github.com/ImperialCollegeLondon/FROG/pull/999) |
 |  | Empty or malformed scripts raised an uncaught error instead of showing a message | [#1000](https://github.com/ImperialCollegeLondon/FROG/pull/1000) |
@@ -1006,11 +1084,14 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [Tai-Zhou/ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | Asking for the next page twice lost a story and left two buttons | [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13) (merged) |
 | [R-a-dio/valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | In a row of four DJs the last two photos sat too high | [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28) |
 | [Well2333/bilichat-request](https://github.com/Well2333/bilichat-request) | The font in screenshots of posts could not be changed | [#58](https://github.com/Well2333/bilichat-request/pull/58) |
+| [Yj1024-dot/-](https://github.com/Yj1024-dot/-) | The door was gone when you came back with the key; a trap set the health to its damage | [#2](https://github.com/Yj1024-dot/-/pull/2) |
+| [ZevEisenberg/Keyb](https://github.com/ZevEisenberg/Keyb) | A new build number was only used by the next build, so every release had to be built twice | [#62](https://github.com/ZevEisenberg/Keyb/pull/62) |
 | [ZhuNemo/locus-earth](https://github.com/ZhuNemo/locus-earth) | On a phone, the globe vanished when you kept zooming out | [#8](https://github.com/ZhuNemo/locus-earth/pull/8) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | Uploads failed for free accounts, and non-ASCII file names were garbled | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
 | [arcann/config_wrangler](https://github.com/arcann/config_wrangler) | Without a configuration file, settings could not be read from environment variables alone | [#8](https://github.com/arcann/config_wrangler/pull/8) |
 | [armink/FlashDB](https://github.com/armink/FlashDB) | Once the log was full, allowing it to write over old records had no effect | [#462](https://github.com/armink/FlashDB/pull/462) |
 | [astro-otter/otter-web](https://github.com/astro-otter/otter-web) | On a phone only two of six links could be seen, and the paper form was wider than the screen | [#56](https://github.com/astro-otter/otter-web/pull/56) |
+| [atusy/ftExtra](https://github.com/atusy/ftExtra) | Numbered references in tables did not match the ones in the text | [#122](https://github.com/atusy/ftExtra/pull/122) |
 | [cocoany/yolo-fast-label](https://github.com/cocoany/yolo-fast-label) | On Linux, nothing was said when the window for choosing a folder could not open | [#6](https://github.com/cocoany/yolo-fast-label/pull/6) |
 | [cophilot/board-score-hub](https://github.com/cophilot/board-score-hub) | Printed score sheets had the wrong date, a blank last score and clipped names | [#89](https://github.com/cophilot/board-score-hub/pull/89) |
 | [cyanochroite/celestine](https://github.com/cyanochroite/celestine) | The tools expected different line endings from nearly all the Python files | [#25](https://github.com/cyanochroite/celestine/pull/25) |
@@ -1034,6 +1115,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [julez-dev/chatuino](https://github.com/julez-dev/chatuino) | Emotes could not be shown as pictures in many terminals, and Sixel was wanted | [#137](https://github.com/julez-dev/chatuino/pull/137) |
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | The reported directory size was larger than the space actually used | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | Nodes cordoned by an administrator were made schedulable again | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
+| [leod/posh](https://github.com/leod/posh) | Code with one group of inputs inside another did not compile | [#205](https://github.com/leod/posh/pull/205) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | Some animations were not exported, plus several crashes during export | [#7](https://github.com/lifelandman/omUlette/pull/7) |
 | [miaotony/NUAA_ClassSchedule](https://github.com/miaotony/NUAA_ClassSchedule) | Three periods in a row became two calendar events, and weeks were listed one by one | [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49) |
 | [moritzshore/rswap](https://github.com/moritzshore/rswap) | With paths longer than 32 bytes, the model could not find its input file | [#56](https://github.com/moritzshore/rswap/pull/56) |

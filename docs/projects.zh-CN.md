@@ -12,10 +12,10 @@
 
 ## 已经提交的
 
-55 个项目，91 份合并请求，其中 11 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+60 个项目，96 份合并请求，其中 11 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
 
 <details>
-<summary><b>展开 55 个项目</b></summary>
+<summary><b>展开 60 个项目</b></summary>
 <br>
 
 | 项目 | 原来的问题 |
@@ -75,6 +75,11 @@
 | [Scintillua](https://github.com/orbitalquark/scintillua) | 缩进的代码被认成列表，套着的反引号会让颜色乱掉 [#93](https://github.com/orbitalquark/scintillua/issues/93) [#222](https://github.com/orbitalquark/scintillua/issues/222)<br><sub>合并请求 [#227](https://github.com/orbitalquark/scintillua/pull/227) · [#228](https://github.com/orbitalquark/scintillua/pull/228)</sub> |
 | [typst-wordometer](https://github.com/Jollywatt/typst-wordometer) | 显示出来的词数变了，数出来的却没有变 [#2](https://github.com/Jollywatt/typst-wordometer/issues/2)<br><sub>合并请求 [#22](https://github.com/Jollywatt/typst-wordometer/pull/22)</sub> |
 | [EPUB Master](https://github.com/virdemon/epub-master) | 删掉重复图片后，给读屏软件的图片说明被改成了编号。试用时碰见的<br><sub>合并请求 [#1](https://github.com/virdemon/epub-master/pull/1)</sub> |
+| [ftExtra](https://github.com/atusy/ftExtra) | 文献按先后编号时，表格里的编号和正文对不上 [#40](https://github.com/atusy/ftExtra/issues/40)<br><sub>合并请求 [#122](https://github.com/atusy/ftExtra/pull/122)</sub> |
+| [Keyb](https://github.com/ZevEisenberg/Keyb) | 新的编号要到下一次才用得上 [#22](https://github.com/ZevEisenberg/Keyb/issues/22)<br><sub>合并请求 [#62](https://github.com/ZevEisenberg/Keyb/pull/62)</sub> |
+| [迷宫勇者](https://github.com/Yj1024-dot/-) | 希望有人指出代码里的错误。拿到钥匙再回到出口，门不见了；踩到陷阱，血量直接变成了伤害的数字<br><sub>合并请求 [#2](https://github.com/Yj1024-dot/-/pull/2)</sub> |
+| [PonieScript](https://github.com/HoneyPony/poniescript) | 变量要用到后面一个类里的值时，推断不出类型 [#61](https://github.com/HoneyPony/poniescript/issues/61)<br><sub>合并请求 [#73](https://github.com/HoneyPony/poniescript/pull/73)</sub> |
+| [posh](https://github.com/leod/posh) | 把一组数据放进另一组，就编译不过 [#195](https://github.com/leod/posh/issues/195)<br><sub>合并请求 [#205](https://github.com/leod/posh/pull/205)</sub> |
 
 有些问题是测试时碰见的，有些是作者回信时提到的。一份合并请求有时会一起改几处，这里只算一份。
 
