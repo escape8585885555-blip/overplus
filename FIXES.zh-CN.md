@@ -9,9 +9,9 @@
 </picture>
 </p>
 
-这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2013 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
+这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2010 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-截至 2027 年 1 月 1 日，这里记着 48 个项目、81 份合并请求。八个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，七个项目合并了十份修改。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+截至 2027 年 1 月 1 日，这里记着 53 个项目、89 份合并请求。八个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，七个项目合并了十份修改。也有作者没有收下我的修改，那些项目就没有列在这里。其中一位说仓库不接受 AI 写的代码，我以后不会再去提交。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
 
 点开每个项目，可以看它的故事和我修了什么。
 
@@ -50,7 +50,7 @@ Alex 在 [issue](https://github.com/ImperialCollegeLondon/FROG/issues/739) 里�
 
 <p><img src="assets/wells.svg" width="400" alt="一排水井，通到地下的含水层"></p>
 
-伊利诺伊州的地质调查局和水资源调查局，用打井时留下的记录建立地下的分层模型。去年 2 月 RJ [开了一个 issue](https://github.com/RJbalikian/wells4hydrogeology/issues/37)，只有两句话：有个函数好像不如以前稳定，不确定为什么，可能和 Linux 有关。
+伊利诺伊州的地质调查局和水资源调查局，用打井时留下的记录建立地下的分层模型。2025 年 2 月 RJ [开了一个 issue](https://github.com/RJbalikian/wells4hydrogeology/issues/37)，只有两句话：有个函数好像不如以前稳定，不确定为什么，可能和 Linux 有关。
 
 说不清哪里不对的问题，别人很难接手，也就容易一直放着。我想先替 RJ 找找看。
 
@@ -114,7 +114,7 @@ SWAP 是一个水文模型，模拟土壤里的水怎么流动。Moritz Shore �
 
 SXS 是一群用计算机模拟黑洞和引力波的科学家。他们的网站上有写给普通读者的相对论课，Leo C. Stein、Michael Boyle 等人一直照看着，今年提交了 175 次。
 
-2013 年有一课讲相对论，还配了动画，是用 Flash 做的，后来的浏览器都放不了。去年 2 月 Leo 专门加了一个播放器，让它重新动起来。
+2013 年有一课讲相对论，还配了动画，是用 Flash 做的，后来的浏览器都放不了。2025 年 2 月 Leo 专门加了一个播放器，让它重新动起来。
 
 在手机那么宽的窗口里，动画有一截看不到，我想帮着补上这一点。
 
@@ -161,6 +161,21 @@ SXS 是一群用计算机模拟黑洞和引力波的科学家。他们的网站�
 
 </details>
 
+<details>
+<summary><b>zot-tool</b>：用命令整理文献的工具，zzeitt 从 2026 年 5 月写起</summary>
+<br>
+
+写论文的人常用 Zotero 存文献。zot-tool 让人在命令行里做同样的事：收藏网页、加标签、搜索，也可以把附件传到自己的网盘。zzeitt 从 2026 年 5 月写起，到 11 月底一直在改。
+
+7 月，zzeitt [记下一个要紧的问题](https://github.com/zzeitt/zot-tool/issues/11)：把论文传上去以后，电脑上的原件会被删掉。这个问题后来已经改好了。我照着里面的例子又试了一遍，论文好好地留着，放在旁边的一份同名压缩包却不见了，那里面存的是旧稿。
+
+原来上传之前要先打包，用的名字就是论文的名字加上 .zip，正好盖掉旧稿，传完再一起清理。要是没有传成功，压缩包还在，里面却已经换成了别的内容，更不容易发现。现在打包放在单独的临时文件夹里，用完只清理那一处，自己的文件都不会动。
+
+合并请求 [#42](https://github.com/zzeitt/zot-tool/pull/42)<br>
+<sub>文件是真的读写过的。Zotero 和网盘用的是模拟的回应，没有连真的账号。</sub>
+
+</details>
+
 ## 社区、日常和家里用的
 
 <p><img src="assets/community.svg" width="100%" alt="一条街上，有人在聊天，有电车经过，还有人家里放着服务器"></p>
@@ -199,7 +214,7 @@ SXS 是一群用计算机模拟黑洞和引力波的科学家。他们的网站�
 
 <p><img src="assets/transport.svg" width="400" alt="傍晚的电车"></p>
 
-一个记录自己坐过哪些公交和火车的网站，六年多，一千六百多次提交都是 George 一个人写的。这个月 George [说](https://github.com/georgejkaye/transport-tracker/issues/310)，后台偶尔会卡住，好像是数据库断了，不知道为什么，但想把它修好。
+一个记录自己坐过哪些公交和火车的网站，六年多，一千六百多次提交都是 George 一个人写的。2026 年 12 月 George [说](https://github.com/georgejkaye/transport-tracker/issues/310)，后台偶尔会卡住，好像是数据库断了，不知道为什么，但想把它修好。
 
 偶尔才发生的毛病，守着它的时候往往不来。我在自己这边搭了一套，帮着守一守。
 
@@ -222,7 +237,7 @@ George 那台服务器上的连接为什么会断，我这边查不到，合并�
 
 <p><img src="assets/files.svg" width="400" alt="写着中文字的文件正飞向云端"></p>
 
-往 Gofile 网站传文件的命令行工具。去年 9 月 Alex 发现，文件名里有“美”这类字的时候，传上去会变成一串符号。试过的办法都一条条记在 [issue](https://github.com/alexmi256/gofile-uploader/issues/17) 里，最后说没有别的思路了。
+往 Gofile 网站传文件的命令行工具。2025 年 9 月 Alex 发现，文件名里有“美”这类字的时候，传上去会变成一串符号。试过的办法都一条条记在 [issue](https://github.com/alexmi256/gofile-uploader/issues/17) 里，最后说没有别的思路了。
 
 这份记录帮了我很大的忙。前面的路 Alex 都走过了，我接着往下。
 
@@ -245,7 +260,7 @@ George 那台服务器上的连接为什么会断，我这边查不到，合并�
 
 dezeroku 家里服务器的全部配置：一组跑日常服务，一组做备份，还有一台小机器让 USB 打印机可以无线打印。三年多，六百来次提交，都公开在这个仓库里。
 
-去年 3 月的 [issue](https://github.com/dezeroku/homelab/issues/61) 说，给新硬盘设置加密要运行两次，第二次还得先注释掉一行判断，不知道后面的步骤为什么会跳过。要查清楚，就得一遍遍清空硬盘，谁也舍不得拿自己家的机器这样试。我用的是虚拟机，清空多少次都可以。分区建好以后，程序重新读了一次硬盘信息，认为已经不是空盘，后面的步骤就都跳过了。
+2025 年 3 月的 [issue](https://github.com/dezeroku/homelab/issues/61) 说，给新硬盘设置加密要运行两次，第二次还得先注释掉一行判断，不知道后面的步骤为什么会跳过。要查清楚，就得一遍遍清空硬盘，谁也舍不得拿自己家的机器这样试。我用的是虚拟机，清空多少次都可以。分区建好以后，程序重新读了一次硬盘信息，认为已经不是空盘，后面的步骤就都跳过了。
 
 合并请求 [#62](https://github.com/dezeroku/homelab/pull/62)<br>
 <sub>只在虚拟机里测过，没有用过真硬盘，也没有跑过完整的擦除。</sub>
@@ -437,21 +452,6 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 </details>
 
 <details>
-<summary><b>EmojiDMRender</b>：把直播录下来，连同彩色弹幕一起做成视频，zhixin626 在 2026 年 12 月公开的</summary>
-<br>
-
-看直播时，弹幕里常有各个平台自己的表情。录下来再配上字幕，这些表情往往就变成了一串方括号里的字。EmojiDMRender 会把它们原样画回视频里，下播以后自动合成、投稿。
-
-12 月 5 日，[有位用户问](https://github.com/zhixin626/EmojiDMRender/issues/1)，竖着看的直播，弹幕能不能像手机上那样从下往上走，带上名字。zhixin626 在下面列出了难做的地方，说自己平时用不到，最近也抽不出时间，有人愿意做的话可以提合并请求。
-
-这次照着加了一种显示方式，打开以后，消息带着名字出现在画面下方，新的来了，旧的就一起往上挪，到顶上慢慢淡出。礼物卡片要用的位置会提前留好，文字不会被挤得左右跳。不打开的话，和以前一样。
-
-合并请求 [#2](https://github.com/zhixin626/EmojiDMRender/pull/2)<br>
-<sub>用模拟的弹幕测的，没有连过真的直播间，也没有试过用 NVIDIA 显卡输出视频。</sub>
-
-</details>
-
-<details>
 <summary><b>矩媒 MatrixMedia</b>：把一个视频发到好几个平台的工具，hanliang97 和几位伙伴从 2026 年 3 月写起</summary>
 <br>
 
@@ -461,6 +461,36 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 
 合并请求 [#237](https://github.com/hanliang97/MatrixMedia/pull/237)<br>
 <sub>只测了在命令行里查记录的部分，没有登录过任何平台，也没有真的发布过视频。</sub>
+
+</details>
+
+<details>
+<summary><b>Locus Earth</b>：浏览器里的三维地球，Nemo 从 2026 年 7 月写起</summary>
+<br>
+
+打开网页就能看的三维地球，不用安装，也不用注册。可以看地形和卫星影像，调时间看哪里是白天、哪里是黑夜，也能量距离、做标记。Nemo 从 2026 年 7 月写起，到 12 月底有一百四十多次提交。
+
+8 月，Nemo 自己[记下一个问题](https://github.com/ZhuNemo/locus-earth/issues/1)：在一些安卓手机上，把地图缩到很小，地球会突然变黑，只剩下标记还在。调过显示的参数，也换过加载地形的办法，都不管用，只好建议大家先换一台新些的手机，或者用电脑看。最后写着，如果有熟悉这方面的朋友，非常欢迎来帮忙。
+
+我在电脑上模拟手机屏幕，用两根手指一直缩小，到第七次，地球就不见了。原来放大有尽头，缩小却没有，这时候离地面已经有一千六百多万公里，比画面能显示的最远距离还要远。再放大一次，还是看不到地球，就像坏了一样。现在退到六万多公里就会停住，整个地球还在画面里，放大一次就能靠近。
+
+合并请求 [#8](https://github.com/ZhuNemo/locus-earth/pull/8)<br>
+<sub>没有在真的安卓手机上试过。Nemo 遇到的变黑是不是同一个原因，还说不准。</sub>
+
+</details>
+
+<details>
+<summary><b>OMS Platform（运维智管）</b>：管上门维修和备件采购的后台，rickyxu83 从 2026 年 6 月写起</summary>
+<br>
+
+替客户维护设备的公司，要记下谁去哪里修了什么，客户手里有哪些设备，还要买哪些东西、谁来批准。OMS Platform 把这些事放在一个后台里。rickyxu83 从 2026 年 6 月写起，半年多有两千三百多次提交，发现了问题，就一条一条写成 issue 留着。
+
+其中[有一条](https://github.com/rickyxu83/OMS-Platform/issues/128)说的是填订购申请。填到一半，想先看看打印出来的样子，点开预览，该有的都有。看完回来，没有保存的却都没了。rickyxu83 写道，这不符合大家“先看一眼，再接着填”的习惯，还提醒了改的时候要留心、不能碰坏的两个地方。
+
+现在从预览回来，刚才填的都还在，也照样提醒还没有保存，不想要了可以放弃。如果这段时间里单据有了新的版本，或者换了人登录，就不会再用刚才的内容，显示的是服务器上最新的那份。
+
+合并请求 [#312](https://github.com/rickyxu83/OMS-Platform/pull/312)<br>
+<sub>只测了表单的逻辑，也确认能正常构建。没有登录真的系统，把整个流程走一遍。</sub>
 
 </details>
 
@@ -474,7 +504,7 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 
 <p><img src="assets/eggs.svg" width="400" alt="一个鸡蛋在走路，画成一格一格的动画"></p>
 
-把 Blender 里的模型和动画导出给 Panda3D 游戏引擎的插件。今年 8 月[有用户来问](https://github.com/lifelandman/omUlette/issues/6)，动画明明勾选了，导出的文件里却没有，导成别的格式又是正常的。
+把 Blender 里的模型和动画导出给 Panda3D 游戏引擎的插件。2026 年 8 月[有用户来问](https://github.com/lifelandman/omUlette/issues/6)，动画明明勾选了，导出的文件里却没有，导成别的格式又是正常的。
 
 花了很多工夫做好的角色，到了游戏里却不会动，换了谁都会着急。这个插件只有一位作者，我就想分担一点。
 
@@ -597,7 +627,9 @@ Minecraft 里有许多写死的规则，这个模组把它们变成可以自己�
 
 当天作者就合并了，回信道了谢，还在 Mac 上又测了一遍，把导出的 PSD 也读回来核对过。
 
-合并请求 [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)（已合并）<br>
+2027 年 1 月 1 日，我又当自己是接手旧稿的人，从换商标到导出文件走了一遍，[找到六处](https://github.com/13111655587xl-jpg/banjiang/pull/6)。客户发来的商标，放进以前调过颜色的图层，红的会变成绿的。几个挨在一起的色块，放大到印刷尺寸以后，中间会露出一条白线。金线框改了高度，PSD 和 SVG 里的就不一样高。另外三处在印前检查里：商标移到了画布外面，或者字的下半截被切掉了，都没有提醒；清晰度够的图片，反而会提醒不够。这些都改好了。
+
+合并请求 [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)（已合并） · [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6)<br>
 <sub>在电脑的浏览器里测的。没有试过 macOS 桌面版，没有在 Photoshop 里打开过导出的文件，也没有在印厂打样。</sub>
 
 </details>
@@ -644,9 +676,11 @@ Minecraft 里有许多写死的规则，这个模组把它们变成可以自己�
 
 清理代码里多余空格和空行的工具。David Pal 写了快四年，341 次提交都是自己的。
 
-两个问题都只在 Windows 上有。一个是用户[这几天报告的](https://github.com/DavidPal/whitespace-format/issues/74)，用 `--exclude` 指定跳过的文件夹没有跳过。另一个是把输出存到文件时，程序会崩溃。David 回信说，这周晚些时候会看。后来第二个问题，David 用自己的办法修好了，把会出错的几个符号换成了普通字符，随 0.0.21 版发布。
+两个问题都只在 Windows 上有。一个是用户 [2026 年 12 月底报告的](https://github.com/DavidPal/whitespace-format/issues/74)，用 `--exclude` 指定跳过的文件夹没有跳过。另一个是把输出存到文件时，程序会崩溃。David 回信说，晚几天会看。后来第二个问题，David 用自己的办法修好了，把会出错的几个符号换成了普通字符，随 0.0.21 版发布。
 
-合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)（作者用自己的办法修好了）<br>
+2027 年 1 月 1 日又补了一处，和 Windows 没有关系。文件改了名，命令里还写着旧名字，以前什么都不说，结果看上去一切正常。现在会说清楚哪个文件找不到，再接着看其余的。
+
+合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)（作者用自己的办法修好了） · [#86](https://github.com/DavidPal/whitespace-format/pull/86)<br>
 <sub>没有在真正的 Windows 电脑上测过，#76 是用 Wine 测的。</sub>
 
 </details>
@@ -831,6 +865,53 @@ Jay 习惯把碰到的问题随手记成 issue。2024 年 8 月[记过一个](ht
 
 </details>
 
+<details>
+<summary><b>lunar-python</b>：查农历的工具库，6tail 从 2020 年照看到现在</summary>
+<br>
+
+想在程序里显示农历、节气、生肖或者传统节日，可以用它来算。6tail 从 2020 年 5 月写起，现在有七百多颗星，2026 年 12 月 30 日还合并了两份别人送来的修改。
+
+2024 年 8 月，[有位用户问](https://github.com/6tail/lunar-python/issues/17)：2057 年的农历八月，到底是 29 天还是 30 天？农历的初一，要看月亮和太阳在哪一天走到同一个方向。照程序推算，那一次是在半夜零点过后二十几秒，只要差一点点，初一就会落到前一天，整个月的日子也都跟着差一天。两年多里，几位用户陆续找来了天文台的历表和勘误。6tail 回复说，问题在哪里已经明白了，只是不知道这段代码要怎么改才能修好。
+
+我没有动推算的公式，只把这一次按香港天文台的历表改了过来，旁边写明了依据。从 1901 年到 2100 年，七万多天里只有这三十天变了。2057 年的重阳节也在里面，以前会算成 10 月 7 日，现在是 10 月 6 日。用户同时问到的 2097 年六月，现在的版本和历表一致，就没有改。
+
+合并请求 [#44](https://github.com/6tail/lunar-python/pull/44)<br>
+<sub>和天文台的历表逐日核对过的，是 2056、2057、2058、2089 和 2097 这五年。</sub>
+
+</details>
+
+<details>
+<summary><b>Chatuino</b>：在终端里看 Twitch 聊天，julez 从 2023 年 6 月写起</summary>
+<br>
+
+Twitch 是看直播的网站，观众一边看，一边聊天。Chatuino 让习惯用终端的人不开浏览器也能进聊天室，表情还能直接显示成图片。julez 从 2023 年 6 月写起，两百五十多次提交是自己的。
+
+能这样显示图片的终端不多。2026 年 2 月，julez [想再支持一种更常见的图片格式 Sixel](https://github.com/julez-dev/chatuino/issues/84)，自己试过，一行字里放进图片以后，怎么也排不整齐。最后写着，要是有熟悉 Sixel 的人能来帮忙就好了。
+
+这次先加了一个最基本的版本，要自己在设置里打开。图片按一个字的宽度切成一条一条，排版的时候，每一条就当成一个普通的字，等整行排好了再换成图，后面的字就不会跑位。会动的表情暂时只显示第一帧。不打开的话，和以前一样。
+
+合并请求 [#137](https://github.com/julez-dev/chatuino/pull/137)<br>
+<sub>用一个小程序在 XTerm 里试过。没有连过真的 Twitch 聊天室，也没有试过别的终端。</sub>
+
+</details>
+
+<details>
+<summary><b>Scintillua</b>：给代码加上颜色的工具，Mitchell 从 2010 年写到现在</summary>
+<br>
+
+在编辑器里写代码，关键字、文字和注释会显示成不同的颜色，一眼就能分清。Scintillua 做的就是这件事，认得一百二十多种语言。Mitchell 从 2010 年 1 月写起，快十七年了，一千两百多次修改都是自己提交的。
+
+写 Markdown 时，缩进四格的一段会被当成代码。可是里面如果有一行用星号或加号开头，就会被认成列表，颜色也跟着错了。[有位用户 2023 年 4 月说起这件事](https://github.com/orbitalquark/scintillua/issues/93)，Mitchell 花时间试过，没有找到办法。2026 年 9 月改好过一次，可是文件一大就会报错，当天又撤了回来。Mitchell 留言说，三年前大概也是卡在这里，只能先这样了，很抱歉。
+
+我就从撤回的原因改起。原来每读一行，都要退回这一段的开头再看一遍。现在只在开头看清楚这一段是不是代码，后面的接着读下去就好。五万行的文件也试过，没有再报错。
+
+另一处在 JavaScript 里：[反引号里面又套着反引号](https://github.com/orbitalquark/scintillua/issues/222)，后面的颜色就乱了。Mitchell 说，这是很多年的老问题，不知道怎么解决。现在套了多少层都能找到真正的结尾，整段显示成文字的颜色。里面的代码要不要再分开上色，留给 Mitchell 来定。
+
+合并请求 [#227](https://github.com/orbitalquark/scintillua/pull/227) · [#228](https://github.com/orbitalquark/scintillua/pull/228)<br>
+<sub>只对照了程序认出来的结果，没有在 Textadept 这样的编辑器里打开看过。Ruby 里也有类似的问题，这次没有动。</sub>
+
+</details>
+
 ## 请多留意的几处
 
 有些改动碰到了依赖、构建设置，或者会删除文件、格式化硬盘、启动别的程序的代码。这些地方更容易出问题，我单独列在这里，请作者合并前多看一眼。
@@ -857,6 +938,11 @@ Jay 习惯把碰到的问题随手记成 issue。2024 年 8 月[记过一个](ht
 - [yolo-fast-label #6](https://github.com/cocoany/yolo-fast-label/pull/6)：系统的选择窗口打不开时，会另外启动一个 Python 程序（`studio/tk_picker.py`）来开窗口。macOS 上调用系统窗口的写法也改了，没有在 Mac 上试过。
 - [FlashDB #462](https://github.com/armink/FlashDB/pull/462)：打开覆盖以后，会先擦掉最旧的一块记录，再往里写。没有打开时不会擦。擦除或读取失败，会把错误报出来，不再接着写。
 - [datatypes #151](https://github.com/Jaymon/datatypes/pull/151)：让程序停下来，试过几次都没有反应时，会强行结束它。只会结束自己启动的那一个，它再启动的别的程序不会跟着停。
+- [banjiang #6](https://github.com/13111655587xl-jpg/banjiang/pull/6)：换上客户的正式文件时，会清掉这一层以前调过的颜色。已经存好的旧工程不会动，只在印前检查时提醒。
+- [whitespace-format #86](https://github.com/DavidPal/whitespace-format/pull/86)：要检查的文件不存在时，退出码从 0 变成 2。如果自动检查的命令里留着旧文件名，更新以后会报错。
+- [OMS Platform #312](https://github.com/rickyxu83/OMS-Platform/pull/312)：打开预览时，没保存的内容会暂时留在网页的内存里。登录的人、单据版本、审批步骤或者权限变了，就不会再用。
+- [lunar-python #44](https://github.com/6tail/lunar-python/pull/44)：只为 2057 年 9 月 29 日这一天写了一条校正，依据是香港天文台现在的历表。以后历表如果再改，这里也要跟着改。
+- [Chatuino #137](https://github.com/julez-dev/chatuino/pull/137)：把图片转成 Sixel 要用到一个新的依赖 bitset。我核对过，go.sum 里的校验值与 Go 官方的记录一致。
 
 <details>
 <summary><b>按条目列出的清单</b></summary>
@@ -866,10 +952,13 @@ Jay 习惯把碰到的问题随手记成 issue。2024 年 8 月[记过一个](ht
 | --- | --- | --- |
 | [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | 长篇小说调一次字号或行距，要等好几秒 | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) |
 | [banjiang](https://github.com/13111655587xl-jpg/banjiang) | 去掉重复图案时会擦出缺口；尺寸够了仍提示分辨率不足；隐藏的文字影响对齐评分 | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)（已合并） |
+|  | 换上正式的商标会变色，重排后色块间露白线，金线框在两种文件里不一样高，印前检查有三处不准 | [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6) |
+| [6tail/lunar-python](https://github.com/6tail/lunar-python) | 2057 年农历九月初一算晚了一天，整个月的日期都差一天 | [#44](https://github.com/6tail/lunar-python/pull/44) |
 | [An7ar35/ctune](https://github.com/An7ar35/ctune) | 只有英文界面，按标签时的点击范围在中文下偏宽 | [#41](https://github.com/An7ar35/ctune/pull/41) |
 | [Caleb9/syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | 相册里的视频只显示一张封面 | [#44](https://github.com/Caleb9/syno-photo-frame/pull/44) |
 | [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上 `--exclude` 认不出反斜杠路径，该跳过的文件也被改了 | [#75](https://github.com/DavidPal/whitespace-format/pull/75) |
 |  | Windows 上把输出存到文件时程序崩溃 | [#76](https://github.com/DavidPal/whitespace-format/pull/76)（作者用自己的办法修好了） |
+|  | 要检查的文件不存在时不提醒，结果看上去一切正常 | [#86](https://github.com/DavidPal/whitespace-format/pull/86) |
 | [Diamomond/DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | 机器人每天要重启才知道换了一天，另修三处相关问题 | [#2](https://github.com/Diamomond/DonnerstagBot/pull/2) |
 | [ImperialCollegeLondon/FROG](https://github.com/ImperialCollegeLondon/FROG) | 测量脚本停在“移动中”这一步不再继续 | [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) |
 |  | 设备有一次打开失败后，运行按钮一直不能点 | [#999](https://github.com/ImperialCollegeLondon/FROG/pull/999) |
@@ -882,6 +971,7 @@ Jay 习惯把碰到的问题随手记成 issue。2024 年 8 月[记过一个](ht
 | [Tai-Zhou/ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | 连点两次“加载更多”，少一篇新闻，多一个按钮 | [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13)（已合并） |
 | [R-a-dio/valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | 电台的 DJ 照片排成四列时，第一排后两张偏高 | [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28) |
 | [Well2333/bilichat-request](https://github.com/Well2333/bilichat-request) | 动态截图换不了字体 | [#58](https://github.com/Well2333/bilichat-request/pull/58) |
+| [ZhuNemo/locus-earth](https://github.com/ZhuNemo/locus-earth) | 手机上一直缩小，地球会从画面里消失 | [#8](https://github.com/ZhuNemo/locus-earth/pull/8) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | 免费账号无法上传，非英文文件名变成乱码 | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
 | [arcann/config_wrangler](https://github.com/arcann/config_wrangler) | 没有配置文件时，不能只从环境变量读取 | [#8](https://github.com/arcann/config_wrangler/pull/8) |
 | [armink/FlashDB](https://github.com/armink/FlashDB) | 写满以后再打开“覆盖旧记录”，还是写不进去 | [#462](https://github.com/armink/FlashDB/pull/462) |
@@ -905,6 +995,7 @@ Jay 习惯把碰到的问题随手记成 issue。2024 年 8 月[记过一个](ht
 |  | 格式化大文件时，还没保存的修改会丢 | [#6](https://github.com/hyrious/prettierd/pull/6)（已合并） |
 | [Jaymon/datatypes](https://github.com/Jaymon/datatypes) | 让命令的结果显示在屏幕上时崩溃，另修两处相关问题 | [#151](https://github.com/Jaymon/datatypes/pull/151) |
 |  | 在 Python 3.13 上无法导入 | [#152](https://github.com/Jaymon/datatypes/pull/152) |
+| [julez-dev/chatuino](https://github.com/julez-dev/chatuino) | 很多终端里看不到表情图片，想加上 Sixel | [#137](https://github.com/julez-dev/chatuino/pull/137) |
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | 算出的目录大小比实际占用的大 | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | 管理员停用的节点会被程序重新启用 | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | 部分动画没有导出，另修几处导出时的崩溃 | [#7](https://github.com/lifelandman/omUlette/pull/7) |
@@ -913,7 +1004,10 @@ Jay 习惯把碰到的问题随手记成 issue。2024 年 8 月[记过一个](ht
 | [mrtryhard/qt-ts-tools](https://github.com/mrtryhard/qt-ts-tools) | 排序后，相对位置指向错误的文件或行号；另修排序时的崩溃 | [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366) |
 | [ndsev/zserio-cpp17](https://github.com/ndsev/zserio-cpp17) | 日志里有不成对的方括号时，后面的警告被漏掉 | [#157](https://github.com/ndsev/zserio-cpp17/pull/157) |
 |  | `OUTPUT_FILE` 参数不起作用 | [#158](https://github.com/ndsev/zserio-cpp17/pull/158) |
+| [orbitalquark/scintillua](https://github.com/orbitalquark/scintillua) | 缩进的代码里有星号或加号时，被认成列表 | [#227](https://github.com/orbitalquark/scintillua/pull/227) |
+|  | JavaScript 的反引号里又套着反引号时，颜色会乱 | [#228](https://github.com/orbitalquark/scintillua/pull/228) |
 | [redstarbird/arrowpack](https://github.com/redstarbird/arrowpack) | 输出目录不存在时崩溃 | [#161](https://github.com/redstarbird/arrowpack/pull/161) |
+| [rickyxu83/OMS-Platform](https://github.com/rickyxu83/OMS-Platform) | 填单时看一眼预览，回来以后没保存的内容就没了 | [#312](https://github.com/rickyxu83/OMS-Platform/pull/312) |
 | [rlwhitcomb/utilities](https://github.com/rlwhitcomb/utilities) | `max`、`min` 等函数的第一个参数被计算两次 | [#862](https://github.com/rlwhitcomb/utilities/pull/862) |
 | [rstcheck/rstcheck-core](https://github.com/rstcheck/rstcheck-core) | 已经用到的链接目标被误报为没有用到 | [#127](https://github.com/rstcheck/rstcheck-core/pull/127) |
 |  | 一个文件里的忽略设置影响到其他文件 | [#128](https://github.com/rstcheck/rstcheck-core/pull/128) |
@@ -944,7 +1038,7 @@ Jay 习惯把碰到的问题随手记成 issue。2024 年 8 月[记过一个](ht
 | [xseman/log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | 启动时检查失败会让整个程序退出 | [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)（已合并） |
 | [ytx222/novel-look-ts](https://github.com/ytx222/novel-look-ts) | 消息的类型推断不出来，写错了编译器不会提醒 | [#3](https://github.com/ytx222/novel-look-ts/pull/3)（已合并） |
 |  | 连载添了章节就丢进度，切换模式会往回跳，下载可能覆盖本地改动 | [#4](https://github.com/ytx222/novel-look-ts/pull/4) |
-| [zhixin626/EmojiDMRender](https://github.com/zhixin626/EmojiDMRender) | 竖屏直播的弹幕只能横着走 | [#2](https://github.com/zhixin626/EmojiDMRender/pull/2) |
+| [zzeitt/zot-tool](https://github.com/zzeitt/zot-tool) | 上传论文时，旁边的同名压缩包会被覆盖或删掉 | [#42](https://github.com/zzeitt/zot-tool/pull/42) |
 
 </details>
 

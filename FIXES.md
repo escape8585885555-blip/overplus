@@ -9,9 +9,9 @@
 </picture>
 </p>
 
-This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2013. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
+This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2010. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of January 1, 2027, this page covers 81 pull requests across 48 projects. Maintainers of eight projects have [written back](README.md#letters-back), and seven projects have merged ten of the changes. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of January 1, 2027, this page covers 89 pull requests across 53 projects. Maintainers of eight projects have [written back](README.md#letters-back), and seven projects have merged ten of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -50,7 +50,7 @@ Pull requests [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) · 
 
 <p><img src="assets/wells.svg" width="400" alt="A row of wells reaching down to the groundwater"></p>
 
-Two Illinois state surveys use the records kept when wells are drilled to model the layers underground. In February last year RJ [opened an issue](https://github.com/RJbalikian/wells4hydrogeology/issues/37) of just two sentences: a function no longer seemed as consistent as before, and the reason was unclear.
+Two Illinois state surveys use the records kept when wells are drilled to model the layers underground. In February 2025 RJ [opened an issue](https://github.com/RJbalikian/wells4hydrogeology/issues/37) of just two sentences: a function no longer seemed as consistent as before, and the reason was unclear.
 
 When it is hard to say what is wrong, it is hard for anyone else to pick up. I wanted to have a first look for RJ.
 
@@ -114,7 +114,7 @@ Pull request [#56](https://github.com/moritzshore/rswap/pull/56)<br>
 
 SXS is a group of scientists who simulate black holes and gravitational waves. Their site has lessons on relativity for everyone, and Leo C. Stein, Michael Boyle and others look after it, with 175 commits this year.
 
-One of them, from 2013, has an animation made in Flash, which browsers no longer play. In February last year Leo added a player just to bring it back to life.
+One of them, from 2013, has an animation made in Flash, which browsers no longer play. In February 2025 Leo added a player just to bring it back to life.
 
 In a window as narrow as a phone, part of the animation was out of sight. I wanted to help with that last bit.
 
@@ -161,6 +161,21 @@ Pull requests [#3](https://github.com/fastice/nisardev/pull/3) · [#4](https://g
 
 </details>
 
+<details>
+<summary><b>zot-tool</b>: a command-line tool for organizing papers, by zzeitt since May 2026</summary>
+<br>
+
+Many people keep the papers they read in Zotero. zot-tool lets them do the same from the command line: save a web page, add tags, search, and upload attachments to their own storage. zzeitt started it in May 2026 and was still changing it at the end of November.
+
+In July zzeitt [wrote down a serious problem](https://github.com/zzeitt/zot-tool/issues/11): after a paper was uploaded, the original on the computer was deleted. That has since been fixed. I tried the same example again. The paper was still there, but a zip file with the same name next to it was gone, and that one held an older draft.
+
+Before uploading, the program packs the file, and the name it used was the name of the paper plus .zip. So it wrote over the older draft, and then cleaned it up at the end. If the upload failed, the zip file stayed but now held something else, which is even harder to notice. Packing now happens in a separate temporary folder, and only that folder is cleaned up. Your own files are left alone.
+
+Pull request [#42](https://github.com/zzeitt/zot-tool/pull/42)<br>
+<sub>The files were really read and written. The answers from Zotero and the storage server were simulated, not from a real account.</sub>
+
+</details>
+
 ## For communities, everyday life and home
 
 <p><img src="assets/community.svg" width="100%" alt="A street with people chatting, a tram going by, and a house with servers inside"></p>
@@ -199,7 +214,7 @@ Pull requests [#12](https://github.com/guard3/GreekBot/pull/12) · [#13](https:/
 
 <p><img src="assets/transport.svg" width="400" alt="A tram in the evening"></p>
 
-A website for remembering the buses and trains you have taken. All 1,600 or so commits are George’s own. This month George [wrote](https://github.com/georgejkaye/transport-tracker/issues/310) that the backend sometimes stops, perhaps because the database connection closed, and that the reason was unclear.
+A website for remembering the buses and trains you have taken. All 1,600 or so commits are George’s own. In December 2026 George [wrote](https://github.com/georgejkaye/transport-tracker/issues/310) that the backend sometimes stops, perhaps because the database connection closed, and that the reason was unclear.
 
 A problem like that rarely shows up while you watch. I set up a copy of my own to help keep watch.
 
@@ -222,7 +237,7 @@ Pull requests [#371](https://github.com/georgejkaye/transport-tracker/pull/371) 
 
 <p><img src="assets/files.svg" width="400" alt="Files with Chinese characters on them, flying up to a cloud"></p>
 
-A command line tool for uploading files to Gofile. In September last year Alex noticed that a character like 美 in a file name turned into a string of symbols. [The issue](https://github.com/alexmi256/gofile-uploader/issues/17) lists everything that was tried, until Alex was out of ideas.
+A command line tool for uploading files to Gofile. In September 2025 Alex noticed that a character like 美 in a file name turned into a string of symbols. [The issue](https://github.com/alexmi256/gofile-uploader/issues/17) lists everything that was tried, until Alex was out of ideas.
 
 Those notes helped me a great deal. Alex had already covered the first part of the way, and I went on from there.
 
@@ -245,7 +260,7 @@ Pull request [#21](https://github.com/alexmi256/gofile-uploader/pull/21)<br>
 
 Everything behind dezeroku's servers at home: one group for everyday services, one for backups, and a small machine that lets a USB printer print over the network. After more than three years and about 600 commits, all of it is public in this repository.
 
-[An issue](https://github.com/dezeroku/homelab/issues/61) from March last year says that setting up encryption on a new disk had to be run twice, with a condition commented out the second time, and that it was unclear why the later steps were skipped. Finding out means wiping a disk over and over, which nobody wants to do to a machine at home. I used a virtual machine, where it doesn't matter how often. Once the partition had been created, the program read the disk again, decided that it was no longer empty, and skipped everything after that.
+[An issue](https://github.com/dezeroku/homelab/issues/61) from March 2025 says that setting up encryption on a new disk had to be run twice, with a condition commented out the second time, and that it was unclear why the later steps were skipped. Finding out means wiping a disk over and over, which nobody wants to do to a machine at home. I used a virtual machine, where it doesn't matter how often. Once the partition had been created, the program read the disk again, decided that it was no longer empty, and skipped everything after that.
 
 Pull request [#62](https://github.com/dezeroku/homelab/pull/62)<br>
 <sub>Tested only in a virtual machine, not with a real disk. The full wipe has not been run.</sub>
@@ -437,21 +452,6 @@ Pull request [#58](https://github.com/Well2333/bilichat-request/pull/58)<br>
 </details>
 
 <details>
-<summary><b>EmojiDMRender</b>: records live streams and puts the colorful chat back into the video, published by zhixin626 in December 2026</summary>
-<br>
-
-Chat messages in a live stream are full of emoji that belong to each platform. In a recording with subtitles they often turn into words in square brackets. EmojiDMRender draws them back into the video as they were, then joins the parts and uploads the result when the stream ends.
-
-On December 5 [a user asked](https://github.com/zhixin626/EmojiDMRender/issues/1) whether chat in vertical streams could move up from the bottom with names, the way it does on a phone. zhixin626 listed the hard parts underneath, said there was no time for it at the moment and no need for it personally, and left the door open for a pull request.
-
-This change adds that as an option. Messages appear with names at the bottom of the picture. When new ones come, the older ones move up together and fade out at the top. The space for gift cards is kept free in advance, so the text does not jump sideways. If you don’t turn it on, nothing changes.
-
-Pull request [#2](https://github.com/zhixin626/EmojiDMRender/pull/2)<br>
-<sub>Tested with made-up messages. I did not connect to a real stream or try video output with an NVIDIA card.</sub>
-
-</details>
-
-<details>
 <summary><b>MatrixMedia</b>: publishes one video to several platforms, by hanliang97 and a few others since March 2026</summary>
 <br>
 
@@ -461,6 +461,36 @@ In December [a user reported](https://github.com/hanliang97/MatrixMedia/issues/1
 
 Pull request [#237](https://github.com/hanliang97/MatrixMedia/pull/237)<br>
 <sub>I only tested searching the records from the command line. I did not sign in to any platform or publish a video.</sub>
+
+</details>
+
+<details>
+<summary><b>Locus Earth</b>: a 3D globe in the browser, by Nemo since July 2026</summary>
+<br>
+
+A 3D globe that opens as a web page, with nothing to install and no account. You can look at terrain and satellite images, change the time to see where it is day and where it is night, measure distances and leave markers. Nemo started it in July 2026 and had made more than 140 commits by the end of December.
+
+In August Nemo [wrote down a problem](https://github.com/ZhuNemo/locus-earth/issues/1): on some Android phones, when the map is zoomed out very far, the globe suddenly turns black and only the markers stay. Nemo had tried other display settings and other ways of loading the terrain, and nothing helped, so the advice was to use a newer phone or a computer for now. The note ends by saying that anyone who knows this area would be very welcome to help.
+
+I simulated a phone screen on a computer and kept zooming out with two fingers. At the seventh pinch the globe was gone. Zooming in had a limit, but zooming out had none. By then the view was more than 16 million kilometers away, farther than it can draw. Zooming in once didn’t bring the globe back either, so it looked broken. Now it stops at a little over 60,000 kilometers. The whole globe stays in view, and one pinch brings you closer again.
+
+Pull request [#8](https://github.com/ZhuNemo/locus-earth/pull/8)<br>
+<sub>Not tried on a real Android phone. I can’t say yet whether the black globe Nemo saw has the same cause.</sub>
+
+</details>
+
+<details>
+<summary><b>OMS Platform</b>: a back office for field repairs and parts orders, by rickyxu83 since June 2026</summary>
+<br>
+
+A company that looks after equipment for its customers has to keep track of who repaired what and where, which devices each customer has, what needs to be ordered and who approves it. OMS Platform keeps all of that in one place. rickyxu83 started it in June 2026, and it has had more than 2,300 commits in a little over half a year. When something is wrong, rickyxu83 writes it down as an issue, one by one.
+
+[One of them](https://github.com/rickyxu83/OMS-Platform/issues/128) is about filling in an order request. Halfway through, you want to see how it will look on paper. You open the preview, and everything is there. When you come back, whatever you hadn’t saved is gone. rickyxu83 wrote that this doesn’t fit the habit of taking a look first and then carrying on, and pointed out two things that a fix must not break.
+
+Now what you typed is still there when you come back, with the reminder that it isn’t saved yet, and you can still drop it. If the request has a newer version by then, or someone else has logged in, what you typed is not used, and you see the latest version from the server.
+
+Pull request [#312](https://github.com/rickyxu83/OMS-Platform/pull/312)<br>
+<sub>I tested how the form behaves and that the project still builds. I have not logged in to a real system and gone through the whole process.</sub>
 
 </details>
 
@@ -474,7 +504,7 @@ Pull request [#237](https://github.com/hanliang97/MatrixMedia/pull/237)<br>
 
 <p><img src="assets/eggs.svg" width="400" alt="An egg going for a walk, drawn frame by frame"></p>
 
-A Blender add-on that exports models and animations for the Panda3D game engine. This August [a user asked](https://github.com/lifelandman/omUlette/issues/6) why an animation that was ticked for export was missing from the file.
+A Blender add-on that exports models and animations for the Panda3D game engine. In August 2026 [a user asked](https://github.com/lifelandman/omUlette/issues/6) why an animation that was ticked for export was missing from the file.
 
 When you have put a lot of work into a character and it won’t move in the game, anyone would be frustrated. The add-on has a single author, and I wanted to take on some of that.
 
@@ -597,7 +627,9 @@ This change fixes all three. A lower layer is now hidden only when the two layer
 
 The author merged it the same day, wrote back with thanks, tested it again on a Mac, and read an exported PSD back in to check it.
 
-Pull request [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged)<br>
+On January 1, 2027 I went through it again as if I had taken over someone’s design, from replacing a logo to exporting the files, and [found six more things](https://github.com/13111655587xl-jpg/banjiang/pull/6). A customer’s logo placed in a layer whose color had been changed earlier went from red to green. Blocks of color that touched each other showed a white line between them after being enlarged for printing. A gold frame whose height had been changed came out at different heights in the PSD and the SVG. The other three are in the check before printing. A logo that had been moved off the canvas, or letters with their lower half cut off, gave no warning, while some images that were sharp enough did. All of these are fixed.
+
+Pull requests [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged) · [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6)<br>
 <sub>Tested in a browser on a computer. I have not tried the macOS app, opened the exported files in Photoshop, or had anything printed.</sub>
 
 </details>
@@ -644,9 +676,11 @@ Pull request [#8](https://github.com/arcann/config_wrangler/pull/8)<br>
 
 It cleans up extra spaces and empty lines in code. David Pal has worked on it for almost four years, and all 341 commits are David's own.
 
-Both problems only happen on Windows. One was [reported by a user](https://github.com/DavidPal/whitespace-format/issues/74) in the last few days: a folder that `--exclude` should skip was not skipped. The other is a crash when the output is saved to a file. David wrote back to say they would be looked at later in the week. David then fixed the second one a different way, by replacing the symbols that caused the crash with plain characters, and released it in 0.0.21.
+Both problems only happen on Windows. One was [reported by a user](https://github.com/DavidPal/whitespace-format/issues/74) at the end of December 2026: a folder that `--exclude` should skip was not skipped. The other is a crash when the output is saved to a file. David wrote back to say they would be looked at in a few days. David then fixed the second one a different way, by replacing the symbols that caused the crash with plain characters, and released it in 0.0.21.
 
-Pull requests [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76) (closed, fixed by the author)<br>
+On January 1, 2027 I added one more, and this one has nothing to do with Windows. If a file had been renamed but the command still used the old name, nothing was said, and the result looked fine. Now it says which file it can’t find, and then goes on with the rest.
+
+Pull requests [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76) (closed, fixed by the author) · [#86](https://github.com/DavidPal/whitespace-format/pull/86)<br>
 <sub>Not tested on a real Windows computer. #76 was tested with Wine.</sub>
 
 </details>
@@ -831,6 +865,53 @@ Pull request [#15](https://github.com/scottli139/vividmark/pull/15)<br>
 
 </details>
 
+<details>
+<summary><b>lunar-python</b>: a library for the Chinese lunar calendar, looked after by 6tail since 2020</summary>
+<br>
+
+It works out lunar dates, solar terms, zodiac years and traditional festivals for other programs to show. 6tail started it in May 2020. It has more than 700 stars, and on December 30, 2026 6tail merged two more changes from other people.
+
+In August 2024 [a user asked](https://github.com/6tail/lunar-python/issues/17) whether the eighth lunar month of 2057 has 29 days or 30. A lunar month begins on the day when the moon and the sun line up. By the library’s own calculation, that moment comes some twenty seconds after midnight. With the smallest difference, the month begins a day earlier, and every date in it moves by a day. Over more than two years, several users brought calendars from observatories and a list of corrections. 6tail answered that the problem was clear by now, but not how to change this part of the code to fix it.
+
+I left the formula alone and only corrected this one date to match the calendar of the Hong Kong Observatory, with the source noted beside it. From 1901 to 2100, more than 70,000 days, only these thirty have changed. The Double Ninth Festival of 2057 is one of them. It used to come out as October 7 and is now October 6. The user had also asked about the sixth month of 2097. The current version already agrees with the calendar there, so I didn’t touch it.
+
+Pull request [#44](https://github.com/6tail/lunar-python/pull/44)<br>
+<sub>The five years checked day by day against the observatory’s calendar are 2056, 2057, 2058, 2089 and 2097.</sub>
+
+</details>
+
+<details>
+<summary><b>Chatuino</b>: Twitch chat in a terminal, by julez since June 2023</summary>
+<br>
+
+Twitch is a site for live streams, where viewers chat while they watch. With Chatuino, people who like working in a terminal can join the chat without opening a browser, and emotes show up as real pictures. julez started it in June 2023 and has made more than 250 of the commits.
+
+Not many terminals can show pictures this way. In February 2026 julez [wanted to support Sixel](https://github.com/julez-dev/chatuino/issues/84), an image format that more of them know, and had tried it, but a line with a picture in it would never come out right. The note ends by saying that help from someone familiar with Sixel would be appreciated.
+
+This is a first, basic version, and you have to turn it on in the settings. A picture is cut into strips as wide as one letter. While a line is being laid out, each strip counts as an ordinary letter, and only when the line is finished are the strips replaced with the picture, so the words after it stay where they belong. Moving emotes show only their first frame for now. If you leave the setting off, nothing changes.
+
+Pull request [#137](https://github.com/julez-dev/chatuino/pull/137)<br>
+<sub>Tried with a small program in XTerm. I have not connected to a real Twitch chat or tried other terminals.</sub>
+
+</details>
+
+<details>
+<summary><b>Scintillua</b>: adds color to code, written by Mitchell since 2010</summary>
+<br>
+
+In a code editor, keywords, text and comments have different colors, so you can tell them apart at a glance. Scintillua is what works those colors out, for more than 120 languages. Mitchell started it in January 2010, almost seventeen years ago, and all of its more than 1,200 commits are Mitchell’s own.
+
+In Markdown, a block indented by four spaces counts as code. But if a line in it began with an asterisk or a plus sign, it was taken for a list and got the wrong color. [A user brought this up in April 2023](https://github.com/orbitalquark/scintillua/issues/93), and Mitchell spent time on it without finding a way. In September 2026 it was fixed once, but large files then caused an error, and the change was taken back the same day. Mitchell wrote that this was probably where things had got stuck three years earlier, that it would have to stay as it was for now, and was sorry about that.
+
+I started from the reason it was taken back. For every line, the program went back to the beginning of the block and looked again. Now it decides at the beginning whether the block is code, and then simply reads on. I tried a file of 50,000 lines, and there was no error.
+
+The other one is in JavaScript. When [backticks sit inside other backticks](https://github.com/orbitalquark/scintillua/issues/222), the colors after them went wrong. Mitchell said this is an unsolved problem going back many years. Now the real end is found however deeply they are nested, and the whole piece gets the color of text. Whether the code inside should have colors of its own is left for Mitchell to decide.
+
+Pull requests [#227](https://github.com/orbitalquark/scintillua/pull/227) · [#228](https://github.com/orbitalquark/scintillua/pull/228)<br>
+<sub>I only compared what the program recognizes, and have not looked at it in an editor such as Textadept. Ruby has a similar problem, which I left alone.</sub>
+
+</details>
+
 ## Please look twice at these
 
 A few changes touch dependencies, build settings, or code that deletes files, formats disks or starts other programs. Those are the places where mistakes matter most, so I have listed them here. If one of these is yours, please give it a little extra attention before merging.
@@ -857,6 +938,11 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 - [yolo-fast-label #6](https://github.com/cocoany/yolo-fast-label/pull/6): when the system’s own window cannot open, it starts a separate Python program (`studio/tk_picker.py`) to show one. The way it calls the system window on macOS has changed too, and I have not tried it on a Mac.
 - [FlashDB #462](https://github.com/armink/FlashDB/pull/462): when writing over old records is allowed, the oldest block is erased before anything new goes in. When it is not allowed, nothing is erased. If erasing or reading fails, it now reports the error and stops.
 - [datatypes #151](https://github.com/Jaymon/datatypes/pull/151): when a program has been asked to stop several times and doesn’t, it is now forced to. Only the program that datatypes itself started is stopped, not others which that program has started.
+- [banjiang #6](https://github.com/13111655587xl-jpg/banjiang/pull/6): when a customer’s final file is added, any color change made to that layer earlier is cleared. Projects that were already saved are not changed, they only get a warning in the check before printing.
+- [whitespace-format #86](https://github.com/DavidPal/whitespace-format/pull/86): the exit code is now 2 instead of 0 when a file to check doesn’t exist. If an automatic check still lists an old file name, it will fail after the update.
+- [OMS Platform #312](https://github.com/rickyxu83/OMS-Platform/pull/312): while the preview is open, unsaved changes are kept in the memory of the page. They are not used if the user, the version, the approval step or the permissions have changed.
+- [lunar-python #44](https://github.com/6tail/lunar-python/pull/44): adds a correction for a single date, September 29, 2057, based on the current calendar of the Hong Kong Observatory. If that calendar changes again, this has to change with it.
+- [Chatuino #137](https://github.com/julez-dev/chatuino/pull/137): turning pictures into Sixel needs one new dependency, bitset. I checked that its checksum in go.sum matches the official Go record.
 
 <details>
 <summary><b>The same fixes as a list</b></summary>
@@ -866,10 +952,13 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | --- | --- | --- |
 | [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size or line spacing took seconds | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) |
 | [banjiang](https://github.com/13111655587xl-jpg/banjiang) | Removing duplicates left holes; a correct size was reported as too low in resolution; hidden text changed the alignment score | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged) |
+|  | A newly supplied logo changed color, white lines appeared between blocks of color, a frame had different heights in two files, and three checks before printing were wrong | [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6) |
+| [6tail/lunar-python](https://github.com/6tail/lunar-python) | The ninth lunar month of 2057 began a day late, so the whole month was off by one | [#44](https://github.com/6tail/lunar-python/pull/44) |
 | [An7ar35/ctune](https://github.com/An7ar35/ctune) | The interface was only in English, and tabs with Chinese labels had too wide a click area | [#41](https://github.com/An7ar35/ctune/pull/41) |
 | [Caleb9/syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | Videos in the album were only shown as a still picture | [#44](https://github.com/Caleb9/syno-photo-frame/pull/44) |
 | [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | On Windows, `--exclude` did not match paths with backslashes, so excluded files were still changed | [#75](https://github.com/DavidPal/whitespace-format/pull/75) |
 |  | Crash on Windows when the output is redirected to a file | [#76](https://github.com/DavidPal/whitespace-format/pull/76) (closed, fixed by the author) |
+|  | Nothing was said when a file to check didn’t exist, and the result looked fine | [#86](https://github.com/DavidPal/whitespace-format/pull/86) |
 | [Diamomond/DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | The bot had to be restarted every day to notice the date had changed, plus three related problems | [#2](https://github.com/Diamomond/DonnerstagBot/pull/2) |
 | [ImperialCollegeLondon/FROG](https://github.com/ImperialCollegeLondon/FROG) | Measure scripts stalled at the “Moving to...” step | [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) |
 |  | The run button stayed disabled after a device failed to open once | [#999](https://github.com/ImperialCollegeLondon/FROG/pull/999) |
@@ -882,6 +971,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [Tai-Zhou/ITH2Ome](https://github.com/Tai-Zhou/ITH2Ome) | Asking for the next page twice lost a story and left two buttons | [#13](https://github.com/Tai-Zhou/ITH2Ome/pull/13) (merged) |
 | [R-a-dio/valkyrie-themes](https://github.com/R-a-dio/valkyrie-themes) | In a row of four DJs the last two photos sat too high | [#28](https://github.com/R-a-dio/valkyrie-themes/pull/28) |
 | [Well2333/bilichat-request](https://github.com/Well2333/bilichat-request) | The font in screenshots of posts could not be changed | [#58](https://github.com/Well2333/bilichat-request/pull/58) |
+| [ZhuNemo/locus-earth](https://github.com/ZhuNemo/locus-earth) | On a phone, the globe vanished when you kept zooming out | [#8](https://github.com/ZhuNemo/locus-earth/pull/8) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | Uploads failed for free accounts, and non-ASCII file names were garbled | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
 | [arcann/config_wrangler](https://github.com/arcann/config_wrangler) | Without a configuration file, settings could not be read from environment variables alone | [#8](https://github.com/arcann/config_wrangler/pull/8) |
 | [armink/FlashDB](https://github.com/armink/FlashDB) | Once the log was full, allowing it to write over old records had no effect | [#462](https://github.com/armink/FlashDB/pull/462) |
@@ -905,6 +995,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | Formatting a large file lost changes that had not been saved | [#6](https://github.com/hyrious/prettierd/pull/6) (merged) |
 | [Jaymon/datatypes](https://github.com/Jaymon/datatypes) | Crash when a command’s output goes to the screen, and two related problems | [#151](https://github.com/Jaymon/datatypes/pull/151) |
 |  | Could not be imported on Python 3.13 | [#152](https://github.com/Jaymon/datatypes/pull/152) |
+| [julez-dev/chatuino](https://github.com/julez-dev/chatuino) | Emotes could not be shown as pictures in many terminals, and Sixel was wanted | [#137](https://github.com/julez-dev/chatuino/pull/137) |
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | The reported directory size was larger than the space actually used | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | Nodes cordoned by an administrator were made schedulable again | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | Some animations were not exported, plus several crashes during export | [#7](https://github.com/lifelandman/omUlette/pull/7) |
@@ -913,7 +1004,10 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [mrtryhard/qt-ts-tools](https://github.com/mrtryhard/qt-ts-tools) | Relative locations pointed to the wrong file or line after sorting, plus a crash in `sort` | [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366) |
 | [ndsev/zserio-cpp17](https://github.com/ndsev/zserio-cpp17) | Warnings were missed after an unbalanced square bracket in the log | [#157](https://github.com/ndsev/zserio-cpp17/pull/157) |
 |  | The `OUTPUT_FILE` argument had no effect | [#158](https://github.com/ndsev/zserio-cpp17/pull/158) |
+| [orbitalquark/scintillua](https://github.com/orbitalquark/scintillua) | Indented code with an asterisk or plus sign was taken for a list | [#227](https://github.com/orbitalquark/scintillua/pull/227) |
+|  | Colors went wrong when backticks sat inside other backticks in JavaScript | [#228](https://github.com/orbitalquark/scintillua/pull/228) |
 | [redstarbird/arrowpack](https://github.com/redstarbird/arrowpack) | Crash when the output directory does not exist | [#161](https://github.com/redstarbird/arrowpack/pull/161) |
+| [rickyxu83/OMS-Platform](https://github.com/rickyxu83/OMS-Platform) | Unsaved changes in a form were lost after a look at the preview | [#312](https://github.com/rickyxu83/OMS-Platform/pull/312) |
 | [rlwhitcomb/utilities](https://github.com/rlwhitcomb/utilities) | The first argument of `max`, `min` and similar functions was evaluated twice | [#862](https://github.com/rlwhitcomb/utilities/pull/862) |
 | [rstcheck/rstcheck-core](https://github.com/rstcheck/rstcheck-core) | Link targets that were in use were reported as not referenced | [#127](https://github.com/rstcheck/rstcheck-core/pull/127) |
 |  | Ignore comments in one file leaked into other files | [#128](https://github.com/rstcheck/rstcheck-core/pull/128) |
@@ -944,7 +1038,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [xseman/log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | A failed check at startup terminated the whole application | [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29) (merged) |
 | [ytx222/novel-look-ts](https://github.com/ytx222/novel-look-ts) | The type of a message could not be inferred, so the compiler missed mistakes | [#3](https://github.com/ytx222/novel-look-ts/pull/3) (merged) |
 |  | New chapters lost the bookmark, changing views moved it back and downloads could overwrite local changes | [#4](https://github.com/ytx222/novel-look-ts/pull/4) |
-| [zhixin626/EmojiDMRender](https://github.com/zhixin626/EmojiDMRender) | Chat in vertical streams could only scroll sideways | [#2](https://github.com/zhixin626/EmojiDMRender/pull/2) |
+| [zzeitt/zot-tool](https://github.com/zzeitt/zot-tool) | Uploading a paper overwrote or deleted a zip file with the same name next to it | [#42](https://github.com/zzeitt/zot-tool/pull/42) |
 
 </details>
 
