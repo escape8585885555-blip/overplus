@@ -49,7 +49,7 @@ For projects that belong to an organization, replace `OWNER` with `MEMBER` and s
 
 - Open the commit history and look for commits by the author in the last three months. Bots such as dependabot and renovate, and scheduled jobs, don't count.
 - See whether the author has replied to issues recently, or merged changes from other people.
-- Search the pull requests for the issue number, in case someone is already working on it.
+- Search the pull requests for the issue number, in case someone is already working on it. Read the closed ones too. The author may already have explained why a certain fix won’t do.
 - Read the contributing guide. If a project does not accept code written by AI, I don't send any.
 
 If the author has stopped working on a project, I leave it in peace.

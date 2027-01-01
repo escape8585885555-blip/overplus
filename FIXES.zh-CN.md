@@ -11,7 +11,7 @@
 
 这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2010 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-截至 2027 年 1 月 1 日，这里记着 60 个项目、96 份合并请求。九个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，八个项目合并了十一份修改。也有作者没有收下我的修改，那些项目就没有列在这里。其中一位说仓库不接受 AI 写的代码，我以后不会再去提交。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+截至 2027 年 1 月 1 日，这里记着 62 个项目、98 份合并请求。十个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，八个项目合并了十一份修改。也有作者没有收下我的修改，那些项目就没有列在这里。其中一位说仓库不接受 AI 写的代码，我以后不会再去提交。还有一份是我自己撤回的，原因写在[项目清单](docs/projects.zh-CN.md#看过以后放下的)里。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
 
 点开每个项目，可以看它的故事和我修了什么。
 
@@ -203,6 +203,21 @@ Typst 是写论文和文档用的排版工具。装上 typst-wordometer，就能
 
 合并请求 [#122](https://github.com/atusy/ftExtra/pull/122)<br>
 <sub>支持 R Markdown 生成的网页和 Word 文档，要用 Pandoc 3 以上的版本。没有试过 PDF 和 Quarto，编号也还不能做成上标或链接。</sub>
+
+</details>
+
+<details>
+<summary><b>AMRVW.jl</b>：求多项式的根的 Julia 工具，John Verzani 从 2019 年 11 月写起</summary>
+<br>
+
+一个多项式在哪些地方等于零？次数一高，就很难算得又快又准。AMRVW.jl 用的是几位数学家发表的方法。John Verzani 从 2019 年 11 月写起，2026 年 10 月还在给它提速、修问题。
+
+2020 年 12 月，John [记下一个奇怪的结果](https://github.com/jverzani/AMRVW.jl/issues/7)。为了多保留一些小数位，换用了 ArbNumerics 里的数，算出来的十五个根却和另外两个工具对不上，最后三个还都成了 0。John 写道，不知道为什么它们合不来，又把十六个系数和正确的答案都贴在了下面。
+
+我照着算了一遍，先是报错。改好以后能算完了，可是第一个根还是当年那个不对的 −3.813。要不是有 John 留下的答案，我可能就停在这里了。后来换成最简单的 x² − 3x + 2，根应该是 1 和 2，出来的却是 1.5 和 1.333。原来有一步要看一个数是正是负，碰到这种数，−1 会被算成 0。改好以后，十五个根都和答案对上了。
+
+合并请求 [#39](https://github.com/jverzani/AMRVW.jl/pull/39)<br>
+<sub>用的是 ArbNumerics 1.6.3。当年用的是哪个版本、先改过哪两处，已经查不到了。</sub>
 
 </details>
 
@@ -544,7 +559,7 @@ virdemon 在代码旁边写过，希望读屏软件念出来的编号，和图�
 </details>
 
 <details>
-<summary><b>Keyb</b>：让人用一只手打字的 Mac 软件，Zev Eisenberg 写了六年多</summary>
+<summary><a id="keyb"></a><b>Keyb</b>：让人用一只手打字的 Mac 软件，Zev Eisenberg 写了六年多</summary>
 <br>
 
 一只手抱着孩子，只剩一只手能打字，怎么办？2020 年夏天，Zev Eisenberg 写了 Keyb。按住空格键，键盘的左右两半就对调过来，一只手也能打出所有的字母。它在 Mac App Store 上可以免费下载，到 2026 年 12 月还在更新。
@@ -552,6 +567,8 @@ virdemon 在代码旁边写过，希望读屏软件念出来的编号，和图�
 每次做出一个新版本，都会算一个新的编号放进去。2021 年 10 月，Zev [给自己记下一个问题](https://github.com/ZevEisenberg/Keyb/issues/22)：新编号要到下一次才用得上，这一次放进去的还是旧的。所以正式发布以前，得先空做一遍。写到这里，Zev 又补了一句，没错，说的就是你自己。五年后，这件事排进了 2.0 版的计划。
 
 我照着提醒连做了两遍，果然第二遍才对。算出新编号的时候，Xcode 早就把旧的读进去了。现在算好以后，会直接写进这一次要用的文件里，做一遍就够了。
+
+2027 年 1 月 1 日，Zev 回了信，先问这背后有没有真人。又说，更想把算编号这一步整个移到发布用的工具 fastlane 里去，Xcode 里就能简单些。我回答说有真人，也愿意照这个想法重做一遍，正在等 Zev 的回音。
 
 合并请求 [#62](https://github.com/ZevEisenberg/Keyb/pull/62)<br>
 <sub>在 Mac 上用 Keyb 的设置搭了一个小项目来试，连做两遍，编号都对。没有运行完整的 Keyb，也没有走过正式发布的流程。</sub>
@@ -975,21 +992,6 @@ Jay 习惯把碰到的问题随手记成 issue。2024 年 8 月[记过一个](ht
 </details>
 
 <details>
-<summary><b>lunar-python</b>：查农历的工具库，6tail 从 2020 年照看到现在</summary>
-<br>
-
-想在程序里显示农历、节气、生肖或者传统节日，可以用它来算。6tail 从 2020 年 5 月写起，现在有七百多颗星，2026 年 12 月 30 日还合并了两份别人送来的修改。
-
-2024 年 8 月，[有位用户问](https://github.com/6tail/lunar-python/issues/17)：2057 年的农历八月，到底是 29 天还是 30 天？农历的初一，要看月亮和太阳在哪一天走到同一个方向。照程序推算，那一次是在半夜零点过后二十几秒，只要差一点点，初一就会落到前一天，整个月的日子也都跟着差一天。两年多里，几位用户陆续找来了天文台的历表和勘误。6tail 回复说，问题在哪里已经明白了，只是不知道这段代码要怎么改才能修好。
-
-我没有动推算的公式，只把这一次按香港天文台的历表改了过来，旁边写明了依据。从 1901 年到 2100 年，七万多天里只有这三十天变了。2057 年的重阳节也在里面，以前会算成 10 月 7 日，现在是 10 月 6 日。用户同时问到的 2097 年六月，现在的版本和历表一致，就没有改。
-
-合并请求 [#44](https://github.com/6tail/lunar-python/pull/44)<br>
-<sub>和天文台的历表逐日核对过的，是 2056、2057、2058、2089 和 2097 这五年。</sub>
-
-</details>
-
-<details>
 <summary><b>Chatuino</b>：在终端里看 Twitch 聊天，julez 从 2023 年 6 月写起</summary>
 <br>
 
@@ -1018,6 +1020,36 @@ Twitch 是看直播的网站，观众一边看，一边聊天。Chatuino 让习�
 
 合并请求 [#227](https://github.com/orbitalquark/scintillua/pull/227) · [#228](https://github.com/orbitalquark/scintillua/pull/228)<br>
 <sub>只对照了程序认出来的结果，没有在 Textadept 这样的编辑器里打开看过。Ruby 里也有类似的问题，这次没有动。</sub>
+
+</details>
+
+<details>
+<summary><b>screenshoter</b>：把网页截成图片的服务，mingalevme 从 2018 年 5 月写起</summary>
+<br>
+
+给它一个网址，就还你一张网页的截图。screenshoter 把浏览器装进 Docker 里，别的程序发一个请求就能用。mingalevme 从 2018 年 5 月写起，2026 年 12 月还在更新。
+
+README 里有一段话，说[想了很多办法防止内存泄漏](https://github.com/mingalevme/screenshoter#readme)，可是跑得久了，占用的内存还是稳不下来，唯一可行的办法是隔一段时间重启一次。
+
+我先接连截了 800 张图，没有重现出来。再顺着代码一步一步地看，找到一个会漏的地方。每次截图，都会先在浏览器里开一块单独的空间，再去打开网页。如果网页没能打开，程序就直接返回了，那块空间没有关。我让它连着失败 24 次，就留下了 24 块，后面截图成功了也不会清掉。现在每一次都会关好。
+
+合并请求 [#59](https://github.com/mingalevme/screenshoter/pull/59)<br>
+<sub>这是我能重现的一处，是不是内存一直往上涨的原因，还说不准，所以没有动定时重启。</sub>
+
+</details>
+
+<details>
+<summary><b>Mutaml</b>：检查测试靠不靠得住的 OCaml 工具，Jan Midtgaard 从 2021 年 10 月写起</summary>
+<br>
+
+测试全都通过了，代码就没有问题了吗？Mutaml 会故意把代码改坏一点，比如把加号换成减号，再跑一遍测试。要是测试还能通过，就说明那里没有测到。大多数提交都是 Jan Midtgaard 自己的。2024 年 Jan 说，这是用晚上和周末的时间做的个人项目。
+
+2023 年 7 月，[有人来问](https://github.com/jmid/mutaml/issues/16)，它和构建工具 Dune 一起用的时候，还有哪些不顺的地方。Jan 说，改了哪些代码是记在另外的文件里的，Dune 不认得这些文件，再构建一次就会删掉。当时时间有限，只好先定下一套步骤，要照着做才行。2024 年又写道，应该有更好的办法，欢迎大家出主意。
+
+我照着试的时候发现，有一样东西 Dune 一直会留着，就是改过以后的那份代码。于是加了一个选项，打开以后，记录就写在那份代码里面，代码在，记录就在。再构建一次，或者只改其中一个文件，都可以接着用，不用全部清掉重来。
+
+合并请求 [#55](https://github.com/jmid/mutaml/pull/55)<br>
+<sub>要自己打开这个选项，再把要检查的文件一个个列出来，漏写的不会检查。原来的用法没有变。</sub>
 
 </details>
 
@@ -1050,11 +1082,11 @@ Twitch 是看直播的网站，观众一边看，一边聊天。Chatuino 让习�
 - [banjiang #6](https://github.com/13111655587xl-jpg/banjiang/pull/6)：换上客户的正式文件时，会清掉这一层以前调过的颜色。已经存好的旧工程不会动，只在印前检查时提醒。
 - [whitespace-format #86](https://github.com/DavidPal/whitespace-format/pull/86)：要检查的文件不存在时，退出码从 0 变成 2。如果自动检查的命令里留着旧文件名，更新以后会报错。
 - [OMS Platform #312](https://github.com/rickyxu83/OMS-Platform/pull/312)：打开预览时，没保存的内容会暂时留在网页的内存里。登录的人、单据版本、审批步骤或者权限变了，就不会再用。
-- [lunar-python #44](https://github.com/6tail/lunar-python/pull/44)：只为 2057 年 9 月 29 日这一天写了一条校正，依据是香港天文台现在的历表。以后历表如果再改，这里也要跟着改。
 - [Chatuino #137](https://github.com/julez-dev/chatuino/pull/137)：把图片转成 Sixel 要用到一个新的依赖 bitset。我核对过，go.sum 里的校验值与 Go 官方的记录一致。
 - [typst-wordometer #22](https://github.com/Jollywatt/typst-wordometer/pull/22)：打开新的数法以后，文章里会多出看不见的记号，可能影响字与字的间距，用程序读取文章里的数据时也会看到它们。不打开就没有变化。
 - [ftExtra #122](https://github.com/atusy/ftExtra/pull/122)：要自己打开才会用到，不打开就没有变化。打开以后，表格里先放的是记号，自动算出来的列宽会偏大，放文献的那几列最好定一个固定的宽度。
 - [Keyb #62](https://github.com/ZevEisenberg/Keyb/pull/62)：改了 Xcode 的构建设置，打包时用的 Info.plist 换成了每次临时生成的一份，原来的文件不会动。别的脚本如果在同一次构建里直接读 `CURRENT_PROJECT_VERSION`，读到的可能还是旧编号。
+- [Mutaml #55](https://github.com/jmid/mutaml/pull/55)：新的 `--pp` 会读取 Dune 生成的二进制文件。请只用自己构建出来的，不要拿来路不明的文件给它读。
 
 <details>
 <summary><b>按条目列出的清单</b></summary>
@@ -1065,7 +1097,6 @@ Twitch 是看直播的网站，观众一边看，一边聊天。Chatuino 让习�
 | [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | 长篇小说调一次字号或行距，要等好几秒；自己拷进去的书，书架上的进度不对 | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16)（已合并） |
 | [banjiang](https://github.com/13111655587xl-jpg/banjiang) | 去掉重复图案时会擦出缺口；尺寸够了仍提示分辨率不足；隐藏的文字影响对齐评分 | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)（已合并） |
 |  | 换上正式的商标会变色，重排后色块间露白线，金线框在两种文件里不一样高，印前检查有三处不准 | [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6) |
-| [6tail/lunar-python](https://github.com/6tail/lunar-python) | 2057 年农历九月初一算晚了一天，整个月的日期都差一天 | [#44](https://github.com/6tail/lunar-python/pull/44) |
 | [An7ar35/ctune](https://github.com/An7ar35/ctune) | 只有英文界面，按标签时的点击范围在中文下偏宽 | [#41](https://github.com/An7ar35/ctune/pull/41) |
 | [Caleb9/syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | 相册里的视频只显示一张封面 | [#44](https://github.com/Caleb9/syno-photo-frame/pull/44) |
 | [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上 `--exclude` 认不出反斜杠路径，该跳过的文件也被改了 | [#75](https://github.com/DavidPal/whitespace-format/pull/75) |
@@ -1112,12 +1143,15 @@ Twitch 是看直播的网站，观众一边看，一边聊天。Chatuino 让习�
 | [Jaymon/datatypes](https://github.com/Jaymon/datatypes) | 让命令的结果显示在屏幕上时崩溃，另修两处相关问题 | [#151](https://github.com/Jaymon/datatypes/pull/151) |
 |  | 在 Python 3.13 上无法导入 | [#152](https://github.com/Jaymon/datatypes/pull/152) |
 | [Jollywatt/typst-wordometer](https://github.com/Jollywatt/typst-wordometer) | 显示出来的词数变了，数出来的却没有变 | [#22](https://github.com/Jollywatt/typst-wordometer/pull/22) |
+| [jmid/mutaml](https://github.com/jmid/mutaml) | 和 Dune 一起用时，再构建一次，改动的记录就没了 | [#55](https://github.com/jmid/mutaml/pull/55) |
 | [julez-dev/chatuino](https://github.com/julez-dev/chatuino) | 很多终端里看不到表情图片，想加上 Sixel | [#137](https://github.com/julez-dev/chatuino/pull/137) |
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | 算出的目录大小比实际占用的大 | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | 管理员停用的节点会被程序重新启用 | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
+| [jverzani/AMRVW.jl](https://github.com/jverzani/AMRVW.jl) | 换成精度更高的数以后，算出来的根是错的 | [#39](https://github.com/jverzani/AMRVW.jl/pull/39) |
 | [leod/posh](https://github.com/leod/posh) | 把一组数据放进另一组，就编译不过 | [#205](https://github.com/leod/posh/pull/205) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | 部分动画没有导出，另修几处导出时的崩溃 | [#7](https://github.com/lifelandman/omUlette/pull/7) |
 | [miaotony/NUAA_ClassSchedule](https://github.com/miaotony/NUAA_ClassSchedule) | 连着上三节的课，在日历里变成两条；周次一个一个列出来 | [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49) |
+| [mingalevme/screenshoter](https://github.com/mingalevme/screenshoter) | 网页没能打开时，浏览器里开的那块空间没有关 | [#59](https://github.com/mingalevme/screenshoter/pull/59) |
 | [moritzshore/rswap](https://github.com/moritzshore/rswap) | 路径超过 32 个字节时，模型找不到输入文件 | [#56](https://github.com/moritzshore/rswap/pull/56) |
 | [mrtryhard/qt-ts-tools](https://github.com/mrtryhard/qt-ts-tools) | 排序后，相对位置指向错误的文件或行号；另修排序时的崩溃 | [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366) |
 | [ndsev/zserio-cpp17](https://github.com/ndsev/zserio-cpp17) | 日志里有不成对的方括号时，后面的警告被漏掉 | [#157](https://github.com/ndsev/zserio-cpp17/pull/157) |

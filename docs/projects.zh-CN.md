@@ -12,10 +12,10 @@
 
 ## 已经提交的
 
-60 个项目，96 份合并请求，其中 11 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+62 个项目，98 份合并请求，其中 11 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
 
 <details>
-<summary><b>展开 60 个项目</b></summary>
+<summary><b>展开 62 个项目</b></summary>
 <br>
 
 | 项目 | 原来的问题 |
@@ -68,7 +68,6 @@
 | [VividMark](https://github.com/scottli139/vividmark) | 缺一套打开、修改、保存的完整测试 [#3](https://github.com/scottli139/vividmark/issues/3)<br><sub>合并请求 [#15](https://github.com/scottli139/vividmark/pull/15)</sub> |
 | [矩媒 MatrixMedia](https://github.com/hanliang97/MatrixMedia) | 发布记录里混进一行坏的，整个查询都会停下<br><sub>合并请求 [#237](https://github.com/hanliang97/MatrixMedia/pull/237)</sub> |
 | [Locus Earth](https://github.com/ZhuNemo/locus-earth) | 手机上一直缩小，地球会从画面里消失 [#1](https://github.com/ZhuNemo/locus-earth/issues/1)<br><sub>合并请求 [#8](https://github.com/ZhuNemo/locus-earth/pull/8)</sub> |
-| [lunar-python](https://github.com/6tail/lunar-python) | 2057 年农历九月的日期差一天 [#17](https://github.com/6tail/lunar-python/issues/17)<br><sub>合并请求 [#44](https://github.com/6tail/lunar-python/pull/44)</sub> |
 | [OMS Platform](https://github.com/rickyxu83/OMS-Platform) | 填单时看一眼预览，回来以后没保存的内容就没了 [#128](https://github.com/rickyxu83/OMS-Platform/issues/128)<br><sub>合并请求 [#312](https://github.com/rickyxu83/OMS-Platform/pull/312)</sub> |
 | [zot-tool](https://github.com/zzeitt/zot-tool) | 上传论文时，旁边的同名压缩包会被覆盖或删掉。试另一个问题时碰见的 [#11](https://github.com/zzeitt/zot-tool/issues/11)<br><sub>合并请求 [#42](https://github.com/zzeitt/zot-tool/pull/42)</sub> |
 | [Chatuino](https://github.com/julez-dev/chatuino) | 一行字里放进 Sixel 图片以后，排不整齐 [#84](https://github.com/julez-dev/chatuino/issues/84)<br><sub>合并请求 [#137](https://github.com/julez-dev/chatuino/pull/137)</sub> |
@@ -80,6 +79,9 @@
 | [迷宫勇者](https://github.com/Yj1024-dot/-) | 希望有人指出代码里的错误。拿到钥匙再回到出口，门不见了；踩到陷阱，血量直接变成了伤害的数字<br><sub>合并请求 [#2](https://github.com/Yj1024-dot/-/pull/2)</sub> |
 | [PonieScript](https://github.com/HoneyPony/poniescript) | 变量要用到后面一个类里的值时，推断不出类型 [#61](https://github.com/HoneyPony/poniescript/issues/61)<br><sub>合并请求 [#73](https://github.com/HoneyPony/poniescript/pull/73)</sub> |
 | [posh](https://github.com/leod/posh) | 把一组数据放进另一组，就编译不过 [#195](https://github.com/leod/posh/issues/195)<br><sub>合并请求 [#205](https://github.com/leod/posh/pull/205)</sub> |
+| [AMRVW.jl](https://github.com/jverzani/AMRVW.jl) | 换成精度更高的数以后，算出来的根是错的 [#7](https://github.com/jverzani/AMRVW.jl/issues/7)<br><sub>合并请求 [#39](https://github.com/jverzani/AMRVW.jl/pull/39)</sub> |
+| [screenshoter](https://github.com/mingalevme/screenshoter) | README 里说，跑得久了内存就稳不住。找到了一处没有关掉的浏览器空间<br><sub>合并请求 [#59](https://github.com/mingalevme/screenshoter/pull/59)</sub> |
+| [Mutaml](https://github.com/jmid/mutaml) | 和 Dune 一起用时，再构建一次，改动的记录就没了 [#16](https://github.com/jmid/mutaml/issues/16)<br><sub>合并请求 [#55](https://github.com/jmid/mutaml/pull/55)</sub> |
 
 有些问题是测试时碰见的，有些是作者回信时提到的。一份合并请求有时会一起改几处，这里只算一份。
 
@@ -128,6 +130,7 @@
 | [z2kplus](https://github.com/kosak/z2kplus) [#54](https://github.com/kosak/z2kplus/issues/54) | 搜索的正确结果应该是什么，要由作者来定 |
 | [flowy](https://github.com/flowy-code/flowy) [#15](https://github.com/flowy-code/flowy/issues/15) | 可能是设计上的选择，要由作者来定 |
 | [stage-left](https://github.com/chris48s/stage-left) [#155](https://github.com/chris48s/stage-left/issues/155) | 报告的人已经写明了改法 |
+| [lunar-python](https://github.com/6tail/lunar-python) [#17](https://github.com/6tail/lunar-python/issues/17) | 我交过[一份修改](https://github.com/6tail/lunar-python/pull/44)，又自己撤回了。2057 年那个初一落在半夜零点前后几十秒，天文台也写明历表上的这一天可能差一天，不能说是程序算错了。同样的改法，作者之前就[讨论过](https://github.com/6tail/lunar-python/pull/35)，是我提交前漏看了 |
 
 还有几个项目的作者已经在用 AI 工具了，我就没有往下看，把时间先留给别的项目。
 

@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2010. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of January 1, 2027, this page covers 96 pull requests across 60 projects. Maintainers of nine projects have [written back](README.md#letters-back), and eight projects have merged eleven of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of January 1, 2027, this page covers 98 pull requests across 62 projects. Maintainers of ten projects have [written back](README.md#letters-back), and eight projects have merged eleven of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. One more I withdrew myself, and the reason is in [the project list](docs/projects.md#looked-at-and-left). “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -203,6 +203,21 @@ The hard part is that a table is finished before the numbering of the whole docu
 
 Pull request [#122](https://github.com/atusy/ftExtra/pull/122)<br>
 <sub>Works for web pages and Word documents made with R Markdown, with Pandoc 3 or later. I have not tried PDF or Quarto, and the numbers can’t be superscripts or links yet.</sub>
+
+</details>
+
+<details>
+<summary><b>AMRVW.jl</b>: finds the roots of polynomials in Julia, by John Verzani since November 2019</summary>
+<br>
+
+Where does a polynomial equal zero? Once the degree is high, it is hard to work out both quickly and accurately. AMRVW.jl uses a method published by a group of mathematicians. John Verzani started it in November 2019 and was still making it faster and fixing problems in October 2026.
+
+In December 2020 John [wrote down an odd result](https://github.com/jverzani/AMRVW.jl/issues/7). To keep more decimal places, the calculation was done with numbers from ArbNumerics, but the fifteen roots didn’t match those from two other tools, and the last three were all 0. The note said that it wasn’t clear why the two didn’t get along, and below it were the sixteen coefficients and the right answers.
+
+I ran the same example and first got an error. With that fixed it ran to the end, but the first root was still the wrong −3.813 from back then. Without the answers John had left, I might have stopped there. Then I tried something much simpler, x² − 3x + 2. The roots should be 1 and 2, and out came 1.5 and 1.333. One step looks at whether a number is positive or negative, and with these numbers it turned −1 into 0. Now all fifteen roots match.
+
+Pull request [#39](https://github.com/jverzani/AMRVW.jl/pull/39)<br>
+<sub>I used ArbNumerics 1.6.3. Which version was used back then, and which two errors had been fixed first, can no longer be found out.</sub>
 
 </details>
 
@@ -544,7 +559,7 @@ Pull request [#1](https://github.com/virdemon/epub-master/pull/1)<br>
 </details>
 
 <details>
-<summary><b>Keyb</b>: lets you type with one hand on a Mac, by Zev Eisenberg for more than six years</summary>
+<summary><a id="keyb"></a><b>Keyb</b>: lets you type with one hand on a Mac, by Zev Eisenberg for more than six years</summary>
 <br>
 
 You are holding a baby, and there is one hand left to type with. In the summer of 2020 Zev Eisenberg wrote Keyb. While you hold down the space bar, the two halves of the keyboard swap places, so one hand can reach every letter. It is free on the Mac App Store and was still being updated in December 2026.
@@ -552,6 +567,8 @@ You are holding a baby, and there is one hand left to type with. In the summer o
 Every new build is given a number. In October 2021 Zev [wrote down a problem](https://github.com/ZevEisenberg/Keyb/issues/22): the new number is only used the next time, and the current build still gets the old one. So before a real release, you have to build once for nothing. At the end Zev added that yes, this was a note to self. Five years later it was put on the plan for version 2.0.
 
 I followed the note and built twice, and sure enough, only the second one was right. By the time the new number has been worked out, Xcode has already read the old one. Now the number also goes straight into the file used for the current build, and once is enough.
+
+On January 1, 2027 Zev wrote back and first asked whether there was a human involved. Zev would rather move the numbering out of Xcode altogether and into fastlane, the tool used for releases, which would keep the Xcode side simpler. I answered that there is, and offered to redo the change that way. Now I am waiting to hear what Zev thinks.
 
 Pull request [#62](https://github.com/ZevEisenberg/Keyb/pull/62)<br>
 <sub>Tested on a Mac with a small project that uses Keyb’s settings. Both builds in a row had the right number. I did not run the full app or go through a real release.</sub>
@@ -975,21 +992,6 @@ Pull request [#15](https://github.com/scottli139/vividmark/pull/15)<br>
 </details>
 
 <details>
-<summary><b>lunar-python</b>: a library for the Chinese lunar calendar, looked after by 6tail since 2020</summary>
-<br>
-
-It works out lunar dates, solar terms, zodiac years and traditional festivals for other programs to show. 6tail started it in May 2020. It has more than 700 stars, and on December 30, 2026 6tail merged two more changes from other people.
-
-In August 2024 [a user asked](https://github.com/6tail/lunar-python/issues/17) whether the eighth lunar month of 2057 has 29 days or 30. A lunar month begins on the day when the moon and the sun line up. By the library’s own calculation, that moment comes some twenty seconds after midnight. With the smallest difference, the month begins a day earlier, and every date in it moves by a day. Over more than two years, several users brought calendars from observatories and a list of corrections. 6tail answered that the problem was clear by now, but not how to change this part of the code to fix it.
-
-I left the formula alone and only corrected this one date to match the calendar of the Hong Kong Observatory, with the source noted beside it. From 1901 to 2100, more than 70,000 days, only these thirty have changed. The Double Ninth Festival of 2057 is one of them. It used to come out as October 7 and is now October 6. The user had also asked about the sixth month of 2097. The current version already agrees with the calendar there, so I didn’t touch it.
-
-Pull request [#44](https://github.com/6tail/lunar-python/pull/44)<br>
-<sub>The five years checked day by day against the observatory’s calendar are 2056, 2057, 2058, 2089 and 2097.</sub>
-
-</details>
-
-<details>
 <summary><b>Chatuino</b>: Twitch chat in a terminal, by julez since June 2023</summary>
 <br>
 
@@ -1018,6 +1020,36 @@ The other one is in JavaScript. When [backticks sit inside other backticks](http
 
 Pull requests [#227](https://github.com/orbitalquark/scintillua/pull/227) · [#228](https://github.com/orbitalquark/scintillua/pull/228)<br>
 <sub>I only compared what the program recognizes, and have not looked at it in an editor such as Textadept. Ruby has a similar problem, which I left alone.</sub>
+
+</details>
+
+<details>
+<summary><b>screenshoter</b>: a service that turns web pages into pictures, by mingalevme since May 2018</summary>
+<br>
+
+Give it an address and it returns a picture of the page. screenshoter runs a browser inside Docker, and any other program can use it by sending a request. mingalevme started it in May 2018 and was still updating it in December 2026.
+
+The README says that [a lot has been tried to prevent memory leaks](https://github.com/mingalevme/screenshoter#readme), but that memory use still isn’t stable over long runs, and that the only workable answer is to restart it from time to time.
+
+I took 800 screenshots in a row first and couldn’t reproduce it. Then I followed the code step by step and found one place where something is left behind. For each screenshot the program opens a separate space in the browser and then opens the page in it. If the page could not be opened, it returned right away and never closed that space. I made it fail 24 times in a row, and 24 of them were left, even after later screenshots had worked. Now each one is closed.
+
+Pull request [#59](https://github.com/mingalevme/screenshoter/pull/59)<br>
+<sub>This is the one leak I could reproduce. I can’t say whether it is why memory keeps growing, so I left the scheduled restart alone.</sub>
+
+</details>
+
+<details>
+<summary><b>Mutaml</b>: checks how good your tests are in OCaml, by Jan Midtgaard since October 2021</summary>
+<br>
+
+If all the tests pass, is the code all right? Mutaml breaks your code a little on purpose, for example by turning a plus into a minus, and runs the tests again. If they still pass, that spot isn’t really tested. Most of the commits are Jan Midtgaard’s own. In 2024 Jan described it as a private project for nights and weekends.
+
+In July 2023 [someone asked](https://github.com/jmid/mutaml/issues/16) what was still getting in the way when it is used with the build tool Dune. Jan explained that the list of changes is kept in separate files. Dune doesn’t know about them, so they are deleted the next time you build. Time had been short, so it was settled as a set of steps that have to be followed exactly. In 2024 Jan added that there was probably a better way and that ideas were welcome.
+
+When I tried it, I noticed that there was one thing Dune always kept, the changed copy of the code. So I added an option that puts the list inside that copy. As long as the code is there, so is the list. You can build again, or change just one file, and carry on without clearing everything first.
+
+Pull request [#55](https://github.com/jmid/mutaml/pull/55)<br>
+<sub>You have to turn the option on and then name each file you want to check. A file you leave out won’t be checked. The old way of using it is unchanged.</sub>
 
 </details>
 
@@ -1050,11 +1082,11 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 - [banjiang #6](https://github.com/13111655587xl-jpg/banjiang/pull/6): when a customer’s final file is added, any color change made to that layer earlier is cleared. Projects that were already saved are not changed, they only get a warning in the check before printing.
 - [whitespace-format #86](https://github.com/DavidPal/whitespace-format/pull/86): the exit code is now 2 instead of 0 when a file to check doesn’t exist. If an automatic check still lists an old file name, it will fail after the update.
 - [OMS Platform #312](https://github.com/rickyxu83/OMS-Platform/pull/312): while the preview is open, unsaved changes are kept in the memory of the page. They are not used if the user, the version, the approval step or the permissions have changed.
-- [lunar-python #44](https://github.com/6tail/lunar-python/pull/44): adds a correction for a single date, September 29, 2057, based on the current calendar of the Hong Kong Observatory. If that calendar changes again, this has to change with it.
 - [Chatuino #137](https://github.com/julez-dev/chatuino/pull/137): turning pictures into Sixel needs one new dependency, bitset. I checked that its checksum in go.sum matches the official Go record.
 - [typst-wordometer #22](https://github.com/Jollywatt/typst-wordometer/pull/22): the new way of counting puts invisible marks in the document. They can affect spacing, and programs that read data from the document will see them. Nothing changes unless you turn it on.
 - [ftExtra #122](https://github.com/atusy/ftExtra/pull/122) only takes effect when you turn it on. With it, tables hold placeholders at first, so automatic column widths come out too wide. It is best to give the columns with references a fixed width.
 - [Keyb #62](https://github.com/ZevEisenberg/Keyb/pull/62) changes the Xcode build settings. The app is now built with a temporary copy of Info.plist that is made each time, and the original is left alone. Another script that reads `CURRENT_PROJECT_VERSION` directly during the same build may still see the old number.
+- [Mutaml #55](https://github.com/jmid/mutaml/pull/55): the new `--pp` option reads binary files made by Dune. Please only give it files from your own build, never ones you don’t trust.
 
 <details>
 <summary><b>The same fixes as a list</b></summary>
@@ -1065,7 +1097,6 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size or line spacing took seconds; the shelf showed the wrong progress for books copied over by hand | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) (merged) |
 | [banjiang](https://github.com/13111655587xl-jpg/banjiang) | Removing duplicates left holes; a correct size was reported as too low in resolution; hidden text changed the alignment score | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged) |
 |  | A newly supplied logo changed color, white lines appeared between blocks of color, a frame had different heights in two files, and three checks before printing were wrong | [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6) |
-| [6tail/lunar-python](https://github.com/6tail/lunar-python) | The ninth lunar month of 2057 began a day late, so the whole month was off by one | [#44](https://github.com/6tail/lunar-python/pull/44) |
 | [An7ar35/ctune](https://github.com/An7ar35/ctune) | The interface was only in English, and tabs with Chinese labels had too wide a click area | [#41](https://github.com/An7ar35/ctune/pull/41) |
 | [Caleb9/syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | Videos in the album were only shown as a still picture | [#44](https://github.com/Caleb9/syno-photo-frame/pull/44) |
 | [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | On Windows, `--exclude` did not match paths with backslashes, so excluded files were still changed | [#75](https://github.com/DavidPal/whitespace-format/pull/75) |
@@ -1112,12 +1143,15 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [Jaymon/datatypes](https://github.com/Jaymon/datatypes) | Crash when a command’s output goes to the screen, and two related problems | [#151](https://github.com/Jaymon/datatypes/pull/151) |
 |  | Could not be imported on Python 3.13 | [#152](https://github.com/Jaymon/datatypes/pull/152) |
 | [Jollywatt/typst-wordometer](https://github.com/Jollywatt/typst-wordometer) | The count stayed the same when a rule changed how many words were shown | [#22](https://github.com/Jollywatt/typst-wordometer/pull/22) |
+| [jmid/mutaml](https://github.com/jmid/mutaml) | With Dune, the list of changes was lost the next time you built | [#55](https://github.com/jmid/mutaml/pull/55) |
 | [julez-dev/chatuino](https://github.com/julez-dev/chatuino) | Emotes could not be shown as pictures in many terminals, and Sixel was wanted | [#137](https://github.com/julez-dev/chatuino/pull/137) |
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | The reported directory size was larger than the space actually used | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | Nodes cordoned by an administrator were made schedulable again | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
+| [jverzani/AMRVW.jl](https://github.com/jverzani/AMRVW.jl) | With higher-precision numbers, the roots came out wrong | [#39](https://github.com/jverzani/AMRVW.jl/pull/39) |
 | [leod/posh](https://github.com/leod/posh) | Code with one group of inputs inside another did not compile | [#205](https://github.com/leod/posh/pull/205) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | Some animations were not exported, plus several crashes during export | [#7](https://github.com/lifelandman/omUlette/pull/7) |
 | [miaotony/NUAA_ClassSchedule](https://github.com/miaotony/NUAA_ClassSchedule) | Three periods in a row became two calendar events, and weeks were listed one by one | [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49) |
+| [mingalevme/screenshoter](https://github.com/mingalevme/screenshoter) | When a page could not be opened, the space opened for it in the browser was never closed | [#59](https://github.com/mingalevme/screenshoter/pull/59) |
 | [moritzshore/rswap](https://github.com/moritzshore/rswap) | With paths longer than 32 bytes, the model could not find its input file | [#56](https://github.com/moritzshore/rswap/pull/56) |
 | [mrtryhard/qt-ts-tools](https://github.com/mrtryhard/qt-ts-tools) | Relative locations pointed to the wrong file or line after sorting, plus a crash in `sort` | [#366](https://github.com/mrtryhard/qt-ts-tools/pull/366) |
 | [ndsev/zserio-cpp17](https://github.com/ndsev/zserio-cpp17) | Warnings were missed after an unbalanced square bracket in the log | [#157](https://github.com/ndsev/zserio-cpp17/pull/157) |

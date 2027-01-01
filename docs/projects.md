@@ -12,10 +12,10 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 
 ## Sent
 
-96 pull requests in 60 projects, 11 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
+98 pull requests in 62 projects, 11 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
 
 <details>
-<summary><b>Show the 60 projects</b></summary>
+<summary><b>Show the 62 projects</b></summary>
 <br>
 
 | Project | The problem |
@@ -68,7 +68,6 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 | [VividMark](https://github.com/scottli139/vividmark) | Tests for opening, editing and saving a file were missing [#3](https://github.com/scottli139/vividmark/issues/3)<br><sub>Pull request [#15](https://github.com/scottli139/vividmark/pull/15)</sub> |
 | [MatrixMedia](https://github.com/hanliang97/MatrixMedia) | One bad row in the publishing history stopped the whole search<br><sub>Pull request [#237](https://github.com/hanliang97/MatrixMedia/pull/237)</sub> |
 | [Locus Earth](https://github.com/ZhuNemo/locus-earth) | On a phone, the globe vanishes when you keep zooming out [#1](https://github.com/ZhuNemo/locus-earth/issues/1)<br><sub>Pull request [#8](https://github.com/ZhuNemo/locus-earth/pull/8)</sub> |
-| [lunar-python](https://github.com/6tail/lunar-python) | The dates of the ninth lunar month of 2057 are off by one [#17](https://github.com/6tail/lunar-python/issues/17)<br><sub>Pull request [#44](https://github.com/6tail/lunar-python/pull/44)</sub> |
 | [OMS Platform](https://github.com/rickyxu83/OMS-Platform) | Unsaved changes in a form are lost after a look at the preview [#128](https://github.com/rickyxu83/OMS-Platform/issues/128)<br><sub>Pull request [#312](https://github.com/rickyxu83/OMS-Platform/pull/312)</sub> |
 | [zot-tool](https://github.com/zzeitt/zot-tool) | Uploading a paper overwrites or deletes a zip file with the same name next to it. Found while trying another problem [#11](https://github.com/zzeitt/zot-tool/issues/11)<br><sub>Pull request [#42](https://github.com/zzeitt/zot-tool/pull/42)</sub> |
 | [Chatuino](https://github.com/julez-dev/chatuino) | A line with a Sixel picture in it does not come out right [#84](https://github.com/julez-dev/chatuino/issues/84)<br><sub>Pull request [#137](https://github.com/julez-dev/chatuino/pull/137)</sub> |
@@ -80,6 +79,9 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 | [Maze Hero (迷宫勇者)](https://github.com/Yj1024-dot/-) | The author asked for mistakes in the code to be pointed out. The door is gone when you come back with the key, and a trap sets the health to its damage<br><sub>Pull request [#2](https://github.com/Yj1024-dot/-/pull/2)</sub> |
 | [PonieScript](https://github.com/HoneyPony/poniescript) | The type of a variable cannot be worked out when it uses a value from a class further down [#61](https://github.com/HoneyPony/poniescript/issues/61)<br><sub>Pull request [#73](https://github.com/HoneyPony/poniescript/pull/73)</sub> |
 | [posh](https://github.com/leod/posh) | Code with one group of inputs inside another does not compile [#195](https://github.com/leod/posh/issues/195)<br><sub>Pull request [#205](https://github.com/leod/posh/pull/205)</sub> |
+| [AMRVW.jl](https://github.com/jverzani/AMRVW.jl) | With higher-precision numbers, the roots come out wrong [#7](https://github.com/jverzani/AMRVW.jl/issues/7)<br><sub>Pull request [#39](https://github.com/jverzani/AMRVW.jl/pull/39)</sub> |
+| [screenshoter](https://github.com/mingalevme/screenshoter) | The README says that memory use isn’t stable over long runs. Found one place where browser space was never closed<br><sub>Pull request [#59](https://github.com/mingalevme/screenshoter/pull/59)</sub> |
+| [Mutaml](https://github.com/jmid/mutaml) | With Dune, the list of changes is lost the next time you build [#16](https://github.com/jmid/mutaml/issues/16)<br><sub>Pull request [#55](https://github.com/jmid/mutaml/pull/55)</sub> |
 
 Some problems turned up in testing, others in a reply from a maintainer. A pull request counts once, even when it fixes several things.
 
@@ -128,6 +130,7 @@ If you happen to have it and would like to try, you can describe what you see in
 | [z2kplus](https://github.com/kosak/z2kplus) [#54](https://github.com/kosak/z2kplus/issues/54) | What the search should return is for the author to decide |
 | [flowy](https://github.com/flowy-code/flowy) [#15](https://github.com/flowy-code/flowy/issues/15) | It may be a design choice, which is for the authors to decide |
 | [stage-left](https://github.com/chris48s/stage-left) [#155](https://github.com/chris48s/stage-left/issues/155) | The person who reported it has already described the fix |
+| [lunar-python](https://github.com/6tail/lunar-python) [#17](https://github.com/6tail/lunar-python/issues/17) | I sent [a change](https://github.com/6tail/lunar-python/pull/44) and then withdrew it. The lunar month in question, in 2057, begins within seconds of midnight, and the observatory itself says that its calendar may be off by a day there, so the program can’t be called wrong. The author had already [discussed the same change](https://github.com/6tail/lunar-python/pull/35), and I had missed that |
 
 In a few other projects the authors already work with AI tools, so I did not look further and kept the time for others.
 
