@@ -1,0 +1,4 @@
+interface:
+  display_name: "余力 · 开源互助"
+  short_description: "核实作者的求助，做小而可验证的修复，跑完检查再交给作者"
+  default_prompt: "请用 $overplus 先核对余力的在途项目和作者回复，再按我的要求继续。未经授权不对外操作。"

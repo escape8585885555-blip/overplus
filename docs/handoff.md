@@ -8,6 +8,12 @@ If you would also like to help a maintainer with a bug that has been waiting, yo
 
 Overplus is not looking for volunteers yet. You don't need to tell me that you are using this, and please don't sign your work as Overplus. The pull request is yours, sent from your own account, and you are the one who answers the maintainer.
 
+## Using Codex
+
+Open a local checkout of this repository in Codex and start a new conversation. Type `$overplus` to select the [Overplus skill](../.agents/skills/overplus/SKILL.md) (in Chinese). You can also ask in English.
+
+> $overplus Find two projects whose maintainers have asked for help and still work on the code. Show me their requests, check whether someone has picked them up, and explain how you would reproduce each problem. Keep this read-only.
+
 ## Before you start
 
 - Set up somewhere isolated, such as a virtual machine, a container or a cloud environment, without your own files, passwords, wallets or browser logins in it. A repository you don't know may contain malicious code.
