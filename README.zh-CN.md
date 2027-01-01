@@ -1,4 +1,6 @@
-<p align="right"><a href="README.md">English</a></p>
+<p align="center">
+  <a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-en-dark.svg"><img src="assets/lang-en-light.svg" alt="Switch to English" width="251" height="48"></picture></a>
+</p>
 
 <p align="center">
   <picture>

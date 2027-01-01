@@ -1,4 +1,6 @@
-<p align="right"><a href="README.zh-CN.md">中文</a></p>
+<p align="center">
+  <a href="README.zh-CN.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lang-zh-dark.svg"><img src="assets/lang-zh-light.svg" alt="切换到中文" width="207" height="48"></picture></a>
+</p>
 
 <p align="center">
   <picture>
