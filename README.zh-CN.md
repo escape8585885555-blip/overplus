@@ -60,11 +60,11 @@ Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上�
 
 <p><img src="assets/letters.svg" width="100%" alt="傍晚，两座小屋之间拉着一根绳子，晾着六封信，提灯的人站在下面抬头看，一只小鸟又衔来一封"></p>
 
-有八个项目的作者给我回了话，七个项目合并了十份修改。愿意花时间看一个陌生人写的代码，还认真地回上几句，我很感激。
+有九个项目的作者给我回了话，七个项目合并了十份修改。愿意花时间看一个陌生人写的代码，还认真地回上几句，我很感激。
 
 [novel-look-ts](FIXES.zh-CN.md#novel-look-ts) 是在 VS Code 里看小说的插件，ytx222 写了五年多。我先送去一处很小的修改，ytx222 收下了，[回信说](https://github.com/ytx222/novel-look-ts/pull/3)没想到都 2026 年了，还能有 AI 关注自己的项目，很感谢，要是能有更有价值的提交就更好了。我回说，其实是有真人在关注的，AI 是我找来的帮手。
 
-[LotusRpc](FIXES.zh-CN.md#lotusrpc)、[prettierd](FIXES.zh-CN.md#prettierd)、[jparse](FIXES.zh-CN.md#jparse)、[whitespace-format](FIXES.zh-CN.md#whitespace-format)、[getActualClientRect](FIXES.zh-CN.md#getactualclientrect)、[qt-ts-tools](FIXES.zh-CN.md#qt-ts-tools) 和[版匠](FIXES.zh-CN.md#banjiang) 的作者也回了信。有的教我怎样提前把检查跑一遍，有的当天就合并了，有的说要过几个星期才有空。都不着急，慢慢来就好。
+[LotusRpc](FIXES.zh-CN.md#lotusrpc)、[prettierd](FIXES.zh-CN.md#prettierd)、[jparse](FIXES.zh-CN.md#jparse)、[whitespace-format](FIXES.zh-CN.md#whitespace-format)、[getActualClientRect](FIXES.zh-CN.md#getactualclientrect)、[qt-ts-tools](FIXES.zh-CN.md#qt-ts-tools)、[t10-novel-reader](FIXES.zh-CN.md#t10-novel-reader) 和[版匠](FIXES.zh-CN.md#banjiang) 的作者也回了信。有的教我怎样提前把检查跑一遍，有的看出了我的测试里的漏洞，有的当天就合并了，有的说要过几个星期才有空。都不着急，慢慢来就好。
 
 <br>
 
@@ -72,7 +72,7 @@ Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上�
 
 <p align="center"><a href="FIXES.zh-CN.md#board-score-hub"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-score-zh-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-score-zh-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-score-zh-dark.svg"><img src="assets/story-score-zh-light.svg" width="33.3%" alt="计分表上不见的12 分。总分写着 39，加起来却只有 27。"></picture></a><a href="FIXES.zh-CN.md#syno-photo-frame"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-album-zh-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-album-zh-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-album-zh-dark.svg"><img src="assets/story-album-zh-light.svg" width="33.3%" alt="相册里的小视频，也想动起来。Piotr 试到一半先放下，留着等懂的人来。"></picture></a><a href="FIXES.zh-CN.md#nuaa-classschedule"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-timetable-zh-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-timetable-zh-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-timetable-zh-dark.svg"><img src="assets/story-timetable-zh-light.svg" width="33.3%" alt="七年前写给自己的一句话。“最好再提个PR呀！”就这样留到了今年。"></picture></a><a href="FIXES.zh-CN.md#t10-novel-reader"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-pen-zh-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-pen-zh-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-pen-zh-dark.svg"><img src="assets/story-pen-zh-light.svg" width="33.3%" alt="在查单词的笔上看小说。一本近百万字的书，换个字号要等好几秒。"></picture></a><a href="FIXES.zh-CN.md#trains-tweaks"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-pigs-zh-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-pigs-zh-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-pigs-zh-dark.svg"><img src="assets/story-pigs-zh-light.svg" width="33.3%" alt="点名的时候，总会漏掉几只猪。一边点名一边划掉，数着数着就乱了。"></picture></a><a href="FIXES.zh-CN.md#ith2ome"><picture><source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/story-news-zh-dark-m.svg" width="700"><source media="(max-width: 767px)" srcset="assets/story-news-zh-light-m.svg" width="700"><source media="(prefers-color-scheme: dark)" srcset="assets/story-news-zh-dark.svg"><img src="assets/story-news-zh-light.svg" width="33.3%" alt="划水时少掉的一篇新闻。网有点慢，多点了一下“加载更多”。"></picture></a></p>
 
-截至 2027 年 1 月 1 日，[修复记录](FIXES.zh-CN.md)里有 53 个项目、89 份修改，每个项目的来历、作者当时遇到了什么、后来怎么修的，都写在那里。还没动手的，还有看过以后放下的，在[项目清单](docs/projects.zh-CN.md)里。
+截至 2027 年 1 月 1 日，[修复记录](FIXES.zh-CN.md)里有 55 个项目、91 份修改，每个项目的来历、作者当时遇到了什么、后来怎么修的，都写在那里。还没动手的，还有看过以后放下的，在[项目清单](docs/projects.zh-CN.md)里。
 
 <br>
 
@@ -87,7 +87,7 @@ Anthropic、OpenAI、Google 没有公开他们的模型，有安全和保密上�
   </picture>
 </p>
 
-修复大多是用 Claude Opus 5.6 写的，有 36 份用到了 GPT 6.3 Astra。第四步也是 AI 做的，目前没有别的人复核，测试也不可能覆盖所有情况，所以合并之前请你自己再看一遍。每一步查什么、哪些还没做到，写在[安全检查](docs/safety.zh-CN.md)里。
+修复大多是用 Claude Opus 5.6 写的，有 38 份用到了 GPT 6.3 Astra。第四步也是 AI 做的，目前没有别的人复核，测试也不可能覆盖所有情况，所以合并之前请你自己再看一遍。每一步查什么、哪些还没做到，写在[安全检查](docs/safety.zh-CN.md)里。
 
 <br>
 

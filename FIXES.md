@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2010. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of January 1, 2027, this page covers 89 pull requests across 53 projects. Maintainers of eight projects have [written back](README.md#letters-back), and seven projects have merged ten of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of January 1, 2027, this page covers 91 pull requests across 55 projects. Maintainers of nine projects have [written back](README.md#letters-back), and seven projects have merged ten of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -173,6 +173,21 @@ Before uploading, the program packs the file, and the name it used was the name 
 
 Pull request [#42](https://github.com/zzeitt/zot-tool/pull/42)<br>
 <sub>The files were really read and written. The answers from Zotero and the storage server were simulated, not from a real account.</sub>
+
+</details>
+
+<details>
+<summary><b>typst-wordometer</b>: counts the words in a document, looked after by Jollywatt since January 2024</summary>
+<br>
+
+Typst is a tool for laying out papers and other documents. With typst-wordometer you can count the words in yours and even print the number in the text, which helps when there is a limit to keep. Most of the commits are Jollywatt’s own.
+
+In March 2024 [a user noticed](https://github.com/Jollywatt/typst-wordometer/issues/2) that when a rule makes one word appear as two, the count doesn’t change. Jollywatt answered that there was no known way to fix it. The extra words only appear while the page is being laid out, and by then the counting is already done. Perhaps a future version of Typst would make it possible. Later someone else asked why an abstract made by another package wasn’t counted at all.
+
+This adds a new way of counting, which you have to turn on. During the first layout pass it puts an invisible mark after every word that is shown, and in the next pass it counts the marks. In the user’s example there are nine words on the page, including the number at the end. It used to say 5 and now says 9. The abstract used to count as 0 and now comes to 11 with its heading.
+
+Pull request [#22](https://github.com/Jollywatt/typst-wordometer/pull/22)<br>
+<sub>Best tried on short passages first, such as an abstract. A single paragraph of 2,000 words gave an error.</sub>
 
 </details>
 
@@ -431,6 +446,8 @@ On the day it was published, 123wzx515 also wrote down what could still be bette
 
 Each change used to read the whole book again and split it into lines again. But when only the line spacing changes, every line keeps the same words, so new page breaks are enough. A new font size needs new lines, but not another read of the file. With a test book of about the same length, on a computer, changing the font size went from 421 to 27 milliseconds, and the line spacing from 409 to just over 1. Every page has the same text as before, and the sentence you were reading is still in front of you.
 
+On January 1, 2027 123wzx515 wrote back, having run the tests on a Windows computer too, and had spotted a gap: every layout went through the same code for breaking lines, so a mistake there would not show up. That was true. I added pages laid out by the old version to compare with, and then found two older problems. When a new layout failed, the font size had already been changed. And for books copied over by hand, going back to the shelf halfway through showed 24%. Both are fixed. 123wzx515 will look for someone with a T10 to try it on the pen.
+
 Pull request [#16](https://github.com/123wzx515/t10-novel-reader/pull/16)<br>
 <sub>Measured on a Linux computer. I have not tried it on a real T10, so I do not know how much faster it is on the pen.</sub>
 
@@ -491,6 +508,21 @@ Now what you typed is still there when you come back, with the reminder that it 
 
 Pull request [#312](https://github.com/rickyxu83/OMS-Platform/pull/312)<br>
 <sub>I tested how the form behaves and that the project still builds. I have not logged in to a real system and gone through the whole process.</sub>
+
+</details>
+
+<details>
+<summary><b>EPUB Master</b>: slims down e-books full of pictures, published by virdemon in November 2026</summary>
+<br>
+
+A novel with many illustrations can take up hundreds of megabytes, often with the same picture again and again. EPUB Master makes the file smaller, removes the repeated pictures and tidies the layout, all on your own computer or phone, with nothing uploaded. In the README virdemon writes about not knowing how to program at all, and being driven to this by one book. It was made with the help of AI, tried on real books version by version, and started over more than ten times. The worst moment was compressing a book and finding every picture gone.
+
+After reading that, I tried a small book of my own. The pictures were all there and the numbers ran on correctly. Something else was missing. A picture in an e-book can carry a short description that isn’t shown on the page, and people who listen to books with a screen reader depend on it to know what the picture shows. But once the repeated pictures had been removed and the rest renumbered, one that had said “two boats under the bridge” now said “Picture 1”.
+
+In a note in the code, virdemon wanted the number a screen reader says to match the one below the picture. I followed that idea. If the description is only a number, it changes along with the caption. If it is a sentence, it stays as it was.
+
+Pull request [#1](https://github.com/virdemon/epub-master/pull/1)<br>
+<sub>I checked the descriptions in a browser on a computer. I have not listened to them with a screen reader or tried it on a phone.</sub>
 
 </details>
 
@@ -943,6 +975,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 - [OMS Platform #312](https://github.com/rickyxu83/OMS-Platform/pull/312): while the preview is open, unsaved changes are kept in the memory of the page. They are not used if the user, the version, the approval step or the permissions have changed.
 - [lunar-python #44](https://github.com/6tail/lunar-python/pull/44): adds a correction for a single date, September 29, 2057, based on the current calendar of the Hong Kong Observatory. If that calendar changes again, this has to change with it.
 - [Chatuino #137](https://github.com/julez-dev/chatuino/pull/137): turning pictures into Sixel needs one new dependency, bitset. I checked that its checksum in go.sum matches the official Go record.
+- [typst-wordometer #22](https://github.com/Jollywatt/typst-wordometer/pull/22): the new way of counting puts invisible marks in the document. They can affect spacing, and programs that read data from the document will see them. Nothing changes unless you turn it on.
 
 <details>
 <summary><b>The same fixes as a list</b></summary>
@@ -950,7 +983,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 
 | Project | What was fixed | Pull request |
 | --- | --- | --- |
-| [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size or line spacing took seconds | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) |
+| [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size or line spacing took seconds; the shelf showed the wrong progress for books copied over by hand | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) |
 | [banjiang](https://github.com/13111655587xl-jpg/banjiang) | Removing duplicates left holes; a correct size was reported as too low in resolution; hidden text changed the alignment score | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged) |
 |  | A newly supplied logo changed color, white lines appeared between blocks of color, a frame had different heights in two files, and three checks before printing were wrong | [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6) |
 | [6tail/lunar-python](https://github.com/6tail/lunar-python) | The ninth lunar month of 2057 began a day late, so the whole month was off by one | [#44](https://github.com/6tail/lunar-python/pull/44) |
@@ -995,6 +1028,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | Formatting a large file lost changes that had not been saved | [#6](https://github.com/hyrious/prettierd/pull/6) (merged) |
 | [Jaymon/datatypes](https://github.com/Jaymon/datatypes) | Crash when a command’s output goes to the screen, and two related problems | [#151](https://github.com/Jaymon/datatypes/pull/151) |
 |  | Could not be imported on Python 3.13 | [#152](https://github.com/Jaymon/datatypes/pull/152) |
+| [Jollywatt/typst-wordometer](https://github.com/Jollywatt/typst-wordometer) | The count stayed the same when a rule changed how many words were shown | [#22](https://github.com/Jollywatt/typst-wordometer/pull/22) |
 | [julez-dev/chatuino](https://github.com/julez-dev/chatuino) | Emotes could not be shown as pictures in many terminals, and Sixel was wanted | [#137](https://github.com/julez-dev/chatuino/pull/137) |
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | The reported directory size was larger than the space actually used | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | Nodes cordoned by an administrator were made schedulable again | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
@@ -1028,6 +1062,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | Writing named arguments in a different order sent the values in the wrong order | [#333](https://github.com/tzijnge/LotusRpc/pull/333) |
 |  | Counting characters instead of bytes cut strings short and misplaced the next field | [#334](https://github.com/tzijnge/LotusRpc/pull/334) (merged) |
 | [umajho/bangumi-eprt](https://github.com/umajho/bangumi-eprt) | The last few dozen log entries were not written when stopping with Ctrl+C | [#22](https://github.com/umajho/bangumi-eprt/pull/22) |
+| [virdemon/epub-master](https://github.com/virdemon/epub-master) | After repeated pictures were removed, the descriptions for screen readers were replaced with numbers | [#1](https://github.com/virdemon/epub-master/pull/1) |
 | [xexyl/jparse](https://github.com/xexyl/jparse) | Valid strings ending in a backslash were rejected | [#80](https://github.com/xexyl/jparse/pull/80) (merged) |
 |  | Invalid UTF-8 was accepted | [#81](https://github.com/xexyl/jparse/pull/81) (merged) |
 |  | Malformed surrogate pairs were accepted | [#82](https://github.com/xexyl/jparse/pull/82) (merged) |

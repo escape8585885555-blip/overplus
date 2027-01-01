@@ -12,10 +12,10 @@
 
 ## 已经提交的
 
-53 个项目，89 份合并请求，其中 10 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+55 个项目，91 份合并请求，其中 10 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
 
 <details>
-<summary><b>展开 53 个项目</b></summary>
+<summary><b>展开 55 个项目</b></summary>
 <br>
 
 | 项目 | 原来的问题 |
@@ -73,6 +73,8 @@
 | [zot-tool](https://github.com/zzeitt/zot-tool) | 上传论文时，旁边的同名压缩包会被覆盖或删掉。试另一个问题时碰见的 [#11](https://github.com/zzeitt/zot-tool/issues/11)<br><sub>合并请求 [#42](https://github.com/zzeitt/zot-tool/pull/42)</sub> |
 | [Chatuino](https://github.com/julez-dev/chatuino) | 一行字里放进 Sixel 图片以后，排不整齐 [#84](https://github.com/julez-dev/chatuino/issues/84)<br><sub>合并请求 [#137](https://github.com/julez-dev/chatuino/pull/137)</sub> |
 | [Scintillua](https://github.com/orbitalquark/scintillua) | 缩进的代码被认成列表，套着的反引号会让颜色乱掉 [#93](https://github.com/orbitalquark/scintillua/issues/93) [#222](https://github.com/orbitalquark/scintillua/issues/222)<br><sub>合并请求 [#227](https://github.com/orbitalquark/scintillua/pull/227) · [#228](https://github.com/orbitalquark/scintillua/pull/228)</sub> |
+| [typst-wordometer](https://github.com/Jollywatt/typst-wordometer) | 显示出来的词数变了，数出来的却没有变 [#2](https://github.com/Jollywatt/typst-wordometer/issues/2)<br><sub>合并请求 [#22](https://github.com/Jollywatt/typst-wordometer/pull/22)</sub> |
+| [EPUB Master](https://github.com/virdemon/epub-master) | 删掉重复图片后，给读屏软件的图片说明被改成了编号。试用时碰见的<br><sub>合并请求 [#1](https://github.com/virdemon/epub-master/pull/1)</sub> |
 
 有些问题是测试时碰见的，有些是作者回信时提到的。一份合并请求有时会一起改几处，这里只算一份。
 

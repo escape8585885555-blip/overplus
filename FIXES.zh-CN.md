@@ -11,7 +11,7 @@
 
 这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2010 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-截至 2027 年 1 月 1 日，这里记着 53 个项目、89 份合并请求。八个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，七个项目合并了十份修改。也有作者没有收下我的修改，那些项目就没有列在这里。其中一位说仓库不接受 AI 写的代码，我以后不会再去提交。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+截至 2027 年 1 月 1 日，这里记着 55 个项目、91 份合并请求。九个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，七个项目合并了十份修改。也有作者没有收下我的修改，那些项目就没有列在这里。其中一位说仓库不接受 AI 写的代码，我以后不会再去提交。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
 
 点开每个项目，可以看它的故事和我修了什么。
 
@@ -173,6 +173,21 @@ SXS 是一群用计算机模拟黑洞和引力波的科学家。他们的网站�
 
 合并请求 [#42](https://github.com/zzeitt/zot-tool/pull/42)<br>
 <sub>文件是真的读写过的。Zotero 和网盘用的是模拟的回应，没有连真的账号。</sub>
+
+</details>
+
+<details>
+<summary><b>typst-wordometer</b>：数文章字数的小工具，Jollywatt 从 2024 年 1 月照看到现在</summary>
+<br>
+
+Typst 是写论文和文档用的排版工具。装上 typst-wordometer，就能数出文章里有多少个词，还能把这个数直接写进文章里，要控制字数的时候很方便。大多数提交都是 Jollywatt 自己的。
+
+2024 年 3 月，[有位用户发现](https://github.com/Jollywatt/typst-wordometer/issues/2)，如果设了规则，让文章里的一个词显示成两个，数出来的还是原来的个数。Jollywatt 回信说，不知道该怎么修。词要到排版的时候才变多，那时候早就数完了，也许以后的 Typst 才做得到。后来又有人问，摘要是用别的工具生成的，怎么一个词也没有数进去。
+
+这次加了一种新的数法，要自己打开。排第一遍的时候，在每个显示出来的词后面放一个看不见的记号，排第二遍时再去数这些记号。用户当时举的例子，纸上连最后的数字一共是九个词，以前数出来是 5，现在是 9。那份摘要以前是 0，现在连标题一起是 11。
+
+合并请求 [#22](https://github.com/Jollywatt/typst-wordometer/pull/22)<br>
+<sub>适合先用在摘要这样的短段落上。试过一段里有两千个词，会报错。</sub>
 
 </details>
 
@@ -431,6 +446,8 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 
 原来每调一次，整本书都要重新读一遍，再重新拆成一行一行。其实调行距的时候，每一行的字都没有变，重新分页就够了；调字号要重新换行，但不用再读一遍文件。我用一本差不多长的测试书，在电脑上调一次字号从 421 毫秒降到 27 毫秒，调一次行距从 409 毫秒降到 1 毫秒多。每一页的内容和以前一样，刚才读到的那句话也还在眼前。
 
+2027 年 1 月 1 日，123wzx515 回了信，在自己的 Windows 电脑上也跑了一遍测试，还看出一个漏洞：几种排法用的是同一段换行的代码，那里要是错了，测试发现不了。确实是这样。我补上了旧版排好的样子，用来对照，接着又查出两处老问题。重新排版失败的时候，字号却已经先改掉了；自己拷进去的书，读到一半回到书架，进度会变成 24%。这两处也改好了。笔上的效果，123wzx515 说会找有 T10 的朋友帮忙试。
+
 合并请求 [#16](https://github.com/123wzx515/t10-novel-reader/pull/16)<br>
 <sub>在 Linux 电脑上测的。没有在真的 T10 上试过，笔上能快多少还不知道。</sub>
 
@@ -491,6 +508,21 @@ R/a/dio 的网站可以换主题，有浅色有深色，圣诞、新年、万圣
 
 合并请求 [#312](https://github.com/rickyxu83/OMS-Platform/pull/312)<br>
 <sub>只测了表单的逻辑，也确认能正常构建。没有登录真的系统，把整个流程走一遍。</sub>
+
+</details>
+
+<details>
+<summary><b>EPUB Master</b>：给插图很多的电子书瘦身，virdemon 在 2026 年 11 月公开的</summary>
+<br>
+
+插图多的小说，一本能有几百 MB，同一张图还会反复出现。EPUB Master 能把它变小，删掉重复的图，再把排版理顺，都在自己的电脑或手机上做，不用传到网上。virdemon 在 README 里写着，自己完全不会编程，是被一本书逼出来的。找了 AI 帮忙，拿真书一版一版地试，推翻重来过十几回，最惨的一次，压完发现插图全没了。
+
+我读到这句，也拿一本小书试了一遍。图都在，编号也连得上，少的是另一样东西。电子书里的图片可以带一句说明，平时看不见，用读屏软件听书的人要靠它知道图上画了什么。可是删掉重复的图、重新编号以后，原来写着“桥下有两只船”的那张，也被改成了“插图 1”。
+
+virdemon 在代码旁边写过，希望读屏软件念出来的编号，和图下面写的对得上。我就照着这个想法改：本来写的只是编号，就跟着一起改；写的是一句话，就原样留着。
+
+合并请求 [#1](https://github.com/virdemon/epub-master/pull/1)<br>
+<sub>在电脑的浏览器里核对过图片的说明。没有用读屏软件一张张听过，也没有在手机上试过。</sub>
 
 </details>
 
@@ -943,6 +975,7 @@ Twitch 是看直播的网站，观众一边看，一边聊天。Chatuino 让习�
 - [OMS Platform #312](https://github.com/rickyxu83/OMS-Platform/pull/312)：打开预览时，没保存的内容会暂时留在网页的内存里。登录的人、单据版本、审批步骤或者权限变了，就不会再用。
 - [lunar-python #44](https://github.com/6tail/lunar-python/pull/44)：只为 2057 年 9 月 29 日这一天写了一条校正，依据是香港天文台现在的历表。以后历表如果再改，这里也要跟着改。
 - [Chatuino #137](https://github.com/julez-dev/chatuino/pull/137)：把图片转成 Sixel 要用到一个新的依赖 bitset。我核对过，go.sum 里的校验值与 Go 官方的记录一致。
+- [typst-wordometer #22](https://github.com/Jollywatt/typst-wordometer/pull/22)：打开新的数法以后，文章里会多出看不见的记号，可能影响字与字的间距，用程序读取文章里的数据时也会看到它们。不打开就没有变化。
 
 <details>
 <summary><b>按条目列出的清单</b></summary>
@@ -950,7 +983,7 @@ Twitch 是看直播的网站，观众一边看，一边聊天。Chatuino 让习�
 
 | 项目 | 修了什么 | 合并请求 |
 | --- | --- | --- |
-| [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | 长篇小说调一次字号或行距，要等好几秒 | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) |
+| [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | 长篇小说调一次字号或行距，要等好几秒；自己拷进去的书，书架上的进度不对 | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) |
 | [banjiang](https://github.com/13111655587xl-jpg/banjiang) | 去掉重复图案时会擦出缺口；尺寸够了仍提示分辨率不足；隐藏的文字影响对齐评分 | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)（已合并） |
 |  | 换上正式的商标会变色，重排后色块间露白线，金线框在两种文件里不一样高，印前检查有三处不准 | [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6) |
 | [6tail/lunar-python](https://github.com/6tail/lunar-python) | 2057 年农历九月初一算晚了一天，整个月的日期都差一天 | [#44](https://github.com/6tail/lunar-python/pull/44) |
@@ -995,6 +1028,7 @@ Twitch 是看直播的网站，观众一边看，一边聊天。Chatuino 让习�
 |  | 格式化大文件时，还没保存的修改会丢 | [#6](https://github.com/hyrious/prettierd/pull/6)（已合并） |
 | [Jaymon/datatypes](https://github.com/Jaymon/datatypes) | 让命令的结果显示在屏幕上时崩溃，另修两处相关问题 | [#151](https://github.com/Jaymon/datatypes/pull/151) |
 |  | 在 Python 3.13 上无法导入 | [#152](https://github.com/Jaymon/datatypes/pull/152) |
+| [Jollywatt/typst-wordometer](https://github.com/Jollywatt/typst-wordometer) | 显示出来的词数变了，数出来的却没有变 | [#22](https://github.com/Jollywatt/typst-wordometer/pull/22) |
 | [julez-dev/chatuino](https://github.com/julez-dev/chatuino) | 很多终端里看不到表情图片，想加上 Sixel | [#137](https://github.com/julez-dev/chatuino/pull/137) |
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | 算出的目录大小比实际占用的大 | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | 管理员停用的节点会被程序重新启用 | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
@@ -1028,6 +1062,7 @@ Twitch 是看直播的网站，观众一边看，一边聊天。Chatuino 让习�
 |  | 换个顺序写带名字的参数，送到另一头的值就颠倒了 | [#333](https://github.com/tzijnge/LotusRpc/pull/333) |
 |  | 传送有重音符号的字母时可能丢字，后面的数据也会读错位置 | [#334](https://github.com/tzijnge/LotusRpc/pull/334)（已合并） |
 | [umajho/bangumi-eprt](https://github.com/umajho/bangumi-eprt) | 按 Ctrl+C 退出时，最后几十条日志没有写进文件 | [#22](https://github.com/umajho/bangumi-eprt/pull/22) |
+| [virdemon/epub-master](https://github.com/virdemon/epub-master) | 删掉重复图片后，其余图片给读屏软件的说明被改成了编号 | [#1](https://github.com/virdemon/epub-master/pull/1) |
 | [xexyl/jparse](https://github.com/xexyl/jparse) | 以反斜杠结尾的合法字符串被拒绝 | [#80](https://github.com/xexyl/jparse/pull/80)（已合并） |
 |  | 接受了无效的 UTF-8 字符 | [#81](https://github.com/xexyl/jparse/pull/81)（已合并） |
 |  | 接受了格式错误的代理对 | [#82](https://github.com/xexyl/jparse/pull/82)（已合并） |

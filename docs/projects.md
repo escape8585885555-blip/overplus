@@ -12,10 +12,10 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 
 ## Sent
 
-89 pull requests in 53 projects, 10 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
+91 pull requests in 55 projects, 10 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
 
 <details>
-<summary><b>Show the 53 projects</b></summary>
+<summary><b>Show the 55 projects</b></summary>
 <br>
 
 | Project | The problem |
@@ -73,6 +73,8 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 | [zot-tool](https://github.com/zzeitt/zot-tool) | Uploading a paper overwrites or deletes a zip file with the same name next to it. Found while trying another problem [#11](https://github.com/zzeitt/zot-tool/issues/11)<br><sub>Pull request [#42](https://github.com/zzeitt/zot-tool/pull/42)</sub> |
 | [Chatuino](https://github.com/julez-dev/chatuino) | A line with a Sixel picture in it does not come out right [#84](https://github.com/julez-dev/chatuino/issues/84)<br><sub>Pull request [#137](https://github.com/julez-dev/chatuino/pull/137)</sub> |
 | [Scintillua](https://github.com/orbitalquark/scintillua) | Indented code is taken for a list, and nested backticks upset the colors [#93](https://github.com/orbitalquark/scintillua/issues/93) [#222](https://github.com/orbitalquark/scintillua/issues/222)<br><sub>Pull requests [#227](https://github.com/orbitalquark/scintillua/pull/227) · [#228](https://github.com/orbitalquark/scintillua/pull/228)</sub> |
+| [typst-wordometer](https://github.com/Jollywatt/typst-wordometer) | The count does not follow when a rule changes how many words are shown [#2](https://github.com/Jollywatt/typst-wordometer/issues/2)<br><sub>Pull request [#22](https://github.com/Jollywatt/typst-wordometer/pull/22)</sub> |
+| [EPUB Master](https://github.com/virdemon/epub-master) | After repeated pictures are removed, picture descriptions for screen readers turn into numbers. Found while trying it out<br><sub>Pull request [#1](https://github.com/virdemon/epub-master/pull/1)</sub> |
 
 Some problems turned up in testing, others in a reply from a maintainer. A pull request counts once, even when it fixes several things.
 
