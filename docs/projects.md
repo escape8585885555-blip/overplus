@@ -12,7 +12,7 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 
 ## Sent
 
-103 pull requests in 64 projects, 15 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
+103 pull requests in 64 projects, 16 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
 
 <details>
 <summary><b>Show the 64 projects</b></summary>
@@ -62,7 +62,7 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 | [t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size takes several seconds [#5](https://github.com/123wzx515/t10-novel-reader/issues/5)<br><sub>Pull request [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) (merged)</sub> |
 | [bilichat-request](https://github.com/Well2333/bilichat-request) | The font setting for screenshots of posts has no effect [#46](https://github.com/Well2333/bilichat-request/issues/46)<br><sub>Pull request [#58](https://github.com/Well2333/bilichat-request/pull/58)</sub> |
 | [FlashDB](https://github.com/armink/FlashDB) | Once the log is full, allowing it to write over old records has no effect [#451](https://github.com/armink/FlashDB/issues/451)<br><sub>Pull request [#462](https://github.com/armink/FlashDB/pull/462)</sub> |
-| [Banjiang](https://github.com/13111655587xl-jpg/banjiang) | Removing duplicates leaves a hole where two shapes of the same color overlap, and two other checks give wrong results [#1](https://github.com/13111655587xl-jpg/banjiang/issues/1) [#2](https://github.com/13111655587xl-jpg/banjiang/issues/2) [#3](https://github.com/13111655587xl-jpg/banjiang/issues/3)<br><sub>Pull requests [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged) · [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6)</sub> |
+| [Banjiang](https://github.com/13111655587xl-jpg/banjiang) | Removing duplicates leaves a hole where two shapes of the same color overlap, and two other checks give wrong results [#1](https://github.com/13111655587xl-jpg/banjiang/issues/1) [#2](https://github.com/13111655587xl-jpg/banjiang/issues/2) [#3](https://github.com/13111655587xl-jpg/banjiang/issues/3)<br><sub>Pull requests [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged) · [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6) (merged)</sub> |
 | [yolo-fast-label](https://github.com/cocoany/yolo-fast-label) | Outside Windows, the window for choosing a folder may not open [#5](https://github.com/cocoany/yolo-fast-label/issues/5)<br><sub>Pull request [#6](https://github.com/cocoany/yolo-fast-label/pull/6)</sub> |
 | [datatypes](https://github.com/Jaymon/datatypes) | Crash when a command’s output goes straight to the screen [#73](https://github.com/Jaymon/datatypes/issues/73), and the library could not be imported on Python 3.13<br><sub>Pull requests [#151](https://github.com/Jaymon/datatypes/pull/151) · [#152](https://github.com/Jaymon/datatypes/pull/152)</sub> |
 | [VividMark](https://github.com/scottli139/vividmark) | Tests for opening, editing and saving a file were missing [#3](https://github.com/scottli139/vividmark/issues/3)<br><sub>Pull request [#15](https://github.com/scottli139/vividmark/pull/15)</sub> |

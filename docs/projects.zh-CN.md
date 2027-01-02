@@ -12,7 +12,7 @@
 
 ## 已经提交的
 
-64 个项目，103 份合并请求，其中 15 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+64 个项目，103 份合并请求，其中 16 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
 
 <details>
 <summary><b>展开 64 个项目</b></summary>
@@ -62,7 +62,7 @@
 | [t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | 读长篇小说时，调一次字号要等好几秒 [#5](https://github.com/123wzx515/t10-novel-reader/issues/5)<br><sub>合并请求 [#16](https://github.com/123wzx515/t10-novel-reader/pull/16)（已合并）</sub> |
 | [bilichat-request](https://github.com/Well2333/bilichat-request) | 动态截图的字体设置不起作用 [#46](https://github.com/Well2333/bilichat-request/issues/46)<br><sub>合并请求 [#58](https://github.com/Well2333/bilichat-request/pull/58)</sub> |
 | [FlashDB](https://github.com/armink/FlashDB) | 写满以后再打开“覆盖旧记录”，还是写不进去 [#451](https://github.com/armink/FlashDB/issues/451)<br><sub>合并请求 [#462](https://github.com/armink/FlashDB/pull/462)</sub> |
-| [版匠 Banjiang](https://github.com/13111655587xl-jpg/banjiang) | 同色的图案叠在一起，去重时会擦出缺口，还有两处检查结果不准 [#1](https://github.com/13111655587xl-jpg/banjiang/issues/1) [#2](https://github.com/13111655587xl-jpg/banjiang/issues/2) [#3](https://github.com/13111655587xl-jpg/banjiang/issues/3)<br><sub>合并请求 [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)（已合并） · [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6)</sub> |
+| [版匠 Banjiang](https://github.com/13111655587xl-jpg/banjiang) | 同色的图案叠在一起，去重时会擦出缺口，还有两处检查结果不准 [#1](https://github.com/13111655587xl-jpg/banjiang/issues/1) [#2](https://github.com/13111655587xl-jpg/banjiang/issues/2) [#3](https://github.com/13111655587xl-jpg/banjiang/issues/3)<br><sub>合并请求 [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)（已合并） · [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6)（已合并）</sub> |
 | [yolo-fast-label](https://github.com/cocoany/yolo-fast-label) | 不在 Windows 上时，选文件夹的窗口可能打不开 [#5](https://github.com/cocoany/yolo-fast-label/issues/5)<br><sub>合并请求 [#6](https://github.com/cocoany/yolo-fast-label/pull/6)</sub> |
 | [datatypes](https://github.com/Jaymon/datatypes) | 让命令的结果直接显示在屏幕上时崩溃 [#73](https://github.com/Jaymon/datatypes/issues/73)，在 Python 3.13 上无法导入<br><sub>合并请求 [#151](https://github.com/Jaymon/datatypes/pull/151) · [#152](https://github.com/Jaymon/datatypes/pull/152)</sub> |
 | [VividMark](https://github.com/scottli139/vividmark) | 缺一套打开、修改、保存的完整测试 [#3](https://github.com/scottli139/vividmark/issues/3)<br><sub>合并请求 [#15](https://github.com/scottli139/vividmark/pull/15)</sub> |

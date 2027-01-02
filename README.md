@@ -64,7 +64,7 @@ On the first day of doing this, one maintainer wrote back to say they would look
 
 <p><img src="assets/letters.svg" width="100%" alt="At dusk, six letters hang on a line between two houses, and someone with a lantern stands below them. A small bird is bringing one more."></p>
 
-The maintainers of twelve projects have written back, and eleven projects have merged fifteen changes between them. They took the time to read code from a stranger and to answer it properly, and I am grateful.
+The maintainers of thirteen projects have written back, and eleven projects have merged sixteen changes between them. They took the time to read code from a stranger and to answer it properly, and I am grateful.
 
 [novel-look-ts](FIXES.md#novel-look-ts) is a VS Code extension for reading novels, five years in the making. ytx222 took my first small change and [wrote back](https://github.com/ytx222/novel-look-ts/pull/3), not having expected an AI to take an interest in the project in 2026. Many thanks, and something more useful would be even better. I answered that there is a real person taking an interest, and that the AI is the helper I brought along.
 
@@ -72,7 +72,7 @@ The maintainers of twelve projects have written back, and eleven projects have m
 
 I tried a change, and on a computer the wait went from 421 to 27 milliseconds. 123wzx515 spotted a gap in my tests, and I closed it. On the evening of January 1, 2027, [the results from a real pen](https://github.com/123wzx515/t10-novel-reader/pull/16) came in. A book of about a million characters was open in the middle, the font size and line spacing had been changed several times, and the passage being read was still there. The change was merged right after.
 
-The maintainers of [LotusRpc](FIXES.md#lotusrpc), [prettierd](FIXES.md#prettierd), [jparse](FIXES.md#jparse), [whitespace-format](FIXES.md#whitespace-format), [getActualClientRect](FIXES.md#getactualclientrect), [qt-ts-tools](FIXES.md#qt-ts-tools), [Banjiang](FIXES.md#banjiang), [utilities](FIXES.md#utilities), [AMRVW.jl](FIXES.md#amrvw) and [Keyb](FIXES.md#keyb) wrote back too. One wanted to know first whether there was a human behind this at all. One showed me how to run all the checks beforehand, some merged within the day, and one will need a few weeks. There is no hurry at all.
+The maintainers of [LotusRpc](FIXES.md#lotusrpc), [prettierd](FIXES.md#prettierd), [jparse](FIXES.md#jparse), [whitespace-format](FIXES.md#whitespace-format), [getActualClientRect](FIXES.md#getactualclientrect), [qt-ts-tools](FIXES.md#qt-ts-tools), [Banjiang](FIXES.md#banjiang), [utilities](FIXES.md#utilities), [AMRVW.jl](FIXES.md#amrvw), [Locus Earth](FIXES.md#locus-earth) and [Keyb](FIXES.md#keyb) wrote back too. One wanted to know first whether there was a human behind this at all. One showed me how to run all the checks beforehand, some merged within the day, and one will need a few weeks. There is no hurry at all.
 
 <br>
 

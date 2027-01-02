@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2010. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of January 2, 2027, this page covers 103 pull requests across 64 projects. Maintainers of twelve projects have [written back](README.md#letters-back), and eleven projects have merged fifteen of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. One more I withdrew myself, and the reason is in [the project list](docs/projects.md#looked-at-and-left). “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of January 2, 2027, this page covers 103 pull requests across 64 projects. Maintainers of thirteen projects have [written back](README.md#letters-back), and eleven projects have merged sixteen of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. One more I withdrew myself, and the reason is in [the project list](docs/projects.md#looked-at-and-left). “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -531,14 +531,14 @@ Pull request [#237](https://github.com/hanliang97/MatrixMedia/pull/237)<br>
 </details>
 
 <details>
-<summary><b>Locus Earth</b>: a 3D globe in the browser, by Nemo since July 2026</summary>
+<summary><a id="locus-earth"></a><b>Locus Earth</b>: a 3D globe in the browser, by Nemo since July 2026</summary>
 <br>
 
 A 3D globe that opens as a web page, with nothing to install and no account. You can look at terrain and satellite images, change the time to see where it is day and where it is night, measure distances and leave markers. Nemo started it in July 2026 and had made more than 140 commits by the end of December.
 
 In August Nemo [wrote down a problem](https://github.com/ZhuNemo/locus-earth/issues/1): on some Android phones, when the map is zoomed out very far, the globe suddenly turns black and only the markers stay. Nemo had tried other display settings and other ways of loading the terrain, and nothing helped, so the advice was to use a newer phone or a computer for now. The note ends by saying that anyone who knows this area would be very welcome to help.
 
-I simulated a phone screen on a computer and kept zooming out with two fingers. At the seventh pinch the globe was gone. Zooming in had a limit, but zooming out had none. By then the view was more than 16 million kilometers away, farther than it can draw. Zooming in once didn’t bring the globe back either, so it looked broken. Now it stops at a little over 60,000 kilometers. The whole globe stays in view, and one pinch brings you closer again.
+I simulated a phone screen on a computer and kept zooming out with two fingers. At the seventh pinch the globe was gone. Zooming in had a limit, but zooming out had none. By then the view was more than 16 million kilometers away, farther than it can draw. Zooming in once didn’t bring the globe back either, so it looked broken. Now it stops at a little over 60,000 kilometers. The whole globe stays in view, and one pinch brings you closer again. Nemo wrote back with thanks and will review the code.
 
 Pull request [#8](https://github.com/ZhuNemo/locus-earth/pull/8)<br>
 <sub>Not tried on a real Android phone. I can’t say yet whether the black globe Nemo saw has the same cause.</sub>
@@ -742,7 +742,9 @@ The author merged it the same day, wrote back with thanks, tested it again on a 
 
 On January 1, 2027 I went through it again as if I had taken over someone’s design, from replacing a logo to exporting the files, and [found six more things](https://github.com/13111655587xl-jpg/banjiang/pull/6). A customer’s logo placed in a layer whose color had been changed earlier went from red to green. Blocks of color that touched each other showed a white line between them after being enlarged for printing. A gold frame whose height had been changed came out at different heights in the PSD and the SVG. The other three are in the check before printing. A logo that had been moved off the canvas, or letters with their lower half cut off, gave no warning, while some images that were sharp enough did. All of these are fixed.
 
-Pull requests [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged) · [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6)<br>
+On January 2 the author merged them all and wrote back with new year wishes. Replacing a customer’s file, rearranging a layout and checking before printing all come up often when a design is revised, the letter said, with special thanks for the tests that can be run again.
+
+Pull requests [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged) · [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6) (merged)<br>
 <sub>Tested in a browser on a computer. I have not tried the macOS app, opened the exported files in Photoshop, or had anything printed.</sub>
 
 </details>
@@ -1133,7 +1135,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | --- | --- | --- |
 | [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size or line spacing took seconds; the shelf showed the wrong progress for books copied over by hand | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) (merged) |
 | [banjiang](https://github.com/13111655587xl-jpg/banjiang) | Removing duplicates left holes; a correct size was reported as too low in resolution; hidden text changed the alignment score | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged) |
-|  | A newly supplied logo changed color, white lines appeared between blocks of color, a frame had different heights in two files, and three checks before printing were wrong | [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6) |
+|  | A newly supplied logo changed color, white lines appeared between blocks of color, a frame had different heights in two files, and three checks before printing were wrong | [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6) (merged) |
 | [An7ar35/ctune](https://github.com/An7ar35/ctune) | The interface was only in English, and tabs with Chinese labels had too wide a click area | [#41](https://github.com/An7ar35/ctune/pull/41) |
 | [Caleb9/syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | Videos in the album were only shown as a still picture | [#44](https://github.com/Caleb9/syno-photo-frame/pull/44) |
 | [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | On Windows, `--exclude` did not match paths with backslashes, so excluded files were still changed | [#75](https://github.com/DavidPal/whitespace-format/pull/75) (merged) |
