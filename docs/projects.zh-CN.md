@@ -12,10 +12,10 @@
 
 ## 已经提交的
 
-62 个项目，98 份合并请求，其中 12 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+64 个项目，103 份合并请求，其中 15 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
 
 <details>
-<summary><b>展开 62 个项目</b></summary>
+<summary><b>展开 64 个项目</b></summary>
 <br>
 
 | 项目 | 原来的问题 |
@@ -40,7 +40,7 @@
 | [docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | 算出的目录大小偏大 [#123](https://github.com/jupyterhub/docker-image-cleaner/issues/123)<br><sub>合并请求 [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) · [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194)</sub> |
 | [jparse](https://github.com/xexyl/jparse) | 遇到不合法的 UTF-8 时没有报错 [#31](https://github.com/xexyl/jparse/issues/31)<br><sub>合并请求 [#80](https://github.com/xexyl/jparse/pull/80)（已合并） · [#81](https://github.com/xexyl/jparse/pull/81)（已合并） · [#82](https://github.com/xexyl/jparse/pull/82)（已合并） · [#83](https://github.com/xexyl/jparse/pull/83) · [#84](https://github.com/xexyl/jparse/pull/84) · [#85](https://github.com/xexyl/jparse/pull/85) · [#86](https://github.com/xexyl/jparse/pull/86)</sub> |
 | [rstcheck-core](https://github.com/rstcheck/rstcheck-core) | 用到了的链接目标被误报为没用到 [#4](https://github.com/rstcheck/rstcheck-core/issues/4)<br><sub>合并请求 [#127](https://github.com/rstcheck/rstcheck-core/pull/127) · [#128](https://github.com/rstcheck/rstcheck-core/pull/128)</sub> |
-| [whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上排除规则不起作用 [#74](https://github.com/DavidPal/whitespace-format/issues/74)<br><sub>合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)（作者用自己的办法修好了） · [#86](https://github.com/DavidPal/whitespace-format/pull/86)</sub> |
+| [whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上排除规则不起作用 [#74](https://github.com/DavidPal/whitespace-format/issues/74)<br><sub>合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75)（已合并） · [#76](https://github.com/DavidPal/whitespace-format/pull/76)（作者用自己的办法修好了） · [#86](https://github.com/DavidPal/whitespace-format/pull/86)（已合并）</sub> |
 | [lzip-go](https://github.com/sorairolake/lzip-go) | 压缩空文件会得到损坏的文件，读代码时发现的<br><sub>合并请求 [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](https://github.com/sorairolake/lzip-go/pull/181) · [#182](https://github.com/sorairolake/lzip-go/pull/182) · [#183](https://github.com/sorairolake/lzip-go/pull/183)</sub> |
 | [zserio-cpp17](https://github.com/ndsev/zserio-cpp17) | 日志里有方括号时，检查会漏掉警告 [#109](https://github.com/ndsev/zserio-cpp17/issues/109)<br><sub>合并请求 [#157](https://github.com/ndsev/zserio-cpp17/pull/157) · [#158](https://github.com/ndsev/zserio-cpp17/pull/158)</sub> |
 | [log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | 连不上 CloudWatch 时整个程序退出 [#11](https://github.com/xseman/log4js-appender-cloudwatch/issues/11)<br><sub>合并请求 [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29)（已合并）</sub> |
@@ -79,9 +79,11 @@
 | [迷宫勇者](https://github.com/Yj1024-dot/-) | 希望有人指出代码里的错误。拿到钥匙再回到出口，门不见了；踩到陷阱，血量直接变成了伤害的数字<br><sub>合并请求 [#2](https://github.com/Yj1024-dot/-/pull/2)</sub> |
 | [PonieScript](https://github.com/HoneyPony/poniescript) | 变量要用到后面一个类里的值时，推断不出类型 [#61](https://github.com/HoneyPony/poniescript/issues/61)<br><sub>合并请求 [#73](https://github.com/HoneyPony/poniescript/pull/73)</sub> |
 | [posh](https://github.com/leod/posh) | 把一组数据放进另一组，就编译不过 [#195](https://github.com/leod/posh/issues/195)<br><sub>合并请求 [#205](https://github.com/leod/posh/pull/205)</sub> |
-| [AMRVW.jl](https://github.com/jverzani/AMRVW.jl) | 换成精度更高的数以后，算出来的根是错的 [#7](https://github.com/jverzani/AMRVW.jl/issues/7)<br><sub>合并请求 [#39](https://github.com/jverzani/AMRVW.jl/pull/39)</sub> |
+| [AMRVW.jl](https://github.com/jverzani/AMRVW.jl) | 换成精度更高的数以后，算出来的根是错的 [#7](https://github.com/jverzani/AMRVW.jl/issues/7)<br><sub>合并请求 [#39](https://github.com/jverzani/AMRVW.jl/pull/39)（已合并）</sub> |
 | [screenshoter](https://github.com/mingalevme/screenshoter) | README 里说，跑得久了内存就稳不住。找到了一处没有关掉的浏览器空间<br><sub>合并请求 [#59](https://github.com/mingalevme/screenshoter/pull/59)</sub> |
 | [Mutaml](https://github.com/jmid/mutaml) | 和 Dune 一起用时，再构建一次，改动的记录就没了 [#16](https://github.com/jmid/mutaml/issues/16)<br><sub>合并请求 [#55](https://github.com/jmid/mutaml/pull/55)</sub> |
+| [QQBot 启动管理器](https://github.com/shuixuanle/QQBotLauncher) | 配置文件没读出来时再保存，示例会盖掉原来的机器人列表。试用时碰见的<br><sub>合并请求 [#1](https://github.com/shuixuanle/QQBotLauncher/pull/1) · [#2](https://github.com/shuixuanle/QQBotLauncher/pull/2) · [#3](https://github.com/shuixuanle/QQBotLauncher/pull/3)</sub> |
+| [pycaputo](https://github.com/alexfikl/pycaputo) | 计算时每一步走得比要求的大。读代码时发现的<br><sub>合并请求 [#110](https://github.com/alexfikl/pycaputo/pull/110) · [#111](https://github.com/alexfikl/pycaputo/pull/111)</sub> |
 
 有些问题是测试时碰见的，有些是作者回信时提到的。一份合并请求有时会一起改几处，这里只算一份。
 

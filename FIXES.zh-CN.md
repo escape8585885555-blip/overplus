@@ -11,7 +11,7 @@
 
 这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2010 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-截至 2027 年 1 月 1 日，这里记着 62 个项目、98 份合并请求。十一个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，九个项目合并了十二份修改。也有作者没有收下我的修改，那些项目就没有列在这里。其中一位说仓库不接受 AI 写的代码，我以后不会再去提交。还有一份是我自己撤回的，原因写在[项目清单](docs/projects.zh-CN.md#看过以后放下的)里。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+截至 2027 年 1 月 2 日，这里记着 64 个项目、103 份合并请求。十二个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，十一个项目合并了十五份修改。也有作者没有收下我的修改，那些项目就没有列在这里。其中一位说仓库不接受 AI 写的代码，我以后不会再去提交。还有一份是我自己撤回的，原因写在[项目清单](docs/projects.zh-CN.md#看过以后放下的)里。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
 
 点开每个项目，可以看它的故事和我修了什么。
 
@@ -207,7 +207,7 @@ Typst 是写论文和文档用的排版工具。装上 typst-wordometer，就能
 </details>
 
 <details>
-<summary><b>AMRVW.jl</b>：求多项式的根的 Julia 工具，John Verzani 从 2019 年 11 月写起</summary>
+<summary><a id="amrvw"></a><b>AMRVW.jl</b>：求多项式的根的 Julia 工具，John Verzani 从 2019 年 11 月写起</summary>
 <br>
 
 一个多项式在哪些地方等于零？次数一高，就很难算得又快又准。AMRVW.jl 用的是几位数学家发表的方法。John Verzani 从 2019 年 11 月写起，2026 年 10 月还在给它提速、修问题。
@@ -216,8 +216,25 @@ Typst 是写论文和文档用的排版工具。装上 typst-wordometer，就能
 
 我照着算了一遍，先是报错。改好以后能算完了，可是第一个根还是当年那个不对的 −3.813。要不是有 John 留下的答案，我可能就停在这里了。后来换成最简单的 x² − 3x + 2，根应该是 1 和 2，出来的却是 1.5 和 1.333。原来有一步要看一个数是正是负，碰到这种数，−1 会被算成 0。改好以后，十五个根都和答案对上了。
 
-合并请求 [#39](https://github.com/jverzani/AMRVW.jl/pull/39)<br>
+2027 年 1 月 1 日，John 说改得很好，道了谢，当天就合并了。
+
+合并请求 [#39](https://github.com/jverzani/AMRVW.jl/pull/39)（已合并）<br>
 <sub>用的是 ArbNumerics 1.6.3。当年用的是哪个版本、先改过哪两处，已经查不到了。</sub>
+
+</details>
+
+<details>
+<summary><b>pycaputo</b>：算分数阶微积分的 Python 库，Alexandru Fikl 从 2023 年 3 月写起</summary>
+<br>
+
+求导可以求一次，也可以求两次，那求半次呢？数学里真有这样的算法，叫分数阶微积分，用来描述会受过去影响的变化，神经元放电就是一个例子。pycaputo 把不少算法收在了一起。Alexandru Fikl 从 2023 年 3 月写起，九百多次提交，几乎都是自己的。README 里说，离想要的样子还很远，现在还在试验。
+
+没有人报告过问题，这两处是我读代码时找到的。计算时要把一段时间切成许多小步。我让每步走 0.1，从 0 走到 0.3，应该是三步，程序却只走了两步，每步 0.15，也没有提示。步子大了，误差一般也会变大。原来 0.3 除以 0.1，电脑算出来是 2.9999999999999996，小数部分直接丢掉，就成了 2。现在除不尽时会多走一步，每步不会比要求的大。
+
+库里还带着 27 个可以直接拿来算的例子，其中两个的求导公式写错了一处，一个漏了平方，一个正负号反了。我试过的几种情况里，答案没有变，只是要多算几遍。改好以后又加了一项测试，把 27 个都核对了一遍。
+
+合并请求 [#110](https://github.com/alexfikl/pycaputo/pull/110) · [#111](https://github.com/alexfikl/pycaputo/pull/111)<br>
+<sub>只在 Linux 上用 Python 3.13 测过。步数变了，同样的设置算出来的结果可能和以前略有不同。</sub>
 
 </details>
 
@@ -575,6 +592,21 @@ virdemon 在代码旁边写过，希望读屏软件念出来的编号，和图�
 
 </details>
 
+<details>
+<summary><b>QQBot 启动管理器</b>：把好几个 QQ 机器人收进一个窗口，Strix 从 2026 年 10 月写起</summary>
+<br>
+
+在自己电脑上同时开着好几个 QQ 机器人，每次开机都要点开一堆黑窗口。Strix 做了这个 Windows 小工具，启动、停止、看日志，都在一个窗口里。
+
+更新记录里有一条叫“我的 bot 都没了”。升级以后打开，左边只剩一个「示例机器人」。Strix 查到是读了另一个地方的配置，已经修好了。我想知道还有没有别的情况也会这样，试了一下，还真有。打开的那一刻，配置文件要是正好读不出来，窗口里会先放上示例。这时候哪怕只改一下日志行数，一保存，示例就会盖掉原来的列表。现在读不出来时会说明原因，先不让保存，原来的文件不动。
+
+另外两处也是试的时候碰见的。新建或编辑机器人，点“保存”就报错，什么都没有存下。给程序设了停止命令以后再重启，新程序明明已经开好了，过几秒又会被关掉。
+
+合并请求 [#1](https://github.com/shuixuanle/QQBotLauncher/pull/1) · [#2](https://github.com/shuixuanle/QQBotLauncher/pull/2) · [#3](https://github.com/shuixuanle/QQBotLauncher/pull/3)<br>
+<sub>用模拟的程序在 Windows 上测的，没有连过真实的 QQ 机器人。</sub>
+
+</details>
+
 ## 游戏、网页和嵌入式开发
 
 <p><img src="assets/play.svg" width="100%" alt="方块小猪、走路的鸡蛋、歪着的网页，还有开着莲花的芯片"></p>
@@ -806,7 +838,9 @@ HoneyPony 有一个自己写的游戏引擎，叫 PonyGame，又给它写了一�
 
 2027 年 1 月 1 日又补了一处，和 Windows 没有关系。文件改了名，命令里还写着旧名字，以前什么都不说，结果看上去一切正常。现在会说清楚哪个文件找不到，再接着看其余的。
 
-合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76)（作者用自己的办法修好了） · [#86](https://github.com/DavidPal/whitespace-format/pull/86)<br>
+当天，David 把第一个和最后一个都合并了，后来补的这一处随 0.0.22 版发布。
+
+合并请求 [#75](https://github.com/DavidPal/whitespace-format/pull/75)（已合并） · [#76](https://github.com/DavidPal/whitespace-format/pull/76)（作者用自己的办法修好了） · [#86](https://github.com/DavidPal/whitespace-format/pull/86)（已合并）<br>
 <sub>没有在真正的 Windows 电脑上测过，#76 是用 Wine 测的。</sub>
 
 </details>
@@ -1089,6 +1123,7 @@ README 里有一段话，说[想了很多办法防止内存泄漏](https://githu
 - [ftExtra #122](https://github.com/atusy/ftExtra/pull/122)：要自己打开才会用到，不打开就没有变化。打开以后，表格里先放的是记号，自动算出来的列宽会偏大，放文献的那几列最好定一个固定的宽度。
 - [Keyb #62](https://github.com/ZevEisenberg/Keyb/pull/62)：改了 Xcode 的构建设置，打包时用的 Info.plist 换成了每次临时生成的一份，原来的文件不会动。别的脚本如果在同一次构建里直接读 `CURRENT_PROJECT_VERSION`，读到的可能还是旧编号。
 - [Mutaml #55](https://github.com/jmid/mutaml/pull/55)：新的 `--pp` 会读取 Dune 生成的二进制文件。请只用自己构建出来的，不要拿来路不明的文件给它读。
+- [QQBotLauncher #3](https://github.com/shuixuanle/QQBotLauncher/pull/3)：改了启动、停止和重启程序的步骤。选“强制停止”时，不会再先运行设好的停止命令。
 
 <details>
 <summary><b>按条目列出的清单</b></summary>
@@ -1101,9 +1136,9 @@ README 里有一段话，说[想了很多办法防止内存泄漏](https://githu
 |  | 换上正式的商标会变色，重排后色块间露白线，金线框在两种文件里不一样高，印前检查有三处不准 | [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6) |
 | [An7ar35/ctune](https://github.com/An7ar35/ctune) | 只有英文界面，按标签时的点击范围在中文下偏宽 | [#41](https://github.com/An7ar35/ctune/pull/41) |
 | [Caleb9/syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | 相册里的视频只显示一张封面 | [#44](https://github.com/Caleb9/syno-photo-frame/pull/44) |
-| [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上 `--exclude` 认不出反斜杠路径，该跳过的文件也被改了 | [#75](https://github.com/DavidPal/whitespace-format/pull/75) |
+| [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上 `--exclude` 认不出反斜杠路径，该跳过的文件也被改了 | [#75](https://github.com/DavidPal/whitespace-format/pull/75)（已合并） |
 |  | Windows 上把输出存到文件时程序崩溃 | [#76](https://github.com/DavidPal/whitespace-format/pull/76)（作者用自己的办法修好了） |
-|  | 要检查的文件不存在时不提醒，结果看上去一切正常 | [#86](https://github.com/DavidPal/whitespace-format/pull/86) |
+|  | 要检查的文件不存在时不提醒，结果看上去一切正常 | [#86](https://github.com/DavidPal/whitespace-format/pull/86)（已合并） |
 | [Diamomond/DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | 机器人每天要重启才知道换了一天，另修三处相关问题 | [#2](https://github.com/Diamomond/DonnerstagBot/pull/2) |
 | [HoneyPony/poniescript](https://github.com/HoneyPony/poniescript) | 变量要用到后面一个类里的值时，推断不出类型 | [#73](https://github.com/HoneyPony/poniescript/pull/73) |
 | [ImperialCollegeLondon/FROG](https://github.com/ImperialCollegeLondon/FROG) | 测量脚本停在“移动中”这一步不再继续 | [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) |
@@ -1120,6 +1155,8 @@ README 里有一段话，说[想了很多办法防止内存泄漏](https://githu
 | [Yj1024-dot/-](https://github.com/Yj1024-dot/-) | 拿到钥匙再回到出口，门不见了；踩到陷阱，血量直接变成了伤害的数字 | [#2](https://github.com/Yj1024-dot/-/pull/2) |
 | [ZevEisenberg/Keyb](https://github.com/ZevEisenberg/Keyb) | 新的编号要到下一次才用得上，发布前得先空做一遍 | [#62](https://github.com/ZevEisenberg/Keyb/pull/62) |
 | [ZhuNemo/locus-earth](https://github.com/ZhuNemo/locus-earth) | 手机上一直缩小，地球会从画面里消失 | [#8](https://github.com/ZhuNemo/locus-earth/pull/8) |
+| [alexfikl/pycaputo](https://github.com/alexfikl/pycaputo) | 每一步走得比要求的大，没有提示 | [#110](https://github.com/alexfikl/pycaputo/pull/110) |
+|  | 两个例子的求导公式写错，要多算几遍 | [#111](https://github.com/alexfikl/pycaputo/pull/111) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | 免费账号无法上传，非英文文件名变成乱码 | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
 | [arcann/config_wrangler](https://github.com/arcann/config_wrangler) | 没有配置文件时，不能只从环境变量读取 | [#8](https://github.com/arcann/config_wrangler/pull/8) |
 | [armink/FlashDB](https://github.com/armink/FlashDB) | 写满以后再打开“覆盖旧记录”，还是写不进去 | [#462](https://github.com/armink/FlashDB/pull/462) |
@@ -1149,7 +1186,7 @@ README 里有一段话，说[想了很多办法防止内存泄漏](https://githu
 | [julez-dev/chatuino](https://github.com/julez-dev/chatuino) | 很多终端里看不到表情图片，想加上 Sixel | [#137](https://github.com/julez-dev/chatuino/pull/137) |
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | 算出的目录大小比实际占用的大 | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | 管理员停用的节点会被程序重新启用 | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
-| [jverzani/AMRVW.jl](https://github.com/jverzani/AMRVW.jl) | 换成精度更高的数以后，算出来的根是错的 | [#39](https://github.com/jverzani/AMRVW.jl/pull/39) |
+| [jverzani/AMRVW.jl](https://github.com/jverzani/AMRVW.jl) | 换成精度更高的数以后，算出来的根是错的 | [#39](https://github.com/jverzani/AMRVW.jl/pull/39)（已合并） |
 | [leod/posh](https://github.com/leod/posh) | 把一组数据放进另一组，就编译不过 | [#205](https://github.com/leod/posh/pull/205) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | 部分动画没有导出，另修几处导出时的崩溃 | [#7](https://github.com/lifelandman/omUlette/pull/7) |
 | [miaotony/NUAA_ClassSchedule](https://github.com/miaotony/NUAA_ClassSchedule) | 连着上三节的课，在日历里变成两条；周次一个一个列出来 | [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49) |
@@ -1172,6 +1209,9 @@ README 里有一段话，说[想了很多办法防止内存泄漏](https://githu
 |  | 四精度取整有时差 1 | [#46](https://github.com/ryanmaguire/libtmpl/pull/46) |
 | [scottli139/vividmark](https://github.com/scottli139/vividmark) | 缺少打开、修改、保存的完整测试 | [#15](https://github.com/scottli139/vividmark/pull/15) |
 | [serranocirrus/getActualClientRect](https://github.com/serranocirrus/getActualClientRect) | 页面滚动到底部时，量出的位置有偏差 | [#10](https://github.com/serranocirrus/getActualClientRect/pull/10) |
+| [shuixuanle/QQBotLauncher](https://github.com/shuixuanle/QQBotLauncher) | 新建或编辑机器人时，点“保存”就报错 | [#1](https://github.com/shuixuanle/QQBotLauncher/pull/1) |
+|  | 配置文件没读出来时再保存，示例会盖掉原来的列表 | [#2](https://github.com/shuixuanle/QQBotLauncher/pull/2) |
+|  | 重启以后过几秒，新程序又被关掉 | [#3](https://github.com/shuixuanle/QQBotLauncher/pull/3) |
 | [sorairolake/lzip-go](https://github.com/sorairolake/lzip-go) | 压缩空文件会得到损坏的文件 | [#180](https://github.com/sorairolake/lzip-go/pull/180) |
 |  | 几种情况下会丢失原文件或覆盖已有文件 | [#181](https://github.com/sorairolake/lzip-go/pull/181) |
 |  | 用空缓冲区读取时卡死 | [#182](https://github.com/sorairolake/lzip-go/pull/182) |

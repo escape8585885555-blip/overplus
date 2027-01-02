@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2010. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of January 1, 2027, this page covers 98 pull requests across 62 projects. Maintainers of eleven projects have [written back](README.md#letters-back), and nine projects have merged twelve of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. One more I withdrew myself, and the reason is in [the project list](docs/projects.md#looked-at-and-left). “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of January 2, 2027, this page covers 103 pull requests across 64 projects. Maintainers of twelve projects have [written back](README.md#letters-back), and eleven projects have merged fifteen of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. One more I withdrew myself, and the reason is in [the project list](docs/projects.md#looked-at-and-left). “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -207,7 +207,7 @@ Pull request [#122](https://github.com/atusy/ftExtra/pull/122)<br>
 </details>
 
 <details>
-<summary><b>AMRVW.jl</b>: finds the roots of polynomials in Julia, by John Verzani since November 2019</summary>
+<summary><a id="amrvw"></a><b>AMRVW.jl</b>: finds the roots of polynomials in Julia, by John Verzani since November 2019</summary>
 <br>
 
 Where does a polynomial equal zero? Once the degree is high, it is hard to work out both quickly and accurately. AMRVW.jl uses a method published by a group of mathematicians. John Verzani started it in November 2019 and was still making it faster and fixing problems in October 2026.
@@ -216,8 +216,25 @@ In December 2020 John [wrote down an odd result](https://github.com/jverzani/AMR
 
 I ran the same example and first got an error. With that fixed it ran to the end, but the first root was still the wrong −3.813 from back then. Without the answers John had left, I might have stopped there. Then I tried something much simpler, x² − 3x + 2. The roots should be 1 and 2, and out came 1.5 and 1.333. One step looks at whether a number is positive or negative, and with these numbers it turned −1 into 0. Now all fifteen roots match.
 
-Pull request [#39](https://github.com/jverzani/AMRVW.jl/pull/39)<br>
+On January 1, 2027, John wrote that it looked great, said thanks, and merged it the same day.
+
+Pull request [#39](https://github.com/jverzani/AMRVW.jl/pull/39) (merged)<br>
 <sub>I used ArbNumerics 1.6.3. Which version was used back then, and which two errors had been fixed first, can no longer be found out.</sub>
+
+</details>
+
+<details>
+<summary><b>pycaputo</b>: fractional calculus in Python, by Alexandru Fikl since March 2023</summary>
+<br>
+
+You can take a derivative once, or twice. What about half a time? There really is such a thing in mathematics. It is called fractional calculus, and it describes changes that depend on the past, such as the firing of a neuron. pycaputo brings many of the methods together. Alexandru Fikl started it in March 2023, and nearly all of its more than 900 commits are Alexandru’s own. The README says that it is still far from its goal and very experimental.
+
+Nobody had reported these two. I found them while reading the code. To do the calculation, a stretch of time is cut into many small steps. I asked for steps of 0.1 from 0 to 0.3, which should be three steps, but the program took two steps of 0.15 and said nothing. Bigger steps usually mean bigger errors. On a computer, 0.3 divided by 0.1 comes out as 2.9999999999999996, and when the decimals are dropped, that leaves 2. Now it takes one more step when the division doesn’t come out even, so no step is bigger than you asked for.
+
+The library also comes with 27 example systems that are ready to use. Two of them had a mistake in the formula for the derivative. One was missing a square, and the other had the wrong sign. In the cases I tried the answers were still right and only took more work to reach. I fixed both and added a test that checks all 27.
+
+Pull requests [#110](https://github.com/alexfikl/pycaputo/pull/110) · [#111](https://github.com/alexfikl/pycaputo/pull/111)<br>
+<sub>Only tested on Linux with Python 3.13. Because the number of steps changes, the same settings may give slightly different results than before.</sub>
 
 </details>
 
@@ -575,6 +592,21 @@ Pull request [#62](https://github.com/ZevEisenberg/Keyb/pull/62)<br>
 
 </details>
 
+<details>
+<summary><b>QQBotLauncher</b>: several QQ bots in one window, by Strix since October 2026</summary>
+<br>
+
+If you run several bots for the chat app QQ on your own computer, you have to open a pile of black windows every time you turn it on. Strix made this small Windows tool so that starting them, stopping them and reading their logs all happen in one window.
+
+One entry in the changelog is called “all my bots are gone”. After an update, the list on the left showed nothing but an example bot. Strix traced it to a configuration file being read from another place, and fixed it. I wondered whether anything else could lead to the same thing, and something could. If the file couldn’t be read at the moment the program opened, the window showed the example instead. Change as little as the number of log lines after that, and saving would write the example over your own list. Now it explains what went wrong, won’t save for the time being, and leaves the file alone.
+
+I came across two more while trying it out. Saving a new or edited bot ended in an error, and nothing was saved. And if a program had its own stop command, restarting it worked at first, but a few seconds later the new one was closed too.
+
+Pull requests [#1](https://github.com/shuixuanle/QQBotLauncher/pull/1) · [#2](https://github.com/shuixuanle/QQBotLauncher/pull/2) · [#3](https://github.com/shuixuanle/QQBotLauncher/pull/3)<br>
+<sub>Tested on Windows with stand-in programs. I have not connected it to a real QQ bot.</sub>
+
+</details>
+
 ## For games, web pages and small devices
 
 <p><img src="assets/play.svg" width="100%" alt="Blocky pigs, an egg out walking, a tilted web page, and a chip with a lotus on it"></p>
@@ -806,7 +838,9 @@ Both problems only happen on Windows. One was [reported by a user](https://githu
 
 On January 1, 2027 I added one more, and this one has nothing to do with Windows. If a file had been renamed but the command still used the old name, nothing was said, and the result looked fine. Now it says which file it can’t find, and then goes on with the rest.
 
-Pull requests [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76) (closed, fixed by the author) · [#86](https://github.com/DavidPal/whitespace-format/pull/86)<br>
+David merged the first and the last of these the same day, and the later one went out in 0.0.22.
+
+Pull requests [#75](https://github.com/DavidPal/whitespace-format/pull/75) (merged) · [#76](https://github.com/DavidPal/whitespace-format/pull/76) (closed, fixed by the author) · [#86](https://github.com/DavidPal/whitespace-format/pull/86) (merged)<br>
 <sub>Not tested on a real Windows computer. #76 was tested with Wine.</sub>
 
 </details>
@@ -1089,6 +1123,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 - [ftExtra #122](https://github.com/atusy/ftExtra/pull/122) only takes effect when you turn it on. With it, tables hold placeholders at first, so automatic column widths come out too wide. It is best to give the columns with references a fixed width.
 - [Keyb #62](https://github.com/ZevEisenberg/Keyb/pull/62) changes the Xcode build settings. The app is now built with a temporary copy of Info.plist that is made each time, and the original is left alone. Another script that reads `CURRENT_PROJECT_VERSION` directly during the same build may still see the old number.
 - [Mutaml #55](https://github.com/jmid/mutaml/pull/55): the new `--pp` option reads binary files made by Dune. Please only give it files from your own build, never ones you don’t trust.
+- [QQBotLauncher #3](https://github.com/shuixuanle/QQBotLauncher/pull/3) changes how programs are started, stopped and restarted. “Force stop” no longer runs the stop command first.
 
 <details>
 <summary><b>The same fixes as a list</b></summary>
@@ -1101,9 +1136,9 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | A newly supplied logo changed color, white lines appeared between blocks of color, a frame had different heights in two files, and three checks before printing were wrong | [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6) |
 | [An7ar35/ctune](https://github.com/An7ar35/ctune) | The interface was only in English, and tabs with Chinese labels had too wide a click area | [#41](https://github.com/An7ar35/ctune/pull/41) |
 | [Caleb9/syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | Videos in the album were only shown as a still picture | [#44](https://github.com/Caleb9/syno-photo-frame/pull/44) |
-| [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | On Windows, `--exclude` did not match paths with backslashes, so excluded files were still changed | [#75](https://github.com/DavidPal/whitespace-format/pull/75) |
+| [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | On Windows, `--exclude` did not match paths with backslashes, so excluded files were still changed | [#75](https://github.com/DavidPal/whitespace-format/pull/75) (merged) |
 |  | Crash on Windows when the output is redirected to a file | [#76](https://github.com/DavidPal/whitespace-format/pull/76) (closed, fixed by the author) |
-|  | Nothing was said when a file to check didn’t exist, and the result looked fine | [#86](https://github.com/DavidPal/whitespace-format/pull/86) |
+|  | Nothing was said when a file to check didn’t exist, and the result looked fine | [#86](https://github.com/DavidPal/whitespace-format/pull/86) (merged) |
 | [Diamomond/DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | The bot had to be restarted every day to notice the date had changed, plus three related problems | [#2](https://github.com/Diamomond/DonnerstagBot/pull/2) |
 | [HoneyPony/poniescript](https://github.com/HoneyPony/poniescript) | The type of a variable could not be worked out when it used a value from a class further down | [#73](https://github.com/HoneyPony/poniescript/pull/73) |
 | [ImperialCollegeLondon/FROG](https://github.com/ImperialCollegeLondon/FROG) | Measure scripts stalled at the “Moving to...” step | [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) |
@@ -1120,6 +1155,8 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [Yj1024-dot/-](https://github.com/Yj1024-dot/-) | The door was gone when you came back with the key; a trap set the health to its damage | [#2](https://github.com/Yj1024-dot/-/pull/2) |
 | [ZevEisenberg/Keyb](https://github.com/ZevEisenberg/Keyb) | A new build number was only used by the next build, so every release had to be built twice | [#62](https://github.com/ZevEisenberg/Keyb/pull/62) |
 | [ZhuNemo/locus-earth](https://github.com/ZhuNemo/locus-earth) | On a phone, the globe vanished when you kept zooming out | [#8](https://github.com/ZhuNemo/locus-earth/pull/8) |
+| [alexfikl/pycaputo](https://github.com/alexfikl/pycaputo) | Steps were bigger than requested, without any warning | [#110](https://github.com/alexfikl/pycaputo/pull/110) |
+|  | Two example systems had a mistake in the derivative and took more work to solve | [#111](https://github.com/alexfikl/pycaputo/pull/111) |
 | [alexmi256/gofile-uploader](https://github.com/alexmi256/gofile-uploader) | Uploads failed for free accounts, and non-ASCII file names were garbled | [#21](https://github.com/alexmi256/gofile-uploader/pull/21) |
 | [arcann/config_wrangler](https://github.com/arcann/config_wrangler) | Without a configuration file, settings could not be read from environment variables alone | [#8](https://github.com/arcann/config_wrangler/pull/8) |
 | [armink/FlashDB](https://github.com/armink/FlashDB) | Once the log was full, allowing it to write over old records had no effect | [#462](https://github.com/armink/FlashDB/pull/462) |
@@ -1149,7 +1186,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [julez-dev/chatuino](https://github.com/julez-dev/chatuino) | Emotes could not be shown as pictures in many terminals, and Sixel was wanted | [#137](https://github.com/julez-dev/chatuino/pull/137) |
 | [jupyterhub/docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | The reported directory size was larger than the space actually used | [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) |
 |  | Nodes cordoned by an administrator were made schedulable again | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
-| [jverzani/AMRVW.jl](https://github.com/jverzani/AMRVW.jl) | With higher-precision numbers, the roots came out wrong | [#39](https://github.com/jverzani/AMRVW.jl/pull/39) |
+| [jverzani/AMRVW.jl](https://github.com/jverzani/AMRVW.jl) | With higher-precision numbers, the roots came out wrong | [#39](https://github.com/jverzani/AMRVW.jl/pull/39) (merged) |
 | [leod/posh](https://github.com/leod/posh) | Code with one group of inputs inside another did not compile | [#205](https://github.com/leod/posh/pull/205) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | Some animations were not exported, plus several crashes during export | [#7](https://github.com/lifelandman/omUlette/pull/7) |
 | [miaotony/NUAA_ClassSchedule](https://github.com/miaotony/NUAA_ClassSchedule) | Three periods in a row became two calendar events, and weeks were listed one by one | [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49) |
@@ -1172,6 +1209,9 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | Quadruple-precision floor and ceil were sometimes off by one | [#46](https://github.com/ryanmaguire/libtmpl/pull/46) |
 | [scottli139/vividmark](https://github.com/scottli139/vividmark) | No tests for opening, editing and saving from start to finish | [#15](https://github.com/scottli139/vividmark/pull/15) |
 | [serranocirrus/getActualClientRect](https://github.com/serranocirrus/getActualClientRect) | Measured positions were off when the page was scrolled to the bottom | [#10](https://github.com/serranocirrus/getActualClientRect/pull/10) |
+| [shuixuanle/QQBotLauncher](https://github.com/shuixuanle/QQBotLauncher) | Saving a new or edited bot ended in an error | [#1](https://github.com/shuixuanle/QQBotLauncher/pull/1) |
+|  | If the configuration couldn’t be read, saving wrote the example over your own list | [#2](https://github.com/shuixuanle/QQBotLauncher/pull/2) |
+|  | A few seconds after a restart, the new program was closed too | [#3](https://github.com/shuixuanle/QQBotLauncher/pull/3) |
 | [sorairolake/lzip-go](https://github.com/sorairolake/lzip-go) | Compressing an empty file produced a corrupt file | [#180](https://github.com/sorairolake/lzip-go/pull/180) |
 |  | Several cases where the original file was lost or an existing file was overwritten | [#181](https://github.com/sorairolake/lzip-go/pull/181) |
 |  | Reading into an empty buffer never returned | [#182](https://github.com/sorairolake/lzip-go/pull/182) |

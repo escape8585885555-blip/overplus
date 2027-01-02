@@ -12,10 +12,10 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 
 ## Sent
 
-98 pull requests in 62 projects, 12 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
+103 pull requests in 64 projects, 15 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
 
 <details>
-<summary><b>Show the 62 projects</b></summary>
+<summary><b>Show the 64 projects</b></summary>
 <br>
 
 | Project | The problem |
@@ -40,7 +40,7 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 | [docker-image-cleaner](https://github.com/jupyterhub/docker-image-cleaner) | Directory sizes come out too large [#123](https://github.com/jupyterhub/docker-image-cleaner/issues/123)<br><sub>Pull requests [#193](https://github.com/jupyterhub/docker-image-cleaner/pull/193) · [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194)</sub> |
 | [jparse](https://github.com/xexyl/jparse) | Invalid UTF-8 is accepted without an error [#31](https://github.com/xexyl/jparse/issues/31)<br><sub>Pull requests [#80](https://github.com/xexyl/jparse/pull/80) (merged) · [#81](https://github.com/xexyl/jparse/pull/81) (merged) · [#82](https://github.com/xexyl/jparse/pull/82) (merged) · [#83](https://github.com/xexyl/jparse/pull/83) · [#84](https://github.com/xexyl/jparse/pull/84) · [#85](https://github.com/xexyl/jparse/pull/85) · [#86](https://github.com/xexyl/jparse/pull/86)</sub> |
 | [rstcheck-core](https://github.com/rstcheck/rstcheck-core) | Link targets that are used get reported as unused [#4](https://github.com/rstcheck/rstcheck-core/issues/4)<br><sub>Pull requests [#127](https://github.com/rstcheck/rstcheck-core/pull/127) · [#128](https://github.com/rstcheck/rstcheck-core/pull/128)</sub> |
-| [whitespace-format](https://github.com/DavidPal/whitespace-format) | Exclude rules do not work on Windows [#74](https://github.com/DavidPal/whitespace-format/issues/74)<br><sub>Pull requests [#75](https://github.com/DavidPal/whitespace-format/pull/75) · [#76](https://github.com/DavidPal/whitespace-format/pull/76) (closed, fixed by the author) · [#86](https://github.com/DavidPal/whitespace-format/pull/86)</sub> |
+| [whitespace-format](https://github.com/DavidPal/whitespace-format) | Exclude rules do not work on Windows [#74](https://github.com/DavidPal/whitespace-format/issues/74)<br><sub>Pull requests [#75](https://github.com/DavidPal/whitespace-format/pull/75) (merged) · [#76](https://github.com/DavidPal/whitespace-format/pull/76) (closed, fixed by the author) · [#86](https://github.com/DavidPal/whitespace-format/pull/86) (merged)</sub> |
 | [lzip-go](https://github.com/sorairolake/lzip-go) | Compressing an empty file gives a damaged file. Found while reading the code<br><sub>Pull requests [#180](https://github.com/sorairolake/lzip-go/pull/180) · [#181](https://github.com/sorairolake/lzip-go/pull/181) · [#182](https://github.com/sorairolake/lzip-go/pull/182) · [#183](https://github.com/sorairolake/lzip-go/pull/183)</sub> |
 | [zserio-cpp17](https://github.com/ndsev/zserio-cpp17) | Warnings are missed when the log contains a square bracket [#109](https://github.com/ndsev/zserio-cpp17/issues/109)<br><sub>Pull requests [#157](https://github.com/ndsev/zserio-cpp17/pull/157) · [#158](https://github.com/ndsev/zserio-cpp17/pull/158)</sub> |
 | [log4js-appender-cloudwatch](https://github.com/xseman/log4js-appender-cloudwatch) | The whole program exits when CloudWatch cannot be reached [#11](https://github.com/xseman/log4js-appender-cloudwatch/issues/11)<br><sub>Pull request [#29](https://github.com/xseman/log4js-appender-cloudwatch/pull/29) (merged)</sub> |
@@ -79,9 +79,11 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 | [Maze Hero (迷宫勇者)](https://github.com/Yj1024-dot/-) | The author asked for mistakes in the code to be pointed out. The door is gone when you come back with the key, and a trap sets the health to its damage<br><sub>Pull request [#2](https://github.com/Yj1024-dot/-/pull/2)</sub> |
 | [PonieScript](https://github.com/HoneyPony/poniescript) | The type of a variable cannot be worked out when it uses a value from a class further down [#61](https://github.com/HoneyPony/poniescript/issues/61)<br><sub>Pull request [#73](https://github.com/HoneyPony/poniescript/pull/73)</sub> |
 | [posh](https://github.com/leod/posh) | Code with one group of inputs inside another does not compile [#195](https://github.com/leod/posh/issues/195)<br><sub>Pull request [#205](https://github.com/leod/posh/pull/205)</sub> |
-| [AMRVW.jl](https://github.com/jverzani/AMRVW.jl) | With higher-precision numbers, the roots come out wrong [#7](https://github.com/jverzani/AMRVW.jl/issues/7)<br><sub>Pull request [#39](https://github.com/jverzani/AMRVW.jl/pull/39)</sub> |
+| [AMRVW.jl](https://github.com/jverzani/AMRVW.jl) | With higher-precision numbers, the roots come out wrong [#7](https://github.com/jverzani/AMRVW.jl/issues/7)<br><sub>Pull request [#39](https://github.com/jverzani/AMRVW.jl/pull/39) (merged)</sub> |
 | [screenshoter](https://github.com/mingalevme/screenshoter) | The README says that memory use isn’t stable over long runs. Found one place where browser space was never closed<br><sub>Pull request [#59](https://github.com/mingalevme/screenshoter/pull/59)</sub> |
 | [Mutaml](https://github.com/jmid/mutaml) | With Dune, the list of changes is lost the next time you build [#16](https://github.com/jmid/mutaml/issues/16)<br><sub>Pull request [#55](https://github.com/jmid/mutaml/pull/55)</sub> |
+| [QQBotLauncher](https://github.com/shuixuanle/QQBotLauncher) | If the configuration can’t be read, saving writes the example over your own list of bots. Came up while trying it out<br><sub>Pull requests [#1](https://github.com/shuixuanle/QQBotLauncher/pull/1) · [#2](https://github.com/shuixuanle/QQBotLauncher/pull/2) · [#3](https://github.com/shuixuanle/QQBotLauncher/pull/3)</sub> |
+| [pycaputo](https://github.com/alexfikl/pycaputo) | Calculations take bigger steps than requested. Found while reading the code<br><sub>Pull requests [#110](https://github.com/alexfikl/pycaputo/pull/110) · [#111](https://github.com/alexfikl/pycaputo/pull/111)</sub> |
 
 Some problems turned up in testing, others in a reply from a maintainer. A pull request counts once, even when it fixes several things.
 
