@@ -12,10 +12,10 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 
 ## Sent
 
-103 pull requests in 64 projects, 16 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
+108 pull requests in 69 projects, 16 merged so far. The story of each project is in [Fixes so far](../FIXES.md).
 
 <details>
-<summary><b>Show the 64 projects</b></summary>
+<summary><b>Show the 69 projects</b></summary>
 <br>
 
 | Project | The problem |
@@ -84,6 +84,11 @@ Everything below is as of January 1, 2027, and comes from public issues, public 
 | [Mutaml](https://github.com/jmid/mutaml) | With Dune, the list of changes is lost the next time you build [#16](https://github.com/jmid/mutaml/issues/16)<br><sub>Pull request [#55](https://github.com/jmid/mutaml/pull/55)</sub> |
 | [QQBotLauncher](https://github.com/shuixuanle/QQBotLauncher) | If the configuration can’t be read, saving writes the example over your own list of bots. Came up while trying it out<br><sub>Pull requests [#1](https://github.com/shuixuanle/QQBotLauncher/pull/1) · [#2](https://github.com/shuixuanle/QQBotLauncher/pull/2) · [#3](https://github.com/shuixuanle/QQBotLauncher/pull/3)</sub> |
 | [pycaputo](https://github.com/alexfikl/pycaputo) | Calculations take bigger steps than requested. Found while reading the code<br><sub>Pull requests [#110](https://github.com/alexfikl/pycaputo/pull/110) · [#111](https://github.com/alexfikl/pycaputo/pull/111)</sub> |
+| [LyricEcho](https://github.com/tianyahechu77/lyric-echo) | The README says that one person is too slow and help is welcome. Edits to one song went to another that was playing<br><sub>Pull request [#1](https://github.com/tianyahechu77/lyric-echo/pull/1)</sub> |
+| [FenJue (焚诀)](https://github.com/DuangzZZ/FenJue) | The README asks for help improving it. Exercises without a video left a large blank area and no note<br><sub>Pull request [#1](https://github.com/DuangzZZ/FenJue/pull/1)</sub> |
+| [FFmpegLiteGUI](https://github.com/kli2013/FFmpegLiteGUI) | The last frame or two are black when a small video is slowed to the length of the larger one [update notes](https://github.com/kli2013/FFmpegLiteGUI#readme)<br><sub>Pull request [#2](https://github.com/kli2013/FFmpegLiteGUI/pull/2)</sub> |
+| [CLU](https://github.com/fish2000/CLU) | Doesn’t work on Windows. This fixes one piece, looking up folders [#3](https://github.com/fish2000/CLU/issues/3)<br><sub>Pull request [#30](https://github.com/fish2000/CLU/pull/30)</sub> |
+| [lunar-python](https://github.com/6tail/lunar-python) | The author hoped for more accurate parameters for the new moon [#35](https://github.com/6tail/lunar-python/pull/35)<br><sub>Pull request [#47](https://github.com/6tail/lunar-python/pull/47)</sub> |
 
 Some problems turned up in testing, others in a reply from a maintainer. A pull request counts once, even when it fixes several things.
 
@@ -132,7 +137,7 @@ If you happen to have it and would like to try, you can describe what you see in
 | [z2kplus](https://github.com/kosak/z2kplus) [#54](https://github.com/kosak/z2kplus/issues/54) | What the search should return is for the author to decide |
 | [flowy](https://github.com/flowy-code/flowy) [#15](https://github.com/flowy-code/flowy/issues/15) | It may be a design choice, which is for the authors to decide |
 | [stage-left](https://github.com/chris48s/stage-left) [#155](https://github.com/chris48s/stage-left/issues/155) | The person who reported it has already described the fix |
-| [lunar-python](https://github.com/6tail/lunar-python) [#17](https://github.com/6tail/lunar-python/issues/17) | I sent [a change](https://github.com/6tail/lunar-python/pull/44) and then withdrew it. The lunar month in question, in 2057, begins within seconds of midnight, and the observatory itself says that its calendar may be off by a day there, so the program can’t be called wrong. The author had already [discussed the same change](https://github.com/6tail/lunar-python/pull/35), and I had missed that |
+| [lunar-python](https://github.com/6tail/lunar-python) [#17](https://github.com/6tail/lunar-python/issues/17) | I sent [a change](https://github.com/6tail/lunar-python/pull/44) and then withdrew it. The lunar month in question, in 2057, begins within seconds of midnight, and the observatory itself says that its calendar may be off by a day there, so the program can’t be called wrong. The author had already [discussed the same change](https://github.com/6tail/lunar-python/pull/35), and I had missed that. I later sent another one that follows the author’s idea, [#47](https://github.com/6tail/lunar-python/pull/47) |
 
 In a few other projects the authors already work with AI tools, so I did not look further and kept the time for others.
 

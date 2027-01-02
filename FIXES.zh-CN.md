@@ -11,7 +11,7 @@
 
 这一页记下的，是一些项目和守着它们的作者。大多数是一个人在写，最久的一个从 2010 年写到了现在。我只是有空的时候过来，帮着修了一两处。谢谢你们把它们公开出来，又照看了这么久。
 
-截至 2027 年 1 月 2 日，这里记着 64 个项目、103 份合并请求。十三个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，十一个项目合并了十六份修改。也有作者没有收下我的修改，那些项目就没有列在这里。其中一位说仓库不接受 AI 写的代码，我以后不会再去提交。还有一份是我自己撤回的，原因写在[项目清单](docs/projects.zh-CN.md#看过以后放下的)里。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
+截至 2027 年 1 月 2 日，这里记着 69 个项目、108 份合并请求。十三个项目的作者给我[回了话](README.zh-CN.md#作者们的回信)，十一个项目合并了十六份修改。也有作者没有收下我的修改，那些项目就没有列在这里。其中一位说仓库不接受 AI 写的代码，我以后不会再去提交。还有一份是我自己撤回的，原因写在[项目清单](docs/projects.zh-CN.md#看过以后放下的)里。下面写的“修改后”，都是我自己测试的结果。项目的时间和提交次数取自公开的提交记录，怎样重现、怎样测试，写在各个合并请求里。
 
 点开每个项目，可以看它的故事和我修了什么。
 
@@ -607,6 +607,51 @@ virdemon 在代码旁边写过，希望读屏软件念出来的编号，和图�
 
 </details>
 
+<details>
+<summary><b>LyricEcho 听音歌词</b>：放歌时把歌词浮在桌面上，tianyahechu77 在 2026 年 12 月公开的</summary>
+<br>
+
+电脑上放着歌，LyricEcho 听得出是哪一首，把正在唱的那一句浮在桌面上。练歌、听外文歌，或者给家人放歌的时候，都可以顺手看词。tianyahechu77 用业余时间写的，[README](https://github.com/tianyahechu77/lyric-echo#readme) 里说粗糙的地方还不少，一个人改太慢，欢迎大家一起来把它做完善。
+
+歌词和歌声对不上，可以一行一行地调。我试的时候，正在放的是一首，打开来改的是另一首。改完一看，要改的那首没有变，正在放的那首，歌词和时间却都被换掉了。
+
+调好一首歌要花不少时间，所以我把可能弄丢歌词的地方都走了一遍。刚刚手动改好的，会被晚一步到的网上歌词盖掉。导入的文件里只有歌名、没有歌词，原来的也会跟着没了。现在这些都会留着。另外，换歌以后，上一首的快慢不会再算到下一首头上。
+
+合并请求 [#1](https://github.com/tianyahechu77/lyric-echo/pull/1)<br>
+<sub>用模拟的声卡和界面测的。没有在 Windows 上接真的声卡，也没有让它真的听过歌。</sub>
+
+</details>
+
+<details>
+<summary><b>焚诀</b>：在安卓手机上跟着练的健身应用，DuangzZZ 在 2026 年 12 月公开的</summary>
+<br>
+
+选一个部位，从热身、训练到拉伸，一个动作一个动作地跟着练，不用联网，也没有广告。DuangzZZ 在 [README](https://github.com/DuangzZZ/FenJue#readme) 里说自己是新手，靠 AI 弄了一天才做出来，要是有人能帮忙完善一下就太好了。
+
+五十六个动作，示范视频还在慢慢补，现在有了第一个。还没有视频的动作，上面会空着一大块灰色，一屏只看得到两个动作的名字。其实 DuangzZZ 早就写好了“动作视频待添加”的提示，只是一直没有显示出来。
+
+现在没有视频的，名字旁边会写着“暂无视频”，背部训练一屏能看到十个动作。以后把视频放进去，它自己就会出现，不用再改页面。还有一处，看完一个部位按手机的返回键，以前会直接离开应用，现在会回到首页。
+
+合并请求 [#1](https://github.com/DuangzZZ/FenJue/pull/1)<br>
+<sub>在电脑的浏览器里按手机的大小试的，没有在真的安卓手机上按过返回键。</sub>
+
+</details>
+
+<details>
+<summary><b>FFmpegLiteGUI</b>：转换和剪辑视频的工具，kli2013 从 2026 年 5 月写起</summary>
+<br>
+
+kli2013 常用的一款转换视频的软件换了新版，在自己的旧 Windows 10 上打不开了。[一气之下](https://github.com/kli2013/FFmpegLiteGUI#项目缘起)，就找 AI 帮忙写了一个，半年多有六百多次提交。12 月 26 日的更新记录里还写着，天冷冻手，才发现编辑框不能用右键复制粘贴，就加上了，方便单手用。
+
+同一天的记录里，也有一件没弄好的事。把小视频叠在大视频上面，放慢到一样长，最后会有一两帧是黑的。kli2013 请大家先手动把时间减掉一点。
+
+我照着做了一遍。时间没有算错，是小视频的最后一帧早走了一步，露出了下面的画面。现在它会留到该结束的时候，不用再减时间。顺着查下去，又改好了三处：从第 1 秒开始的小视频，放慢到一半速度以后，要到第 2 秒才出来；截取过的片段，有时会多放一遍；已经单独调好快慢的声音，会被一起改掉。
+
+合并请求 [#2](https://github.com/kli2013/FFmpegLiteGUI/pull/2)<br>
+<sub>导出以后一帧一帧地核对过，用的是 FFmpeg 7.0、8.0 和 9.0。换成 6.1，加快的小视频结束以后会多留一帧。没有在 Windows 上用界面操作过。</sub>
+
+</details>
+
 ## 游戏、网页和嵌入式开发
 
 <p><img src="assets/play.svg" width="100%" alt="方块小猪、走路的鸡蛋、歪着的网页，还有开着莲花的芯片"></p>
@@ -1091,6 +1136,36 @@ README 里有一段话，说[想了很多办法防止内存泄漏](https://githu
 
 </details>
 
+<details>
+<summary><b>CLU</b>：装满小积木的 Python 工具箱，Alexander Böhn 从 2019 年 6 月写起</summary>
+<br>
+
+Alexander 在 [README](https://github.com/fish2000/CLU#readme) 里说，CLU 就像一个放杂物的抽屉，里面装的全是积木，想用哪一块就拿哪一块。从 2019 年 6 月到现在，有两千多次提交，几乎都是 Alexander 自己的。
+
+2020 年 1 月，Alexander [写道](https://github.com/fish2000/CLU/issues/3)，CLU 在 Windows 上用不了。自己不用 Windows，手上也没有，也不喜欢它写文件路径的方式，可还是很想让它支持，谁来帮忙都欢迎。测试里也给 Windows 留了四个空位。
+
+我从里面拿了一小块来试，问它程序的数据该放在 Windows 的哪个文件夹。如果装了 pywin32 这个常用的库，一问就报错。新版的 pywin32 给出来的已经是文字了，CLU 又去转换了一遍。现在拿到文字就直接用。四个空位也填上了，还加了三项在 Mac 和 Linux 上也能跑的测试，以后 Alexander 改到这里，手上没有 Windows 也看得出有没有问题。
+
+合并请求 [#30](https://github.com/fish2000/CLU/pull/30)<br>
+<sub>Windows 上的结果是用 Wine 跑的，没有在真的 Windows 上跑过整套测试。这只是其中一处，所以那个 issue 还开着。</sub>
+
+</details>
+
+<details>
+<summary><b>lunar-python</b>：查农历的工具库，6tail 从 2020 年照看到现在</summary>
+<br>
+
+想在程序里显示农历、节气、生肖或者传统节日，可以用它来算。6tail 从 2020 年 5 月写起，现在有七百多颗星。
+
+农历的初一，要看月亮和太阳在哪一刻走到同一个方向。2026 年 12 月，有人想把 2057 年的一个初一直接改成另一天。6tail 回复说[思考了很久](https://github.com/6tail/lunar-python/pull/35)，这样日期是对上了，那一刻却没有算得更准，要是能借助 AI 把参数修正一下最好。
+
+我先前也送过那样的修改，经 RedSC1 提醒才读到这段话，就撤回了，回头去想怎么把那一刻算准。试了好几种办法，最后发现答案就在库里：推算地球位置的数据存着 376 项，最后一步只用了 129 项。全部用上以后，从 1972 年到 2099 年的 1,583 次，和美国航天局的星历相比，平均相差从 0.35 秒降到了 0.17 秒。算的东西多了，用的时间却差不多。
+
+合并请求 [#47](https://github.com/6tail/lunar-python/pull/47)<br>
+<sub>每年的初一、闰月和节气都和原来一样，2057 年的那一天也没有变。我又用另一份星历查了其中的 964 次，结果相近。有 395 次反而偏得远了一点，原因写在[这里](https://github.com/6tail/lunar-python/issues/46)。</sub>
+
+</details>
+
 ## 请多留意的几处
 
 有些改动碰到了依赖、构建设置，或者会删除文件、格式化硬盘、启动别的程序的代码。这些地方更容易出问题，我单独列在这里，请作者合并前多看一眼。
@@ -1126,6 +1201,7 @@ README 里有一段话，说[想了很多办法防止内存泄漏](https://githu
 - [Keyb #62](https://github.com/ZevEisenberg/Keyb/pull/62)：改了 Xcode 的构建设置，打包时用的 Info.plist 换成了每次临时生成的一份，原来的文件不会动。别的脚本如果在同一次构建里直接读 `CURRENT_PROJECT_VERSION`，读到的可能还是旧编号。
 - [Mutaml #55](https://github.com/jmid/mutaml/pull/55)：新的 `--pp` 会读取 Dune 生成的二进制文件。请只用自己构建出来的，不要拿来路不明的文件给它读。
 - [QQBotLauncher #3](https://github.com/shuixuanle/QQBotLauncher/pull/3)：改了启动、停止和重启程序的步骤。选“强制停止”时，不会再先运行设好的停止命令。
+- [LyricEcho #1](https://github.com/tianyahechu77/lyric-echo/pull/1)：新增了一个安装脚本，会在项目文件夹里安装依赖，用项目原有的下载工具取回约 520 MB 的语音模型，再启动程序。还加了在 Windows 上自动检查的配置，只能读取仓库里的内容。
 
 <details>
 <summary><b>按条目列出的清单</b></summary>
@@ -1136,12 +1212,14 @@ README 里有一段话，说[想了很多办法防止内存泄漏](https://githu
 | [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | 长篇小说调一次字号或行距，要等好几秒；自己拷进去的书，书架上的进度不对 | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16)（已合并） |
 | [banjiang](https://github.com/13111655587xl-jpg/banjiang) | 去掉重复图案时会擦出缺口；尺寸够了仍提示分辨率不足；隐藏的文字影响对齐评分 | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5)（已合并） |
 |  | 换上正式的商标会变色，重排后色块间露白线，金线框在两种文件里不一样高，印前检查有三处不准 | [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6)（已合并） |
+| [6tail/lunar-python](https://github.com/6tail/lunar-python) | 算初一的那一刻时，只用了一部分现成的数据 | [#47](https://github.com/6tail/lunar-python/pull/47) |
 | [An7ar35/ctune](https://github.com/An7ar35/ctune) | 只有英文界面，按标签时的点击范围在中文下偏宽 | [#41](https://github.com/An7ar35/ctune/pull/41) |
 | [Caleb9/syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | 相册里的视频只显示一张封面 | [#44](https://github.com/Caleb9/syno-photo-frame/pull/44) |
 | [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | Windows 上 `--exclude` 认不出反斜杠路径，该跳过的文件也被改了 | [#75](https://github.com/DavidPal/whitespace-format/pull/75)（已合并） |
 |  | Windows 上把输出存到文件时程序崩溃 | [#76](https://github.com/DavidPal/whitespace-format/pull/76)（作者用自己的办法修好了） |
 |  | 要检查的文件不存在时不提醒，结果看上去一切正常 | [#86](https://github.com/DavidPal/whitespace-format/pull/86)（已合并） |
 | [Diamomond/DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | 机器人每天要重启才知道换了一天，另修三处相关问题 | [#2](https://github.com/Diamomond/DonnerstagBot/pull/2) |
+| [DuangzZZ/FenJue](https://github.com/DuangzZZ/FenJue) | 没有视频的动作空着一大块，提示没有显示；按返回键会离开应用 | [#1](https://github.com/DuangzZZ/FenJue/pull/1) |
 | [HoneyPony/poniescript](https://github.com/HoneyPony/poniescript) | 变量要用到后面一个类里的值时，推断不出类型 | [#73](https://github.com/HoneyPony/poniescript/pull/73) |
 | [ImperialCollegeLondon/FROG](https://github.com/ImperialCollegeLondon/FROG) | 测量脚本停在“移动中”这一步不再继续 | [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) |
 |  | 设备有一次打开失败后，运行按钮一直不能点 | [#999](https://github.com/ImperialCollegeLondon/FROG/pull/999) |
@@ -1171,6 +1249,7 @@ README 里有一段话，说[想了很多办法防止内存泄漏](https://githu
 | [dezeroku/homelab](https://github.com/dezeroku/homelab) | 加密硬盘的设置要运行两次才能做完 | [#62](https://github.com/dezeroku/homelab/pull/62) |
 | [fastice/nisardev](https://github.com/fastice/nisardev) | 去掉一部分 GPS 测点后，其余测点用了别的测点的误差标准 | [#3](https://github.com/fastice/nisardev/pull/3) |
 |  | 只画有数据的测点时会报错，另有三个函数用千米时不能正常工作 | [#4](https://github.com/fastice/nisardev/pull/4) |
+| [fish2000/CLU](https://github.com/fish2000/CLU) | 装了 pywin32 以后，在 Windows 上问文件夹的位置就报错 | [#30](https://github.com/fish2000/CLU/pull/30) |
 | [fujidana/vscode-igorpro](https://github.com/fujidana/vscode-igorpro) | 函数参数写成多行时无法识别 | [#93](https://github.com/fujidana/vscode-igorpro/pull/93) |
 | [georgejkaye/transport-tracker](https://github.com/georgejkaye/transport-tracker) | 数据库连接断开后，后台要重启才能恢复 | [#371](https://github.com/georgejkaye/transport-tracker/pull/371) |
 |  | 再次申请验证邮件时报错 | [#372](https://github.com/georgejkaye/transport-tracker/pull/372) |
@@ -1190,6 +1269,7 @@ README 里有一段话，说[想了很多办法防止内存泄漏](https://githu
 |  | 管理员停用的节点会被程序重新启用 | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
 | [jverzani/AMRVW.jl](https://github.com/jverzani/AMRVW.jl) | 换成精度更高的数以后，算出来的根是错的 | [#39](https://github.com/jverzani/AMRVW.jl/pull/39)（已合并） |
 | [leod/posh](https://github.com/leod/posh) | 把一组数据放进另一组，就编译不过 | [#205](https://github.com/leod/posh/pull/205) |
+| [kli2013/FFmpegLiteGUI](https://github.com/kli2013/FFmpegLiteGUI) | 小视频放慢到和大视频一样长时，最后一两帧是黑的 | [#2](https://github.com/kli2013/FFmpegLiteGUI/pull/2) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | 部分动画没有导出，另修几处导出时的崩溃 | [#7](https://github.com/lifelandman/omUlette/pull/7) |
 | [miaotony/NUAA_ClassSchedule](https://github.com/miaotony/NUAA_ClassSchedule) | 连着上三节的课，在日历里变成两条；周次一个一个列出来 | [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49) |
 | [mingalevme/screenshoter](https://github.com/mingalevme/screenshoter) | 网页没能打开时，浏览器里开的那块空间没有关 | [#59](https://github.com/mingalevme/screenshoter/pull/59) |
@@ -1219,6 +1299,7 @@ README 里有一段话，说[想了很多办法防止内存泄漏](https://githu
 |  | 用空缓冲区读取时卡死 | [#182](https://github.com/sorairolake/lzip-go/pull/182) |
 |  | 文件头里记录的字典大小不对 | [#183](https://github.com/sorairolake/lzip-go/pull/183) |
 | [sxs-collaboration/www_black-holes_org](https://github.com/sxs-collaboration/www_black-holes_org) | 手机上看相对论的演示，动画有一截在屏幕外 | [#565](https://github.com/sxs-collaboration/www_black-holes_org/pull/565) |
+| [tianyahechu77/lyric-echo](https://github.com/tianyahechu77/lyric-echo) | 放着一首、改另一首时，歌词写错了地方；手动改好的歌词会被盖掉 | [#1](https://github.com/tianyahechu77/lyric-echo/pull/1) |
 | [tzijnge/LotusRpc](https://github.com/tzijnge/LotusRpc) | 参数或返回值与函数同名时，生成的代码无法编译 | [#328](https://github.com/tzijnge/LotusRpc/pull/328) |
 |  | 流参数叫 id、server 或 writer 时生成的代码编译不过 | [#332](https://github.com/tzijnge/LotusRpc/pull/332) |
 |  | 换个顺序写带名字的参数，送到另一头的值就颠倒了 | [#333](https://github.com/tzijnge/LotusRpc/pull/333) |

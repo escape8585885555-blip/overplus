@@ -12,10 +12,10 @@
 
 ## 已经提交的
 
-64 个项目，103 份合并请求，其中 16 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
+69 个项目，108 份合并请求，其中 16 份已经被作者合并。每个项目的故事在[修复记录](../FIXES.zh-CN.md)里。
 
 <details>
-<summary><b>展开 64 个项目</b></summary>
+<summary><b>展开 69 个项目</b></summary>
 <br>
 
 | 项目 | 原来的问题 |
@@ -84,6 +84,11 @@
 | [Mutaml](https://github.com/jmid/mutaml) | 和 Dune 一起用时，再构建一次，改动的记录就没了 [#16](https://github.com/jmid/mutaml/issues/16)<br><sub>合并请求 [#55](https://github.com/jmid/mutaml/pull/55)</sub> |
 | [QQBot 启动管理器](https://github.com/shuixuanle/QQBotLauncher) | 配置文件没读出来时再保存，示例会盖掉原来的机器人列表。试用时碰见的<br><sub>合并请求 [#1](https://github.com/shuixuanle/QQBotLauncher/pull/1) · [#2](https://github.com/shuixuanle/QQBotLauncher/pull/2) · [#3](https://github.com/shuixuanle/QQBotLauncher/pull/3)</sub> |
 | [pycaputo](https://github.com/alexfikl/pycaputo) | 计算时每一步走得比要求的大。读代码时发现的<br><sub>合并请求 [#110](https://github.com/alexfikl/pycaputo/pull/110) · [#111](https://github.com/alexfikl/pycaputo/pull/111)</sub> |
+| [LyricEcho](https://github.com/tianyahechu77/lyric-echo) | README 里说，一个人改太慢，欢迎一起完善。改着一首歌，写进了正在放的另一首<br><sub>合并请求 [#1](https://github.com/tianyahechu77/lyric-echo/pull/1)</sub> |
+| [焚诀](https://github.com/DuangzZZ/FenJue) | README 里说，希望有人帮忙完善。还没有视频的动作空着一大块，提示没有显示<br><sub>合并请求 [#1](https://github.com/DuangzZZ/FenJue/pull/1)</sub> |
+| [FFmpegLiteGUI](https://github.com/kli2013/FFmpegLiteGUI) | 小视频放慢到和大视频一样长时，最后有一两帧是黑的 [更新记录](https://github.com/kli2013/FFmpegLiteGUI#readme)<br><sub>合并请求 [#2](https://github.com/kli2013/FFmpegLiteGUI/pull/2)</sub> |
+| [CLU](https://github.com/fish2000/CLU) | 在 Windows 上用不了，这次先修了查文件夹位置的一处 [#3](https://github.com/fish2000/CLU/issues/3)<br><sub>合并请求 [#30](https://github.com/fish2000/CLU/pull/30)</sub> |
+| [lunar-python](https://github.com/6tail/lunar-python) | 希望能把算初一的参数修正得更准 [#35](https://github.com/6tail/lunar-python/pull/35)<br><sub>合并请求 [#47](https://github.com/6tail/lunar-python/pull/47)</sub> |
 
 有些问题是测试时碰见的，有些是作者回信时提到的。一份合并请求有时会一起改几处，这里只算一份。
 
@@ -132,7 +137,7 @@
 | [z2kplus](https://github.com/kosak/z2kplus) [#54](https://github.com/kosak/z2kplus/issues/54) | 搜索的正确结果应该是什么，要由作者来定 |
 | [flowy](https://github.com/flowy-code/flowy) [#15](https://github.com/flowy-code/flowy/issues/15) | 可能是设计上的选择，要由作者来定 |
 | [stage-left](https://github.com/chris48s/stage-left) [#155](https://github.com/chris48s/stage-left/issues/155) | 报告的人已经写明了改法 |
-| [lunar-python](https://github.com/6tail/lunar-python) [#17](https://github.com/6tail/lunar-python/issues/17) | 我交过[一份修改](https://github.com/6tail/lunar-python/pull/44)，又自己撤回了。2057 年那个初一落在半夜零点前后几十秒，天文台也写明历表上的这一天可能差一天，不能说是程序算错了。同样的改法，作者之前就[讨论过](https://github.com/6tail/lunar-python/pull/35)，是我提交前漏看了 |
+| [lunar-python](https://github.com/6tail/lunar-python) [#17](https://github.com/6tail/lunar-python/issues/17) | 我交过[一份修改](https://github.com/6tail/lunar-python/pull/44)，又自己撤回了。2057 年那个初一落在半夜零点前后几十秒，天文台也写明历表上的这一天可能差一天，不能说是程序算错了。同样的改法，作者之前就[讨论过](https://github.com/6tail/lunar-python/pull/35)，是我提交前漏看了。后来照作者的想法另做了一份，见 [#47](https://github.com/6tail/lunar-python/pull/47) |
 
 还有几个项目的作者已经在用 AI 工具了，我就没有往下看，把时间先留给别的项目。
 

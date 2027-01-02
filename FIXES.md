@@ -11,7 +11,7 @@
 
 This page is about a number of projects and the people who look after them. Most are written by one person, and the oldest goes back to 2010. I only stop by when I have some time, and help with one or two things. Thank you for making them public, and for looking after them for so long.
 
-As of January 2, 2027, this page covers 103 pull requests across 64 projects. Maintainers of thirteen projects have [written back](README.md#letters-back), and eleven projects have merged sixteen of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. One more I withdrew myself, and the reason is in [the project list](docs/projects.md#looked-at-and-left). “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
+As of January 2, 2027, this page covers 108 pull requests across 69 projects. Maintainers of thirteen projects have [written back](README.md#letters-back), and eleven projects have merged sixteen of the changes. Some authors decided not to take my changes, and their projects are not listed here. One of them said the project does not accept code written by AI, and I will not send anything there again. One more I withdrew myself, and the reason is in [the project list](docs/projects.md#looked-at-and-left). “With the change” below only describes my own test results. Dates and commit counts come from the public history of each project. How to reproduce and test each fix is described in its pull request.
 
 Open a project to read its story and what I fixed.
 
@@ -607,6 +607,51 @@ Pull requests [#1](https://github.com/shuixuanle/QQBotLauncher/pull/1) · [#2](h
 
 </details>
 
+<details>
+<summary><b>LyricEcho</b>: floats the lyrics on your desktop while a song plays, published by tianyahechu77 in December 2026</summary>
+<br>
+
+While music plays on your computer, LyricEcho works out which song it is and floats the line being sung on the desktop. It helps when you practice singing, listen to songs in another language, or play music for your family. tianyahechu77 wrote it in spare time. [The README](https://github.com/tianyahechu77/lyric-echo#readme) says that it is still rough in places, that one person alone is too slow, and that everyone is welcome to help finish it.
+
+When the lyrics don’t match the singing, you can adjust them line by line. When I tried it, one song was playing and I opened a different one to edit. Afterwards the one I meant to change was the same as before, and the one that was playing had lost its own lyrics and timing.
+
+Getting one song right takes a while, so I went through every place where lyrics could be lost. Lines you had just fixed by hand were replaced when lyrics from the internet arrived a moment later. Importing a file with a title but no lyrics wiped out the ones you had. Now they are all kept. Also, when the song changes, the speed measured for the last one no longer counts toward the next.
+
+Pull request [#1](https://github.com/tianyahechu77/lyric-echo/pull/1)<br>
+<sub>Tested with a simulated sound card and windows. I have not connected a real sound card on Windows or let it listen to a real song.</sub>
+
+</details>
+
+<details>
+<summary><b>FenJue (焚诀)</b>: a workout app to follow on an Android phone, published by DuangzZZ in December 2026</summary>
+<br>
+
+Pick a part of the body and follow along, one exercise after another, from warming up to stretching. It needs no internet connection and has no ads. In [the README](https://github.com/DuangzZZ/FenJue#readme) DuangzZZ, who is new to this, says it took a day of working with AI to get this far, and that it would be wonderful if someone could help improve it.
+
+There are fifty-six exercises. The videos are still being added, and the first one is in. An exercise without a video had a large gray area above its name, so only two names fit on the screen. DuangzZZ had in fact already written a note saying that the video was still to come. It just never showed up.
+
+Exercises without a video now say so next to the name, and ten of them fit on the first screen of the back workout. When a video is added, it appears by itself, with no change to the page. One more thing: the back button on the phone used to leave the app from a workout, and now it returns to the home page.
+
+Pull request [#1](https://github.com/DuangzZZ/FenJue/pull/1)<br>
+<sub>Tried in a browser on a computer, at the size of a phone. I have not pressed the back button on a real Android phone.</sub>
+
+</details>
+
+<details>
+<summary><b>FFmpegLiteGUI</b>: a tool for converting and editing video, by kli2013 since May 2026</summary>
+<br>
+
+A new version of the video converter kli2013 used would not open on an old Windows 10 computer. [In a fit of annoyance](https://github.com/kli2013/FFmpegLiteGUI#项目缘起), kli2013 had AI help write a new one, with more than 600 commits in a little over half a year. The notes for December 26 mention that only with cold fingers did it become clear that you couldn’t copy and paste with the right mouse button, so that was added, for working with one hand.
+
+The same notes list something that wasn’t right yet. When a small video is placed over a larger one and slowed down to the same length, the last frame or two are black. kli2013 asked everyone to take a little off the time by hand for now.
+
+I followed the same steps. The time had been worked out correctly, but the last frame of the small video left a moment too early and showed what was underneath. Now it stays until the end, and there is no need to shorten anything. Following that path, I fixed three more things. A small video set to start at second 1 only appeared at second 2 after being slowed to half speed. A clip that had been cut was sometimes played once more. And sound whose speed had been set separately was changed along with the picture.
+
+Pull request [#2](https://github.com/kli2013/FFmpegLiteGUI/pull/2)<br>
+<sub>I checked the exported video frame by frame with FFmpeg 7.0, 8.0 and 9.0. With 6.1, a small video that has been sped up stays one frame too long. I have not used the program’s windows on Windows.</sub>
+
+</details>
+
 ## For games, web pages and small devices
 
 <p><img src="assets/play.svg" width="100%" alt="Blocky pigs, an egg out walking, a tilted web page, and a chip with a lotus on it"></p>
@@ -1091,6 +1136,36 @@ Pull request [#55](https://github.com/jmid/mutaml/pull/55)<br>
 
 </details>
 
+<details>
+<summary><b>CLU</b>: a Python toolbox full of small building blocks, by Alexander Böhn since June 2019</summary>
+<br>
+
+In [the README](https://github.com/fish2000/CLU#readme) Alexander compares CLU to a junk drawer, except that the drawer is full of building sets and you can take out just the piece you want. Since June 2019 there have been more than 2,000 commits, nearly all of them Alexander’s own.
+
+In January 2020 Alexander [wrote](https://github.com/fish2000/CLU/issues/3) that CLU doesn’t work on Windows. Alexander doesn’t use Windows, doesn’t have it, and doesn’t like how it writes file paths, but would still love to support it, and any help would be welcome. The tests had four places left open for Windows too.
+
+I took out one small piece and asked it where a program should keep its data on Windows. With pywin32 installed, a library many people use, asking gave an error. Recent versions of pywin32 already return text, and CLU tried to convert it once more. Now the text is used as it is. The four open places are filled in, and there are three more tests that also run on a Mac or on Linux. When Alexander changes this part again, a problem will show up even without a Windows computer.
+
+Pull request [#30](https://github.com/fish2000/CLU/pull/30)<br>
+<sub>The Windows results come from Wine. I have not run the full tests on a real Windows computer. This is only one piece of it, so the issue stays open.</sub>
+
+</details>
+
+<details>
+<summary><b>lunar-python</b>: a library for the Chinese lunar calendar, looked after by 6tail since 2020</summary>
+<br>
+
+It works out lunar dates, solar terms, zodiac years and traditional festivals for other programs to show. 6tail started it in May 2020, and it has more than 700 stars.
+
+A lunar month begins on the day when the moon and the sun line up. In December 2026 someone wanted to move one such day in 2057 to another date. 6tail answered [after thinking about it for a long time](https://github.com/6tail/lunar-python/pull/35) that the date would then match, but the moment itself would be no more accurate, and that it would be best if AI could help correct the parameters.
+
+I had sent the same kind of change myself. RedSC1 pointed me to this answer, so I withdrew it and went back to look for a way to get the moment right. I tried several, and the answer turned out to be in the library already. It holds 376 terms for working out where the earth is, and the last step used only 129 of them. With all of them, the average difference from NASA’s ephemeris over 1,583 new moons between 1972 and 2099 went from 0.35 to 0.17 seconds. There is more to work out, but it takes about the same time.
+
+Pull request [#47](https://github.com/6tail/lunar-python/pull/47)<br>
+<sub>The first day of each month, the leap months and the solar terms are the same as before, and so is that day in 2057. I checked 964 of the new moons against a second ephemeris, with similar results. 395 of them ended up slightly further off, and the reasons are [written down here](https://github.com/6tail/lunar-python/issues/46).</sub>
+
+</details>
+
 ## Please look twice at these
 
 A few changes touch dependencies, build settings, or code that deletes files, formats disks or starts other programs. Those are the places where mistakes matter most, so I have listed them here. If one of these is yours, please give it a little extra attention before merging.
@@ -1126,6 +1201,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 - [Keyb #62](https://github.com/ZevEisenberg/Keyb/pull/62) changes the Xcode build settings. The app is now built with a temporary copy of Info.plist that is made each time, and the original is left alone. Another script that reads `CURRENT_PROJECT_VERSION` directly during the same build may still see the old number.
 - [Mutaml #55](https://github.com/jmid/mutaml/pull/55): the new `--pp` option reads binary files made by Dune. Please only give it files from your own build, never ones you don’t trust.
 - [QQBotLauncher #3](https://github.com/shuixuanle/QQBotLauncher/pull/3) changes how programs are started, stopped and restarted. “Force stop” no longer runs the stop command first.
+- [LyricEcho #1](https://github.com/tianyahechu77/lyric-echo/pull/1) adds an install script. It installs the dependencies inside the project folder, fetches the speech model of about 520 MB with the project’s own download tool, and starts the program. It also adds automatic checks on Windows, which can only read the repository.
 
 <details>
 <summary><b>The same fixes as a list</b></summary>
@@ -1136,12 +1212,14 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [123wzx515/t10-novel-reader](https://github.com/123wzx515/t10-novel-reader) | In a long novel, changing the font size or line spacing took seconds; the shelf showed the wrong progress for books copied over by hand | [#16](https://github.com/123wzx515/t10-novel-reader/pull/16) (merged) |
 | [banjiang](https://github.com/13111655587xl-jpg/banjiang) | Removing duplicates left holes; a correct size was reported as too low in resolution; hidden text changed the alignment score | [#5](https://github.com/13111655587xl-jpg/banjiang/pull/5) (merged) |
 |  | A newly supplied logo changed color, white lines appeared between blocks of color, a frame had different heights in two files, and three checks before printing were wrong | [#6](https://github.com/13111655587xl-jpg/banjiang/pull/6) (merged) |
+| [6tail/lunar-python](https://github.com/6tail/lunar-python) | The moment of the new moon was worked out with only part of the data at hand | [#47](https://github.com/6tail/lunar-python/pull/47) |
 | [An7ar35/ctune](https://github.com/An7ar35/ctune) | The interface was only in English, and tabs with Chinese labels had too wide a click area | [#41](https://github.com/An7ar35/ctune/pull/41) |
 | [Caleb9/syno-photo-frame](https://github.com/Caleb9/syno-photo-frame) | Videos in the album were only shown as a still picture | [#44](https://github.com/Caleb9/syno-photo-frame/pull/44) |
 | [DavidPal/whitespace-format](https://github.com/DavidPal/whitespace-format) | On Windows, `--exclude` did not match paths with backslashes, so excluded files were still changed | [#75](https://github.com/DavidPal/whitespace-format/pull/75) (merged) |
 |  | Crash on Windows when the output is redirected to a file | [#76](https://github.com/DavidPal/whitespace-format/pull/76) (closed, fixed by the author) |
 |  | Nothing was said when a file to check didn’t exist, and the result looked fine | [#86](https://github.com/DavidPal/whitespace-format/pull/86) (merged) |
 | [Diamomond/DonnerstagBot](https://github.com/Diamomond/DonnerstagBot) | The bot had to be restarted every day to notice the date had changed, plus three related problems | [#2](https://github.com/Diamomond/DonnerstagBot/pull/2) |
+| [DuangzZZ/FenJue](https://github.com/DuangzZZ/FenJue) | Exercises without a video left a large blank area and no note; the back button left the app | [#1](https://github.com/DuangzZZ/FenJue/pull/1) |
 | [HoneyPony/poniescript](https://github.com/HoneyPony/poniescript) | The type of a variable could not be worked out when it used a value from a class further down | [#73](https://github.com/HoneyPony/poniescript/pull/73) |
 | [ImperialCollegeLondon/FROG](https://github.com/ImperialCollegeLondon/FROG) | Measure scripts stalled at the “Moving to...” step | [#998](https://github.com/ImperialCollegeLondon/FROG/pull/998) |
 |  | The run button stayed disabled after a device failed to open once | [#999](https://github.com/ImperialCollegeLondon/FROG/pull/999) |
@@ -1171,6 +1249,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 | [dezeroku/homelab](https://github.com/dezeroku/homelab) | Setting up an encrypted disk had to be run twice | [#62](https://github.com/dezeroku/homelab/pull/62) |
 | [fastice/nisardev](https://github.com/fastice/nisardev) | With some GPS points left out, the others were judged by the error limit of a different point | [#3](https://github.com/fastice/nisardev/pull/3) |
 |  | Plotting only the points that have data stopped with an error, and three functions did not work in kilometres | [#4](https://github.com/fastice/nisardev/pull/4) |
+| [fish2000/CLU](https://github.com/fish2000/CLU) | With pywin32 installed, looking up folders on Windows gave an error | [#30](https://github.com/fish2000/CLU/pull/30) |
 | [fujidana/vscode-igorpro](https://github.com/fujidana/vscode-igorpro) | Function declarations spanning several lines were not recognized | [#93](https://github.com/fujidana/vscode-igorpro/pull/93) |
 | [georgejkaye/transport-tracker](https://github.com/georgejkaye/transport-tracker) | After losing its database connection, the backend had to be restarted | [#371](https://github.com/georgejkaye/transport-tracker/pull/371) |
 |  | Asking for another verification email failed with an error | [#372](https://github.com/georgejkaye/transport-tracker/pull/372) |
@@ -1190,6 +1269,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | Nodes cordoned by an administrator were made schedulable again | [#194](https://github.com/jupyterhub/docker-image-cleaner/pull/194) |
 | [jverzani/AMRVW.jl](https://github.com/jverzani/AMRVW.jl) | With higher-precision numbers, the roots came out wrong | [#39](https://github.com/jverzani/AMRVW.jl/pull/39) (merged) |
 | [leod/posh](https://github.com/leod/posh) | Code with one group of inputs inside another did not compile | [#205](https://github.com/leod/posh/pull/205) |
+| [kli2013/FFmpegLiteGUI](https://github.com/kli2013/FFmpegLiteGUI) | The last frame or two were black when a small video was slowed to the length of the larger one | [#2](https://github.com/kli2013/FFmpegLiteGUI/pull/2) |
 | [lifelandman/omUlette](https://github.com/lifelandman/omUlette) | Some animations were not exported, plus several crashes during export | [#7](https://github.com/lifelandman/omUlette/pull/7) |
 | [miaotony/NUAA_ClassSchedule](https://github.com/miaotony/NUAA_ClassSchedule) | Three periods in a row became two calendar events, and weeks were listed one by one | [#49](https://github.com/miaotony/NUAA_ClassSchedule/pull/49) |
 | [mingalevme/screenshoter](https://github.com/mingalevme/screenshoter) | When a page could not be opened, the space opened for it in the browser was never closed | [#59](https://github.com/mingalevme/screenshoter/pull/59) |
@@ -1219,6 +1299,7 @@ A few changes touch dependencies, build settings, or code that deletes files, fo
 |  | Reading into an empty buffer never returned | [#182](https://github.com/sorairolake/lzip-go/pull/182) |
 |  | The dictionary size in the header was wrong | [#183](https://github.com/sorairolake/lzip-go/pull/183) |
 | [sxs-collaboration/www_black-holes_org](https://github.com/sxs-collaboration/www_black-holes_org) | Part of the relativity animation fell outside a phone-sized screen | [#565](https://github.com/sxs-collaboration/www_black-holes_org/pull/565) |
+| [tianyahechu77/lyric-echo](https://github.com/tianyahechu77/lyric-echo) | With one song playing, edits to another went to the wrong one; lyrics fixed by hand were overwritten | [#1](https://github.com/tianyahechu77/lyric-echo/pull/1) |
 | [tzijnge/LotusRpc](https://github.com/tzijnge/LotusRpc) | Generated code did not compile when a parameter or return value had the same name as its function | [#328](https://github.com/tzijnge/LotusRpc/pull/328) |
 |  | Stream parameters named id, server or writer broke compilation | [#332](https://github.com/tzijnge/LotusRpc/pull/332) |
 |  | Writing named arguments in a different order sent the values in the wrong order | [#333](https://github.com/tzijnge/LotusRpc/pull/333) |
